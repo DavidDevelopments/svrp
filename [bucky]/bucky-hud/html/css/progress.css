@@ -1,0 +1,51 @@
+/* ==================== PROGRESS BAR ==================== */
+/* Bottom middle: a white-ringed disc with an hourglass that fills from the bottom as the time runs,
+   the title beside it, a short track under the title, and the cancel key under that.
+   --p (0-1) drives both fills. The Bucky look tints the fills with the accent. */
+
+#progress {
+    position: fixed; left: 50%; bottom: 6.5rem; z-index: 60; pointer-events: none;
+    opacity: 0; transform: translate(-50%, .5rem);
+    transition: opacity .25s var(--ease), transform .25s var(--ease);
+}
+#progress.on { opacity: 1; transform: translate(-50%, 0); }
+
+.pg {
+    display: flex; align-items: center; gap: .85rem; max-width: 30rem;
+    padding: .55rem 1.4rem .55rem .55rem; border-radius: 1.9rem;
+    background: rgba(8, 9, 13, .74); box-shadow: inset 0 0 0 1px var(--edge), var(--lift);
+    transition: box-shadow .25s ease;
+}
+
+/* the disc: dark, a white ring, the hourglass; fills from the bottom */
+.pg-disc {
+    position: relative; flex: none; width: 3rem; height: 3rem; border-radius: 50%; overflow: hidden;
+    display: grid; place-items: center; background: #101114; box-shadow: inset 0 0 0 .16rem var(--pg, #fff);
+}
+.pg-fill {
+    position: absolute; inset: 0; background: var(--pg, #fff);
+    transform: scaleY(var(--p, 0)); transform-origin: 50% 100%;
+}
+.pg-ic {
+    position: relative; width: 1.45rem; height: 1.45rem; mix-blend-mode: difference;
+    fill: none; stroke: #fff; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round;
+}
+.pg-ic .pg-sand { fill: #fff; stroke: none; }
+
+.pg-main { min-width: 11rem; display: flex; flex-direction: column; align-items: flex-start; gap: .35rem; }
+.pg-lbl { font-size: 1.12rem; font-weight: 800; letter-spacing: -.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 24rem; }
+.pg-track { width: 100%; max-width: 13rem; height: .2rem; border-radius: 99px; background: var(--ink-4); overflow: hidden; }
+.pg-track i { display: block; height: 100%; background: var(--pg, #fff); transform: scaleX(var(--p, 0)); transform-origin: 0 50%; }
+.pg-key { display: flex; align-items: center; gap: .4rem; font-size: .78rem; font-weight: 600; color: var(--ink-2); }
+.pg-key:empty { display: none; }
+.pg-key b {
+    width: 1.15rem; height: 1.15rem; border-radius: 50%; display: grid; place-items: center;
+    background: rgba(255, 255, 255, .16); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .28); color: #fff; font-size: .62rem; font-weight: 800;
+}
+
+/* Bucky look: the player's accent on the fills and ring */
+body[data-theme=bucky] #progress { --pg: var(--accent); }
+
+/* Stopped: a red outline and disc */
+body #progress.fail { --pg: var(--bad); }
+#progress.fail .pg { box-shadow: inset 0 0 0 1px var(--bad), 0 0 1.2rem rgba(255, 77, 90, .3), var(--lift); }

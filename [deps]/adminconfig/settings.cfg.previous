@@ -1,0 +1,15 @@
+# BEGIN ADMINCONFIG
+# Saved preferences take effect on the next full server restart.
+setr qb_locale "en"
+setr ox:locale "en"
+setr qs:locale "en"
+setr karma-clothing-v:locale "en"
+setr adminconfig:language "en"
+setr adminconfig:currency "USD"
+setr adminconfig:currencySymbol "$"
+setr adminconfig:numberLocale "en-US"
+setr adminconfig:serverName "Social V"
+setr adminconfig:accent "7000FA"
+setr adminconfig:secondary "3FE5FC"
+sv_hostname "Social V"
+# END ADMINCONFIG

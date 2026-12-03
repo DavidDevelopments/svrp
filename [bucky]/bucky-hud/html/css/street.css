@@ -1,0 +1,93 @@
+/* ==================== STREET THEME ==================== */
+/* The look picked in the HUD menu (General > Look) or for new players in /hudsettings. Everything
+   here only applies while <body data-theme="street">; the Bucky look is hud.css on its own.
+   Street: white-ring round status icons, a framed rounded map, capsule notifications and
+   objective pill, key-badge prompts with no box, and the round Street speedometer. */
+
+body[data-theme=street] {
+    --font: 'Plus Jakarta Sans', 'Manrope', system-ui, sans-serif;
+    --street: rgba(18, 19, 22, .84);
+    --street-deep: rgba(8, 9, 11, .9);
+}
+
+/* ---------- Status: round icons with a white ring (ring style) ---------- */
+body[data-theme=street] #status[data-style=ring] { gap: .6rem; }
+body[data-theme=street] #status[data-style=ring] .st {
+    width: 3.35rem; height: 3.35rem; background: var(--street-deep); color: #fff;
+    box-shadow: 0 .25rem .7rem rgba(0, 0, 0, .35);
+}
+body[data-theme=street] #status[data-style=ring] .st:not(.on) { width: 0; margin-right: -.6rem; }
+body[data-theme=street] #status[data-style=ring] .st > .ic { font-size: 1.38rem; color: #fff; }
+body[data-theme=street] #status[data-style=ring] .st-ring .t { stroke: rgba(255, 255, 255, .16); stroke-width: 2.6; }
+body[data-theme=street] #status[data-style=ring] .st-ring .f { stroke: #fff; stroke-width: 2.6; }
+body[data-theme=street] #status[data-style=ring] .st.warn .st-ring .f,
+body[data-theme=street] #status[data-style=ring] .st.health.dead .st-ring .f { stroke: var(--bad); }
+body[data-theme=street] #status[data-style=ring] .st.warn > .ic { color: var(--bad); }
+body[data-theme=street] #status[data-style=ring] .st.voice.talk .st-ring .f,
+body[data-theme=street] #status[data-style=ring] .st.voice.radio .st-ring .f { stroke: var(--c); }
+/* Voice first, like the reference: mic, health, armour, food, water */
+body[data-theme=street] #status .st.voice { order: -1; }
+
+/* ---------- Minimap: a light frame round the rounded radar ---------- */
+body[data-theme=street] #maplayer::after {
+    content: ''; position: absolute; inset: -.12rem; border-radius: calc(var(--r) + .12rem); pointer-events: none;
+    box-shadow: 0 0 0 .18rem rgba(206, 210, 216, .62), 0 .4rem 1.2rem rgba(0, 0, 0, .3);
+}
+
+/* ---------- Objective pill (top right) ---------- */
+body[data-theme=street] #objective { border-radius: 99px; padding: .5rem 1.45rem .5rem .5rem; gap: .85rem; background: var(--street); border: 0; }
+body[data-theme=street] .ob-ic {
+    width: 2.85rem; height: 2.85rem; border-radius: 50%; font-size: 1.2rem;
+    background: var(--street-deep); color: #fff; box-shadow: inset 0 0 0 .14rem rgba(255, 255, 255, .92);
+}
+body[data-theme=street] #ob-title { font-size: 1.02rem; letter-spacing: -.01em; }
+body[data-theme=street] #ob-sub { font-size: .68rem; color: rgba(255, 255, 255, .62); }
+
+/* ---------- Notifications: capsules ---------- */
+body[data-theme=street] .note {
+    align-items: center; padding: .5rem 1.15rem .6rem .5rem; border: 0; border-radius: 1.6rem; background: var(--street);
+}
+body[data-theme=street] .nt-ic {
+    width: 2.4rem; height: 2.4rem; border-radius: 50%; font-size: 1rem; color: #fff;
+    background: var(--street-deep); box-shadow: inset 0 0 0 .13rem var(--c);
+}
+body[data-theme=street] .nt-ic::before { display: none; }
+body[data-theme=street] .nt-body { padding-top: 0; }
+body[data-theme=street] .nt-cap { font-size: .86rem; font-weight: 800; letter-spacing: 0; text-transform: none; color: #fff; margin-bottom: .05rem; }
+body[data-theme=street] .nt-body p { font-size: .8rem; font-weight: 600; color: rgba(255, 255, 255, .8); }
+body[data-theme=street] .nt-cap + p { font-size: .74rem; color: rgba(255, 255, 255, .62); }
+body[data-theme=street] .nt-bar { left: 1.5rem; right: 1.5rem; width: auto; bottom: .2rem; border-radius: 2px; opacity: .55; }
+body[data-theme=street] .nt-count { top: 50%; transform: translateY(-50%); right: .9rem; }
+
+/* ---------- Prompts: a key badge and the label, no box ---------- */
+body[data-theme=street] .pr {
+    padding: 0; gap: .6rem; background: none; border: 0; box-shadow: none; font-size: 1rem; font-weight: 800;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, .75), 0 0 .8rem rgba(0, 0, 0, .35);
+}
+body[data-theme=street] .pr kbd {
+    min-width: 2rem; height: 2rem; border-radius: .55rem; background: var(--street-deep); color: #fff; text-shadow: none;
+    box-shadow: inset 0 0 0 .12rem rgba(255, 255, 255, .88);
+}
+body[data-theme=street] .pr-dot { background: #fff; box-shadow: 0 0 .4rem rgba(0, 0, 0, .6); }
+body[data-theme=street] #prompt.pressed kbd { background: #fff; color: #0b0c10; box-shadow: none; }
+
+/* ---------- Street card ---------- */
+body[data-theme=street] #loc { border: 0; border-radius: 99px; background: var(--street); padding-right: 1.2rem; }
+body[data-theme=street] #loc-hd { border-radius: 50%; background: var(--street-deep); color: #fff; box-shadow: inset 0 0 0 .13rem rgba(255, 255, 255, .9); }
+
+/* ---------- Status: disc style in a capsule (the Street default) ---------- */
+body[data-theme=street] #status[data-style=disc] {
+    gap: .42rem; padding: .37rem .4rem; border-radius: 99rem; overflow: hidden;
+    background: rgba(12, 13, 16, .8); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .09), 0 .5rem 1.4rem rgba(0, 0, 0, .32);
+    transition: width .42s var(--ease);
+}
+body[data-theme=street] #status[data-style=disc].empty { background: none; box-shadow: none; padding: 0; }
+body[data-theme=street] #status[data-style=disc] .st { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .13); }
+body[data-theme=street] #status[data-style=disc] .st:not(.on) { margin-right: -.42rem; }
+body[data-theme=street] #status[data-style=disc] .st-dfill { background: #f4f5f7; }
+body[data-theme=street] #status[data-style=disc] .st.warn .st-dfill,
+body[data-theme=street] #status[data-style=disc] .st.health.dead .st-dfill { background: var(--bad); }
+body[data-theme=street] #status[data-style=disc] .st.voice.talk .st-dfill { background: #4ade80; }
+body[data-theme=street] #status[data-style=disc] .st.voice.talk { box-shadow: inset 0 0 0 1px rgba(74, 222, 128, .6), 0 0 .9rem rgba(74, 222, 128, .45); }
+body[data-theme=street] #status[data-style=disc] .st.voice.radio .st-dfill { background: #fbbf24; }
+body[data-theme=street] #status[data-style=disc] .st.voice.radio { box-shadow: inset 0 0 0 1px rgba(251, 191, 36, .6), 0 0 .9rem rgba(251, 191, 36, .45); }

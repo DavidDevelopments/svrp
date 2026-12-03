@@ -1,0 +1,493 @@
+/* ==================== BUCKY HUD - DASHBOARDS ==================== */
+/* Road styles: pro, modern, bold, digital, analogue, classic, minimal.
+   Aircraft: analogue, digital, display. Plus the extras row (air brakes, trailer, lean...). */
+
+#dash {
+    position: fixed; right: 2.2vw; bottom: 2.8vh;
+    opacity: 0; transform: translateY(1rem); transition: opacity .4s, transform .5s var(--ease), bottom .35s var(--ease);
+}
+#dash.on { opacity: 1; transform: none; }
+#hud.with-ind:not(.ind-placed) #dash:not(.placed) { bottom: calc(2.8vh + 3.25rem); }
+
+.dash-wrap { display: flex; flex-direction: column; align-items: flex-end; gap: .45rem; }
+.dash { font-family: var(--font); color: #fff; transition: opacity .5s; }
+.dash svg { display: block; overflow: visible; }
+
+/* ---------- shared SVG parts ---------- */
+.disc { fill: rgba(8, 9, 13, .78); stroke: rgba(255, 255, 255, .07); stroke-width: 1; }
+.ab-t { fill: none; stroke: rgba(255, 255, 255, .1); stroke-linecap: round; }
+.ab-f { fill: none; stroke: #fff; stroke-linecap: round; transition: stroke-dasharray .1s linear, stroke .3s; }
+.ab-f.warn { stroke: var(--warn); }
+.ab-f.bad { stroke: var(--bad); }
+.ab-f.hot { stroke: var(--accent); }
+.tk { stroke: rgba(255, 255, 255, .5); stroke-width: 1.4; stroke-linecap: round; }
+.tk.mj { stroke: #fff; stroke-width: 2.6; }
+.tk.red { stroke: var(--accent); }
+.tk-l { font-size: 14px; font-weight: 700; fill: rgba(255, 255, 255, .88); text-anchor: middle; dominant-baseline: central; }
+.tk-l.red { fill: var(--accent); }
+.tk-l.ev { font-size: 10.5px; font-weight: 800; letter-spacing: 1px; fill: rgba(255, 255, 255, .55); }
+.tk-c { font-size: 8.5px; font-weight: 800; letter-spacing: 1.2px; fill: rgba(255, 255, 255, .4); text-anchor: middle; dominant-baseline: central; }
+.gear-bg { fill: #fff; transition: fill .2s; }
+.gear-bg.rev { fill: var(--warn); }
+.gear-t { font-size: 14.5px; font-weight: 800; fill: #0b0c10; text-anchor: middle; dominant-baseline: central; }
+.spd { font-size: 58px; font-weight: 800; letter-spacing: -2px; fill: #fff; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+.spd.m { font-size: 56px; }
+.unit { font-size: 11px; font-weight: 800; letter-spacing: 2.5px; fill: rgba(255, 255, 255, .5); text-anchor: middle; dominant-baseline: central; }
+.odo-bg { fill: rgba(255, 255, 255, .08); }
+.odo-t { font-family: var(--mono); font-size: 11px; font-weight: 700; fill: #fff; text-anchor: middle; dominant-baseline: central; }
+.odo-t .u { font-size: 8px; fill: rgba(255, 255, 255, .45); }
+.side-ic, .mini-ic, .mid-ic { fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- PRO ---------- */
+.dash.pro { width: 15rem; height: 15rem; }
+.dash.pro svg { width: 100%; height: 100%; }
+.pro .ab-t.side, .pro .ab-f.side { stroke-width: 8; }
+.pro .ab-t.side { stroke: rgba(255, 255, 255, .12); }
+.pro .side-ic { color: rgba(255, 255, 255, .85); }
+.pro .ab-t.rpm, .pro .ab-f.rpm, .pro .ab-f.regen { stroke-width: 7.5; }
+.pro .ab-t.rpm { stroke: rgba(255, 255, 255, .08); }
+.pro .ab-f.regen { stroke: var(--ok); }
+
+/* ---------- MODERN ---------- */
+.dash.modern { display: flex; align-items: center; gap: .5rem; }
+.mo-side { display: flex; flex-direction: column; gap: .5rem; }
+.mini-ring { width: 4.5rem; height: 4.5rem; }
+.mini-ring .ab-t, .mini-ring .ab-f { stroke-width: 6.5; }
+.mini-ring .mini-ic { color: #fff; }
+.mini-ring.warn .ab-f { stroke: var(--warn); }
+.mini-ring.warn .mini-ic { color: var(--warn); }
+.mini-ring.bad .ab-f { stroke: var(--bad); }
+.mini-ring.bad .mini-ic { color: var(--bad); }
+.mo-dial { width: 13.2rem; height: 13.2rem; }
+.mo-dial .ab-t.spd-arc, .mo-dial .ab-f.spd-arc { stroke-width: 12; }
+.mo-dial .ab-t.thin { stroke-width: 3; stroke: rgba(255, 255, 255, .07); }
+.mo-dial .ab-f.thin { stroke-width: 3; stroke: rgba(255, 255, 255, .5); }
+.mo-dial .ab-f.thin.hot { stroke: var(--accent); }
+
+/* ---------- BOLD ---------- */
+.dash.bold {
+    width: 17.5rem; padding: .85rem 1.1rem 1rem; border-radius: 1.2rem;
+    background: rgba(8, 9, 13, .78); border: 1px solid var(--edge); box-shadow: var(--lift);
+}
+.bd-num { display: flex; justify-content: flex-end; font-size: 5.7rem; font-weight: 800; line-height: .92; letter-spacing: -.045em; font-variant-numeric: tabular-nums; }
+.bd-num .gh { color: rgba(255, 255, 255, .1); }
+.bd-mid { display: flex; align-items: center; gap: .45rem; margin-top: .75rem; }
+.bd-rpm { position: relative; flex: 1; height: 1.15rem; border-radius: .4rem; background: rgba(255, 255, 255, .08); overflow: hidden; }
+.bd-rpm .zone { position: absolute; top: 0; right: 0; bottom: 0; background: rgba(var(--accent-rgb), .28); }
+.bd-rpm b { position: absolute; inset: 0; border-radius: .4rem; background: #fff; transform-origin: left; transform: scaleX(0); transition: transform .1s linear, background-color .2s; }
+.bd-rpm b.hot { background: var(--accent); }
+.bd-gear { flex: none; width: 1.95rem; height: 1.95rem; border-radius: .5rem; display: grid; place-items: center; background: #fff; color: #0b0c10; font-size: 1rem; font-weight: 800; transition: background-color .2s; }
+.bd-gear.rev { background: var(--warn); }
+.bd-unit { flex: none; padding: .38rem .55rem; border-radius: .5rem; background: #fff; color: #0b0c10; font-size: .72rem; font-weight: 800; letter-spacing: .06em; }
+.bd-foot { display: flex; align-items: center; gap: .6rem; margin-top: .7rem; }
+.bd-mini { display: flex; align-items: center; gap: .35rem; font-size: .95rem; }
+.bd-mini i { display: block; width: 2.9rem; height: .55rem; border-radius: 99px; background: rgba(255, 255, 255, .1); overflow: hidden; }
+.bd-mini b { display: block; height: 100%; background: #fff; transform-origin: left; transition: transform .5s var(--ease); }
+.bd-mini.warn { color: var(--warn); }
+.bd-mini.warn b { background: var(--warn); }
+.bd-mini.bad { color: var(--bad); }
+.bd-mini.bad b { background: var(--bad); }
+.bd-odo { margin-left: auto; padding: .22rem .5rem; border-radius: .4rem; background: rgba(255, 255, 255, .08); font-family: var(--mono); font-size: .72rem; font-weight: 700; }
+.bd-odo em { font-style: normal; font-size: .55rem; color: rgba(255, 255, 255, .45); margin-left: .3rem; }
+
+/* ---------- DIGITAL (80s vacuum fluorescent display) ---------- */
+.dash.digital {
+    --vfd: #5cf7e6; --vfd-g: rgba(92, 247, 230, .55); --amber: #ffb13b;
+    position: relative; display: flex; gap: 1rem; padding: .9rem 1.1rem .85rem; border-radius: 1.1rem; overflow: hidden;
+    background: radial-gradient(120% 140% at 30% 0%, #141a1d, #040506 70%); border: 1px solid rgba(255, 255, 255, .07);
+    box-shadow: inset 0 0 1.5rem rgba(0, 0, 0, .8), var(--lift);
+}
+.dash.digital::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(255, 255, 255, .025) 0 1px, transparent 1px 3px); }
+.vf-tags { display: flex; align-items: center; gap: .45rem; margin-bottom: .45rem; }
+.vf-tag { font-family: var(--mono); font-size: .66rem; letter-spacing: .1em; color: var(--amber); opacity: .15; border: 1px solid currentColor; border-radius: .25rem; padding: 0 .35rem; }
+.vf-tag.on, .vf-tag.gear { opacity: 1; text-shadow: 0 0 6px rgba(255, 177, 59, .6); }
+.vf-unit { margin-left: auto; font-family: var(--mono); font-size: .72rem; color: var(--vfd); text-shadow: 0 0 6px var(--vfd-g); }
+.seg7 polygon { opacity: .07; }
+.seg7 polygon.on { opacity: 1; }
+.dash.digital .seg7 polygon { fill: var(--vfd); }
+.dash.digital .seg7 polygon.on { filter: drop-shadow(0 0 3px var(--vfd-g)); }
+.seg7.big { height: 4.3rem; transform: skewX(-6deg); }
+.seg7.small { height: 1.3rem; transform: skewX(-6deg); }
+.vf-bars { display: flex; align-items: flex-end; gap: 2px; height: 2.2rem; margin-top: .55rem; }
+.vf-bars i { width: .3rem; background: var(--vfd); opacity: .08; }
+.vf-bars i.on { opacity: 1; box-shadow: 0 0 6px var(--vfd-g); }
+.vf-bars i.hot.on { background: var(--accent); box-shadow: 0 0 6px rgba(var(--accent-rgb), .6); }
+.vf-scale { display: flex; justify-content: space-between; margin-top: .2rem; font-family: var(--mono); font-size: .56rem; letter-spacing: .1em; color: var(--vfd); opacity: .6; }
+.vf-side { display: flex; flex-direction: column; justify-content: space-between; gap: .45rem; padding-left: 1rem; border-left: 1px solid rgba(92, 247, 230, .12); }
+.vf-tile { --vfd: #5cf7e6; display: flex; align-items: center; gap: .4rem; font-size: 1rem; color: var(--vfd); }
+.vf-tile .ic { filter: drop-shadow(0 0 3px var(--vfd-g)); }
+.vf-tile em { font-style: normal; font-family: var(--mono); font-size: .62rem; opacity: .7; }
+.vf-tile.bad { --vfd: #ff5a64; --vfd-g: rgba(255, 90, 100, .6); }
+.vf-odo { font-family: var(--mono); font-size: .7rem; color: var(--vfd); text-shadow: 0 0 5px var(--vfd-g); }
+.vf-odo em { font-style: normal; font-size: .55rem; opacity: .6; margin-left: .25rem; }
+
+/* ---------- dials (analogue, classic, aircraft) ---------- */
+.dial { filter: drop-shadow(0 .45rem .9rem rgba(0, 0, 0, .45)); transition: filter .5s; }
+.dial.speedo { width: 11rem; height: 11rem; }
+.dial.tach { width: 8.75rem; height: 8.75rem; }
+.dial.mini { width: 4.7rem; height: 4.7rem; }
+.dial.inst { width: 7.8rem; height: 7.8rem; }
+.dial.compass { width: 6.8rem; height: 6.8rem; }
+.dial .glare { fill: url(#g-glare); pointer-events: none; }
+.dial .zone { fill: none; stroke-width: 6; }
+.dial .zone.red { stroke: #ff3b30; }
+.dial .zone.eco { stroke: #2fbf71; }
+.dial .needle { transform-origin: 100px 100px; transition: transform .12s linear; }
+.dial .lbl { font-size: 16px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+.dial .lbl.sm { font-size: 11px; font-weight: 800; letter-spacing: .5px; }
+.dial.mini .lbl { font-size: 22px; font-weight: 800; }
+.dial .cap { font-size: 10px; font-weight: 800; letter-spacing: 1.5px; text-anchor: middle; dominant-baseline: central; }
+.dial .cap.sm { font-size: 8.5px; }
+.dial .cap.mono { font-family: var(--mono); font-size: 11px; letter-spacing: 0; }
+.gear-win { fill: #1b1d21; stroke: rgba(255, 255, 255, .22); stroke-width: 1; }
+.gear-num { font-size: 13px; font-weight: 800; fill: #fff; text-anchor: middle; dominant-baseline: central; }
+.odo-d { font-family: var(--mono); font-size: 10px; font-weight: 700; fill: #fff; text-anchor: middle; dominant-baseline: central; }
+
+/* Flat black faces, red needles */
+.dial.flat .bezel { fill: url(#g-dark); }
+.dial.flat .face { fill: url(#g-black); }
+.dial.flat .tk { stroke: rgba(255, 255, 255, .6); stroke-width: 1.3; }
+.dial.flat .tk.mj { stroke: #f2f3f5; stroke-width: 2.8; }
+.dial.flat .lbl { fill: #f2f3f5; }
+.dial.flat .cap { fill: rgba(255, 255, 255, .5); }
+.dial.flat .nd { fill: #ff3b30; }
+.dial.flat .hub { fill: #e9eaee; stroke: #111; stroke-width: 2; }
+.dial.flat .glare { opacity: .45; }
+.dial.flat .mid-ic { color: rgba(255, 255, 255, .55); }
+
+/* Classic: chrome bezels, cream faces; backlit amber at night */
+.dial.cream .bezel { fill: url(#g-chrome); }
+.dial.cream .face { fill: url(#g-cream); transition: fill 1.2s; }
+.dial.cream .tk { stroke: #2a2420; stroke-width: 1.2; }
+.dial.cream .tk.mj { stroke-width: 2.6; }
+.dial.cream .lbl { font-family: 'Oswald', sans-serif; font-weight: 500; font-size: 15px; fill: #2a2420; }
+.dial.cream.mini .lbl { font-size: 22px; font-weight: 600; }
+.dial.cream .lbl.sm { font-family: 'Bebas Neue', sans-serif; font-size: 12px; letter-spacing: 1px; }
+.dial.cream .cap { font-family: 'Bebas Neue', sans-serif; font-weight: 400; font-size: 13px; fill: #6b5a3d; }
+.dial.cream .cap.sm { font-size: 10px; }
+.dial.cream .zone.red { stroke: #b3261e; }
+.dial.cream .nd { fill: #b3261e; }
+.dial.cream .hub { fill: url(#g-chrome); stroke: rgba(0, 0, 0, .35); stroke-width: 1; }
+.dial.cream .mid-ic { color: #6b5a3d; }
+.prnd { font-family: 'Bebas Neue', sans-serif; font-size: 14px; fill: #a39679; text-anchor: middle; dominant-baseline: central; }
+.prnd.on { fill: #b3261e; }
+.badge { font-family: 'Bebas Neue', sans-serif; font-size: 11px; letter-spacing: 2.5px; fill: #8a7a5c; text-anchor: middle; dominant-baseline: central; }
+body[data-tod=night] .dial.cream .face { fill: url(#g-night); }
+body[data-tod=night] .dial.cream .tk { stroke: #ffcf7a; }
+body[data-tod=night] .dial.cream .lbl, body[data-tod=night] .dial.cream .prnd { fill: #ffcf7a; filter: drop-shadow(0 0 2px rgba(255, 170, 60, .6)); }
+body[data-tod=night] .dial.cream .cap, body[data-tod=night] .dial.cream .badge { fill: #c99a4e; }
+body[data-tod=night] .dial.cream .mid-ic { color: #c99a4e; }
+body[data-tod=night] .dial.cream .prnd.on { fill: #ff6a3d; }
+body[data-tod=night] .dial.cream .nd { fill: #ff4d2e; }
+
+/* ---------- MINIMAL ---------- */
+.dash.minimal { display: flex; align-items: center; gap: .45rem; }
+.mn-bars { display: flex; flex-direction: column; gap: .32rem; padding: .5rem .65rem; border-radius: .85rem; background: rgba(8, 9, 13, .78); border: 1px solid var(--edge); box-shadow: var(--lift); }
+.mn-bars span { display: flex; align-items: center; gap: .45rem; font-size: .85rem; }
+.mn-bars i { display: block; width: 3.3rem; height: .45rem; border-radius: 99px; background: rgba(255, 255, 255, .1); overflow: hidden; }
+.mn-bars b { display: block; height: 100%; background: #fff; transform-origin: left; transition: transform .5s var(--ease); }
+.mn-bars .warn { color: var(--warn); }
+.mn-bars .warn b { background: var(--warn); }
+.mn-bars .bad { color: var(--bad); }
+.mn-bars .bad b { background: var(--bad); }
+.mn-pill { display: flex; align-items: center; gap: .55rem; padding: .45rem 1rem .45rem .45rem; border-radius: 1rem; background: rgba(8, 9, 13, .78); border: 1px solid var(--edge); box-shadow: var(--lift); }
+.mn-gear { flex: none; font-style: normal; width: 2.2rem; height: 2.2rem; border-radius: 50%; display: grid; place-items: center; background: #fff; color: #0b0c10; font-size: .9rem; font-weight: 800; }
+.mn-spd { min-width: 2.7ch; text-align: right; font-size: 2.3rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.mn-pill em { font-style: normal; font-size: .62rem; font-weight: 800; letter-spacing: .14em; color: rgba(255, 255, 255, .5); }
+.dash.minimal.cycle .mn-pill { padding-left: 1rem; }
+
+/* ---------- EXTRAS ---------- */
+.dx { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .35rem; }
+.dx.empty { display: none; }
+.dx-c { display: inline-flex; align-items: center; gap: .38rem; padding: .32rem .62rem; border-radius: .65rem; background: var(--panel); border: 1px solid var(--edge); box-shadow: var(--lift); font-size: .76rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.dx-c .ic { font-size: .95rem; color: rgba(255, 255, 255, .7); }
+.dx-c em { font-style: normal; font-size: .55rem; letter-spacing: .14em; color: rgba(255, 255, 255, .45); }
+.dx-c i { display: block; width: 2.6rem; height: .35rem; border-radius: 99px; background: rgba(255, 255, 255, .1); overflow: hidden; }
+.dx-c s { display: block; height: 100%; background: #fff; transform-origin: left; transform: scaleX(0); transition: transform .4s var(--ease); }
+.dx-c.bad, .dx-c.bad .ic { color: var(--bad); }
+.dx-c.bad s { background: var(--bad); }
+.dx-c.nos s { background: #5ad8ff; }
+.dx-c.nos.live { box-shadow: 0 0 0 1px #5ad8ff, 0 0 .8rem rgba(90, 216, 255, .4); }
+.dx-c.nos:not(.on), .dx-c.trailer:not(.on), .dx-c.harness:not(.on) { display: none; }
+
+/* ==================== AIRCRAFT ==================== */
+.dash.air-an, .dash.air-dg, .dash.air-pfd {
+    padding: .7rem; border-radius: 1.2rem; background: rgba(8, 9, 13, .8); border: 1px solid var(--edge); box-shadow: var(--lift);
+}
+.dash.air-an { display: flex; flex-direction: column; align-items: flex-end; gap: .4rem; }
+.aa-row { display: flex; align-items: center; gap: .45rem; }
+.aa-foot { display: flex; align-items: center; justify-content: flex-end; gap: .6rem; }
+.dash.air-an .dial { filter: none; }
+.dial.inst .nd { fill: #f4f4f5; }
+.dial.inst .hub { fill: #15161a; stroke: #444; }
+.dial.inst .needle.short .nd { fill: #f4f4f5; }
+.compass .card { transition: transform .15s linear; }
+.compass .lbl { font-size: 17px; }
+.compass .lbl.card-l { font-size: 20px; font-weight: 800; }
+.compass .lbl.sm { font-size: 13px; }
+.hi-plane { color: #fff; }
+.idx { fill: var(--accent); }
+.att .bezel { fill: url(#g-dark); }
+.att .sky { fill: url(#g-sky); }
+.att .gnd { fill: url(#g-gnd); }
+.att .hz { stroke: #fff; stroke-width: 2; }
+.att .pl { stroke: #fff; stroke-width: 1.6; }
+.att .pn { font-size: 9px; font-weight: 800; fill: #fff; text-anchor: middle; dominant-baseline: central; }
+.att .bank { stroke: #fff; stroke-width: 2; }
+.att .ball { transition: transform .06s linear; }
+.att .sym { fill: none; stroke: #ffb020; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+.att .sym-dot { fill: #ffb020; }
+
+/* Labelled warning lights */
+.al { display: flex; gap: .2rem; padding: .38rem .45rem; border-radius: .7rem; background: rgba(0, 0, 0, .4); border: 1px solid rgba(255, 255, 255, .06); }
+.al span { min-width: 3rem; display: flex; flex-direction: column; align-items: center; gap: .28rem; font-family: var(--mono); font-size: .62rem; font-weight: 700; color: rgba(255, 255, 255, .4); }
+.al span i { width: 1.6rem; height: .3rem; border-radius: 99px; background: rgba(255, 255, 255, .12); }
+.al span.ok { color: #fff; }
+.al span.ok i { background: var(--ok); box-shadow: 0 0 .4rem var(--ok); }
+.al span.bad { color: #fff; }
+.al span.bad i { background: var(--bad); box-shadow: 0 0 .4rem var(--bad); }
+.al span.blink i { animation: blink .6s steps(1) infinite; }
+
+/* Digital readouts */
+.dash.air-dg { display: flex; flex-direction: column; gap: .5rem; }
+.dg-grid { display: grid; grid-template-columns: repeat(2, auto); gap: .4rem; }
+.dg { --dg: #eaf4ff; --dg-g: rgba(170, 210, 255, .5); display: flex; align-items: center; gap: .6rem; padding: .45rem .75rem; border-radius: .7rem; background: rgba(255, 255, 255, .05); }
+.dg-l { width: 3.3rem; font-size: .62rem; font-weight: 800; letter-spacing: .08em; line-height: 1.1; color: rgba(255, 255, 255, .55); }
+.dg .seg7 polygon { fill: var(--dg); }
+.dg .seg7 polygon.on { filter: drop-shadow(0 0 2px var(--dg-g)); }
+.seg7.dg-seg { height: 1.6rem; transform: skewX(-6deg); }
+.dg em { min-width: 1.7rem; font-style: normal; font-size: .62rem; font-weight: 800; color: rgba(255, 255, 255, .6); }
+.dg.bad { --dg: #ff5a64; --dg-g: rgba(255, 90, 100, .6); }
+
+/* Flight display */
+.dash.air-pfd { width: 21rem; padding: .7rem .75rem .75rem; }
+.ai-hdg { display: flex; justify-content: center; align-items: baseline; gap: .4rem; }
+.ai-hdg b { font-size: 1rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.ai-hdg span { font-size: .7rem; font-weight: 800; letter-spacing: .1em; color: var(--accent); }
+.ai-body { display: grid; grid-template-columns: 3.9rem 1fr 4.6rem; gap: .45rem; align-items: stretch; margin: .45rem 0 .55rem; }
+.ai-tape { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: .5rem .2rem; border-radius: .75rem; background: rgba(255, 255, 255, .06); }
+.ai-tape b { font-size: 1.25rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.ai-tape span { font-size: .56rem; font-weight: 800; letter-spacing: .16em; color: rgba(255, 255, 255, .45); }
+.ai-vs { margin-top: .4rem; font-style: normal; font-size: .62rem; font-weight: 800; color: rgba(255, 255, 255, .7); white-space: nowrap; }
+.ai-att { position: relative; height: 9rem; border-radius: .9rem; overflow: hidden; background: #0b1020; }
+.ai-horizon { position: absolute; left: -100%; top: -100%; width: 300%; height: 300%; transition: transform .06s linear; }
+.ai-sky { position: absolute; left: 0; top: 0; width: 100%; height: 50%; background: linear-gradient(180deg, #2a5a9e 60%, #6ea2df); }
+.ai-gnd { position: absolute; left: 0; top: 50%; width: 100%; height: 50%; background: linear-gradient(180deg, #8a5f37, #3f2a16 40%); border-top: 2px solid rgba(255, 255, 255, .9); }
+.ai-ladder { position: absolute; inset: 0; }
+.ai-ladder i { position: absolute; left: 50%; width: 2.6rem; margin-left: -1.3rem; height: 1px; background: rgba(255, 255, 255, .75); }
+.ai-ladder span { position: absolute; right: -1.2rem; top: -.35rem; font-size: .5rem; font-weight: 800; color: #fff; }
+.ai-plane { position: absolute; left: 50%; top: 50%; width: 6rem; height: 2rem; margin: -1rem 0 0 -3rem; fill: none; stroke: var(--accent); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .5)); }
+.ai-plane circle { fill: var(--accent); stroke: none; }
+.ai-flags { position: absolute; top: .45rem; left: 0; right: 0; display: flex; justify-content: center; gap: .3rem; }
+.ai-flags i { display: none; font-style: normal; font-size: .62rem; font-weight: 800; letter-spacing: .14em; color: #fff; background: var(--bad); border-radius: .35rem; padding: .15rem .45rem; }
+.ai-flags i.on { display: block; animation: blink .6s steps(1) infinite; }
+.ai-foot { display: flex; flex-wrap: wrap; gap: .4rem; }
+.ai-chip { display: inline-flex; align-items: center; gap: .35rem; padding: .3rem .65rem; border-radius: 99px; background: rgba(255, 255, 255, .06); font-size: .75rem; font-weight: 800; }
+.ai-chip .ic { color: rgba(255, 255, 255, .6); }
+.ai-chip em { font-style: normal; font-size: .56rem; letter-spacing: .14em; color: rgba(255, 255, 255, .45); }
+.ai-chip.warn, .ai-chip.warn .ic { color: var(--warn); }
+
+/* ==================== CLUSTER HOUSING (analogue, classic) ==================== */
+/* Gauges sit in recessed cups inside a moulded binnacle; the hood shades their top edge. */
+.case {
+    position: relative; display: flex; align-items: center; gap: .25rem; padding: 1.05rem 1.15rem .95rem;
+    border-radius: 8rem 8rem 1.7rem 1.7rem / 5.5rem 5.5rem 1.7rem 1.7rem;
+    background:
+        radial-gradient(rgba(255, 255, 255, .035) 1px, transparent 1.2px) 0 0 / 3px 3px,
+        linear-gradient(180deg, #2c2e33 0%, #16171a 38%, #0b0c0e 100%);
+    box-shadow:
+        0 1.4rem 2.6rem rgba(0, 0, 0, .62), 0 .3rem .6rem rgba(0, 0, 0, .5),
+        inset 0 1px 0 rgba(255, 255, 255, .14), inset 0 -.45rem .9rem rgba(0, 0, 0, .65),
+        inset 0 .8rem 1.4rem rgba(255, 255, 255, .035);
+}
+.case::before {
+    content: ''; position: absolute; inset: 0; z-index: 3; pointer-events: none; border-radius: inherit;
+    background: linear-gradient(180deg, rgba(0, 0, 0, .5), rgba(0, 0, 0, .12) 22%, transparent 40%);
+}
+.case::after {
+    content: ''; position: absolute; left: 12%; right: 12%; top: 0; height: 1px; z-index: 4; pointer-events: none;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .25), transparent);
+}
+.cup-in { position: relative; }
+.case-mid { display: flex; flex-direction: column; gap: .35rem; margin: 0 -.1rem; }
+.cup {
+    position: relative; flex: none; border-radius: 50%; padding: .38rem;
+    background: radial-gradient(circle at 50% 32%, #1f2125, #050506 72%);
+    box-shadow: inset 0 .55rem 1rem rgba(0, 0, 0, .95), inset 0 -2px 3px rgba(255, 255, 255, .09), 0 1px 0 rgba(255, 255, 255, .07);
+}
+.cup.small { padding: .26rem; }
+.cup .dial { filter: none; }
+.cup.big .dial { width: 9.8rem; height: 9.8rem; }
+.cup.small .dial { width: 4.4rem; height: 4.4rem; }
+
+/* 3D dial layers */
+.dial .vig { fill: url(#g-vig); pointer-events: none; }
+.dial .lip { fill: none; stroke: rgba(0, 0, 0, .75); stroke-width: 2.5; }
+.dial .gloss { fill: url(#g-gloss); pointer-events: none; }
+.dial.flat .bezel { fill: url(#g-bezel3d); }
+.dial.flat .hub, .dial.cream .hub { fill: url(#g-hub); stroke: rgba(0, 0, 0, .5); stroke-width: 1.5; }
+.dial .nd-sh { fill: rgba(0, 0, 0, .55); }
+.dial.cream .nd-sh { fill: rgba(40, 25, 10, .38); }
+.dial.inst .nd-sh { fill: rgba(0, 0, 0, .5); }
+.dial.flat .lbl { filter: drop-shadow(0 0 1.5px rgba(255, 255, 255, .3)); }
+
+/* Classic: 70s wood-grain panel with a chrome trim line */
+.dash.classic .case {
+    background:
+        repeating-linear-gradient(97deg, rgba(0, 0, 0, .16) 0 2px, transparent 2px 7px, rgba(255, 220, 170, .05) 7px 9px, transparent 9px 15px),
+        repeating-linear-gradient(83deg, rgba(0, 0, 0, .1) 0 1px, transparent 1px 11px),
+        linear-gradient(180deg, #6b3f1f 0%, #4a2a13 45%, #2c180a 100%);
+    box-shadow:
+        0 1.4rem 2.6rem rgba(0, 0, 0, .62), 0 0 0 2px #c9ccd1, 0 0 0 3px #6b6f76,
+        inset 0 1px 0 rgba(255, 230, 190, .25), inset 0 -.45rem .9rem rgba(0, 0, 0, .6);
+}
+.dash.classic .cup { background: radial-gradient(circle at 50% 32%, #2a1a0e, #070402 72%); }
+
+/* Rolling odometer drums, set into the speedo face in the open gap under the hub */
+.roll { position: absolute; left: 50%; top: 81%; z-index: 2; transform: translate(-50%, -50%); line-height: 0; }
+.roll-win {
+    display: flex; gap: 1px; padding: 1px; border-radius: .16rem;
+    background: #050505; box-shadow: inset 0 1px 2px rgba(0, 0, 0, .9), 0 0 0 1px rgba(255, 255, 255, .12), 0 1px 0 1px rgba(0, 0, 0, .35);
+}
+.roll-win i {
+    --h: .66rem; position: relative; display: block; width: .47rem; height: var(--h); overflow: hidden; border-radius: 1px;
+    background: linear-gradient(180deg, #0a0a0a, #232323 50%, #0a0a0a);
+}
+.roll-win i::after {
+    content: ''; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(180deg, rgba(0, 0, 0, .75), transparent 32%, transparent 68%, rgba(0, 0, 0, .75));
+}
+.roll-win b { display: flex; flex-direction: column; transition: transform .3s linear; will-change: transform; }
+.roll-win s { display: block; height: var(--h); line-height: var(--h); text-align: center; text-decoration: none; font: 700 .52rem/var(--h) var(--mono); color: #f1f1f1; }
+.roll-win i.t { background: linear-gradient(180deg, #d8d2c2, #fffdf5 50%, #d8d2c2); }
+.roll-win i.t s { color: #b3261e; }
+.dash.classic .roll-win { box-shadow: inset 0 1px 2px rgba(0, 0, 0, .9), 0 0 0 1px rgba(120, 100, 70, .45), 0 1px 0 1px rgba(255, 255, 255, .35); }
+.dash.classic .roll-win i { background: linear-gradient(180deg, #d9d2bd, #fbf6e6 50%, #d9d2bd); }
+.dash.classic .roll-win s { color: #1d1a14; }
+.dash.classic .roll-win i.t { background: linear-gradient(180deg, #111, #2b2b2b 50%, #111); }
+.dash.classic .roll-win i.t s { color: #f3eee2; }
+
+/* Housing switched off: just the dials */
+#dash.nocase .case, #dash.nocase .dash.classic .case { padding: 0; background: none; box-shadow: none; gap: .35rem; }
+#dash.nocase .case::before, #dash.nocase .case::after { display: none; }
+#dash.nocase .cup { padding: 0; background: none; box-shadow: none; }
+#dash.nocase .cup-in { border-radius: 50%; box-shadow: 0 .45rem .9rem rgba(0, 0, 0, .45); }
+
+/* Background panels switched off (Vehicles > Panel background): just the gauges, with a soft
+   drop shadow so white numbers stay readable over bright roads and sky */
+#dash.nobg .disc { fill: none; stroke: none; }
+#dash.nobg .dash.bold, #dash.nobg .dash.digital, #dash.nobg .mn-bars, #dash.nobg .mn-pill, #dash.nobg .dx-c,
+#dash.nobg .dash.air-an, #dash.nobg .dash.air-dg, #dash.nobg .dash.air-pfd {
+    background: none; border-color: transparent; box-shadow: none;
+}
+#dash.nobg .dash.digital::after { display: none; }
+#dash.nobg .dash.pro, #dash.nobg .dash.modern, #dash.nobg .dash.bold, #dash.nobg .dash.digital, #dash.nobg .dash.minimal,
+#dash.nobg .dash.air-dg, #dash.nobg .dash.air-pfd, #dash.nobg .dx-c {
+    filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .55)) drop-shadow(0 .2rem .6rem rgba(0, 0, 0, .35));
+}
+#dash.nobg .al { background: none; border-color: transparent; }
+
+/* ==================== ENGINE OFF ==================== */
+/* The backlight goes out: markings, numbers and fills fade to unlit grey while the panels,
+   housings and faces stay where they are, then everything lights back up with the engine. */
+.dash.pro svg, .dash.modern svg { transition: filter .6s; }
+.dash.pro svg > *, .dash.modern svg > *, .dash.bold > *, .dash.minimal .mn-bars > *, .dash.minimal .mn-pill > *,
+.dash.digital .vf-main > *, .dash.digital .vf-side > *, .dash.air-pfd > *, .dash.air-dg .dg > * { transition: opacity .6s, filter .6s; }
+.dash.pro.dark svg, .dash.modern.dark svg { filter: grayscale(1); }
+.dash.pro.dark svg > :not(.disc), .dash.modern.dark svg > :not(.disc) { opacity: .2; }
+.dash.bold.dark > *, .dash.minimal.dark .mn-bars > *, .dash.minimal.dark .mn-pill > * { opacity: .22; filter: grayscale(1); }
+.dash.digital.dark .vf-tags, .dash.digital.dark .vf-scale, .dash.digital.dark .vf-side > * { opacity: .25; filter: grayscale(.6); }
+.dash.digital.dark .vf-tag, .dash.digital.dark .vf-unit, .dash.digital.dark .vf-odo { text-shadow: none; }
+.dash.digital.dark .seg7 polygon.on, .dash.digital.dark .vf-bars i.on { opacity: .16; filter: none; box-shadow: none; }
+.dash.cluster .cup .dial, .dash.cluster .roll, .dash.air-an .dial { transition: filter .8s; }
+.dash.cluster.dark .cup .dial, .dash.air-an.dark .dial { filter: brightness(.48) saturate(.45); }
+.dash.cluster.dark .roll { filter: brightness(.55); }
+.dash.cluster.dark .lbl, .dash.cluster.dark .prnd { filter: none !important; }
+.dash.air-dg.dark .dg > * { opacity: .3; }
+.dash.air-dg.dark .seg7 polygon.on { filter: none; }
+.dash.air-pfd.dark > * { opacity: .22; filter: grayscale(1); }
+.dash.dark .al span { color: rgba(255, 255, 255, .3); }
+.dash.dark .al span i { background: rgba(255, 255, 255, .1); box-shadow: none; animation: none; }
+
+/* ==================== STREET ==================== */
+/* One round rev dial: speed in the middle, a red needle, the gear underneath, lamps along the
+   bottom and a small fuel gauge at its lower left. Made for the Street theme. */
+.dash.street { position: relative; width: 15.5rem; height: 15.5rem; }
+.dash.street .sr-dial { width: 100%; height: 100%; }
+.dash.street .sr-fuel { position: absolute; left: -1.6rem; bottom: -.4rem; width: 4rem; height: 4rem; }
+.sr-disc { fill: rgba(16, 17, 20, .62); }
+.sr-rim { fill: none; stroke: rgba(255, 255, 255, .28); stroke-width: 1.6; }
+.sr-red { fill: none; stroke: #ff3b3b; stroke-width: 3; opacity: .85; }
+.sr-tk { stroke: rgba(255, 255, 255, .45); stroke-width: 1.4; stroke-linecap: round; }
+.sr-tk.mj { stroke: #fff; stroke-width: 2.6; }
+.sr-tk.rd { stroke: #ff3b3b; }
+.sr-lbl { font-size: 15px; font-weight: 700; fill: #fff; text-anchor: middle; dominant-baseline: central; }
+.sr-in { fill: rgba(10, 11, 13, .55); stroke: rgba(255, 255, 255, .5); stroke-width: 1.4; }
+.sr-needle { transform-origin: 100px 100px; transition: transform .12s linear; }
+.sr-nd { fill: #ff3b3b; filter: drop-shadow(0 0 2px rgba(255, 59, 59, .5)); }
+.sr-unit { font-size: 11px; font-weight: 600; fill: rgba(255, 255, 255, .7); text-anchor: middle; dominant-baseline: central; letter-spacing: .5px; }
+.sr-spd { font-size: 40px; font-weight: 800; fill: #fff; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; letter-spacing: -1px; }
+.sr-spd.big { font-size: 34px; }
+.sr-gear-bg { fill: rgba(10, 11, 13, .7); stroke: #fff; stroke-width: 1.4; }
+.dash.street.rev .sr-gear-bg { stroke: var(--warn); }
+.sr-gear { font-size: 11px; font-weight: 800; fill: #fff; text-anchor: middle; dominant-baseline: central; }
+.sr-lamp { color: rgba(255, 255, 255, .22); fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: color .2s; }
+.sr-lamp.on { color: #fff; }
+.sr-lamp.bad { color: var(--bad); }
+.sr-fa.ab-t { stroke-width: 4; stroke: rgba(255, 255, 255, .14); }
+.sr-fa.ab-f { stroke-width: 4; stroke: #fff; }
+.sr-fuel.warn .sr-fa.ab-f { stroke: var(--warn); }
+.sr-fuel.bad .sr-fa.ab-f { stroke: var(--bad); }
+.sr-fic { color: #fff; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.sr-fpct { font-size: 9px; font-weight: 700; fill: rgba(255, 255, 255, .85); text-anchor: middle; dominant-baseline: central; }
+.dash.street.dark svg > :not(.sr-disc):not(.sr-rim) { opacity: .25; }
+.dash.street.dark .sr-nd { filter: none; }
+
+/* ==================== RACE: a racing-game rev dial ==================== */
+.dash.race { position: relative; width: 16rem; height: 16rem; }
+.dash.race .rc-dial { width: 100%; height: 100%; overflow: visible; }
+.dash.race .rc-fuel { position: absolute; left: -1.7rem; bottom: -.3rem; width: 4rem; height: 4rem; }
+.rc-rim { fill: none; stroke: rgba(255, 255, 255, .2); stroke-width: 1.2; }
+.rc-sw.ab-t { stroke: rgba(255, 255, 255, .07); stroke-width: 5; }
+.rc-sw.ab-f { stroke: rgba(255, 255, 255, .92); stroke-width: 5; stroke-linecap: butt; filter: drop-shadow(0 0 3px rgba(255, 255, 255, .55)); transition: stroke-dasharray .12s linear; }
+.dash.race.hot .rc-sw.ab-f { stroke: #ff3044; filter: drop-shadow(0 0 4px rgba(255, 48, 68, .8)); }
+.rc-red { fill: none; stroke-width: 9; opacity: .55; }
+.rc-redline { fill: none; stroke: #ff3044; stroke-width: 1.6; }
+.dash.race.hot .rc-red { opacity: 1; animation: rc-flash .16s steps(2) infinite; }
+@keyframes rc-flash { 50% { opacity: .45; } }
+.rc-tk { stroke: rgba(255, 255, 255, .42); stroke-width: 1.2; stroke-linecap: round; }
+.rc-tk.mj { stroke: #fff; stroke-width: 2.6; }
+.rc-tk.rd { stroke: #ff3044; }
+.rc-lbl { font-size: 15px; font-weight: 800; fill: #fff; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; }
+.rc-lbl.rd { fill: #ff3044; }
+.rc-tl { font-size: 5.5px; font-weight: 700; fill: rgba(255, 255, 255, .38); text-anchor: middle; letter-spacing: .6px; }
+.rc-in { fill: rgba(6, 7, 9, .7); stroke: rgba(255, 255, 255, .55); stroke-width: 1.3; }
+.rc-unit { font-size: 10.5px; font-weight: 600; fill: rgba(255, 255, 255, .7); text-anchor: middle; dominant-baseline: central; letter-spacing: .4px; }
+.rc-spd { font-size: 38px; font-weight: 800; fill: #fff; text-anchor: middle; dominant-baseline: central; font-variant-numeric: tabular-nums; letter-spacing: -1px; }
+.rc-spd.big { font-size: 33px; }
+.rc-gear { transform-origin: 100px 130px; }
+.rc-gear.pop { animation: rc-pop .28s var(--ease); }
+@keyframes rc-pop { 0% { transform: scale(1); } 35% { transform: scale(1.35); } 100% { transform: scale(1); } }
+.rc-gear-bg { fill: rgba(6, 7, 9, .85); stroke: #fff; stroke-width: 1.3; }
+.dash.race.rev .rc-gear-bg { stroke: var(--warn); }
+.dash.race.hot .rc-gear-bg { stroke: #ff3044; }
+.rc-gear-t { font-size: 10.5px; font-weight: 800; fill: #fff; text-anchor: middle; dominant-baseline: central; }
+/* the needle: rotated smoothly by value; the inner group shakes on the limiter / at top speed */
+.rc-needle { transform-origin: 100px 100px; transition: transform .12s linear; }
+.rc-shake { transform-origin: 100px 100px; }
+.dash.race.shake .rc-shake { animation: rc-shake .09s linear infinite; }
+.dash.race.hard .rc-shake { animation: rc-shake-hard .07s linear infinite; }
+@keyframes rc-shake { 0% { transform: rotate(0); } 25% { transform: rotate(1.4deg); } 50% { transform: rotate(-.6deg); } 75% { transform: rotate(1deg); } 100% { transform: rotate(0); } }
+@keyframes rc-shake-hard { 0% { transform: rotate(0); } 20% { transform: rotate(2.6deg); } 45% { transform: rotate(-1.4deg); } 70% { transform: rotate(2deg); } 100% { transform: rotate(0); } }
+.rc-nd { fill: #ff3044; filter: drop-shadow(0 0 2.5px rgba(255, 48, 68, .65)); }
+.rc-nd-hi { fill: rgba(255, 255, 255, .55); }
+.rc-band { fill: none; stroke: rgba(0, 0, 0, .55); stroke-width: 15; }
+.rc-lamp { color: rgba(255, 255, 255, .22); fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: color .2s; }
+.rc-lamp.on { color: #fff; }
+.rc-lamp.bad { color: #ff3044; }
+.rc-nos-t { fill: rgba(255, 255, 255, .1); opacity: 0; }
+.rc-nos { fill: #fff; opacity: 0; transition: width .2s linear; }
+.dash.race.nos .rc-nos-t, .dash.race.nos .rc-nos { opacity: 1; }
+.dash.race.nosOn .rc-nos { fill: #4fc3ff; filter: drop-shadow(0 0 3px rgba(79, 195, 255, .9)); }
+.dash.race.dark .rc-dial > :not(.rc-disc):not(.rc-rim):not(defs) { opacity: .25; }
+.dash.race.dark .rc-nd { filter: none; }

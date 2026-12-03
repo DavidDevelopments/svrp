@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Dracula quiet console -->
+<script>// Dracula quiet startup: keep diagnostics, suppress routine script/browser logging.
+(() => {
+    if (globalThis.__drQuietConsole) return;
+    globalThis.__drQuietConsole = true;
+    const diagnostic = /error|fail|exception|invalid|traceback|not found|missing|unable|cannot|could not|timed out|timeout|denied|refused|fatal|corrupt|does not exist|not started/i;
+    for (const method of ['log', 'info', 'debug']) {
+        const original = console[method].bind(console);
+        console[method] = (...args) => {
+            if (args.some(value => value instanceof Error || (typeof value === 'string' && diagnostic.test(value)))) original(...args);
+        };
+    }
+    // console.error, console.warn, uncaught exceptions and promise rejections stay available.
+})();
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>City config</title>
+<link rel="stylesheet" href="style.css">
+<script src="../adminconfig-bridge.js"></script>
+</head>
+<body>
+<main id="panel" hidden>
+    <header>
+        <div>
+            <p class="kicker">CITY CONFIG</p>
+            <h1>Server settings</h1>
+        </div>
+        <button id="close" type="button">CLOSE <kbd>ESC</kbd></button>
+    </header>
+    <div class="grid">
+        <section>
+            <h2>Language</h2>
+            <p class="hint">Framework, inventory, menus, notifications that use those texts, and the progress label.</p>
+            <div id="languages" class="choices"></div>
+        </section>
+        <section>
+            <h2>Currency</h2>
+            <p class="hint">Bank formatting and prices that read the city currency.</p>
+            <div id="currencies" class="choices"></div>
+        </section>
+        <section class="wide">
+            <h2>Server name</h2>
+            <input id="serverName" maxlength="48" autocomplete="off" spellcheck="false">
+        </section>
+        <section>
+            <h2>Accent</h2>
+            <div class="color-line" data-color="accent"></div>
+        </section>
+        <section>
+            <h2>Secondary</h2>
+            <div class="color-line" data-color="secondary"></div>
+        </section>
+    </div>
+    <footer>
+        <p id="status">Save stages settings for the next full server restart. No live changes.</p>
+        <button id="save" type="button">SAVE FOR RESTART</button>
+    </footer>
+</main>
+<script src="app.js"></script>
+
+</body>
+</html>
