@@ -6,7 +6,7 @@
     const resource =
         typeof GetParentResourceName === 'function'
             ? GetParentResourceName()
-            : query.get('resource') || 'dr-drivingschool';
+            : query.get('resource') || 'vision-drivingschool';
     const $ = (id) => document.getElementById(id);
     const esc = (value) =>
         String(value ?? '').replace(
@@ -121,12 +121,22 @@
         $('refresh').hidden = false;
         if (page === 'licenses') {
             intro(
-                'DRIVER SERVICES / YOUR ENTITLEMENTS',
-                'EARN YOUR INDEPENDENCE.',
-                'Choose a category. Study the rules, pass the knowledge test, then demonstrate your skills with an examiner.',
+                'SOCIAL DRIVING SCHOOL',
+                'PICK YOUR LICENCE',
+                'Study the rules, pass the knowledge test, then drive with an examiner.',
             );
             $('content').innerHTML =
-                `<div class="license-list">${(config.licenseTypes || []).map((entry) => `<article class="license"><div class="license-letter">${esc(entry.class)}</div><div><small class="${entry.hasLicense ? 'valid' : ''}">${entry.hasLicense ? '● ENTITLEMENT VALID' : entry.theoryPassed ? 'KNOWLEDGE TEST PASSED' : 'KNOWLEDGE + PRACTICAL ASSESSMENT'}</small><h2>${esc(entry.label)}</h2><p>${esc(entry.description)}</p></div><div><button data-service="${entry.hasLicense ? 'buyReplacementCard' : entry.theoryPassed ? 'startPractical' : 'requestExam'}" data-license="${esc(entry.id)}">${entry.hasLicense ? 'ISSUE / REPLACE CARD' : entry.theoryPassed ? 'START PRACTICAL' : 'TAKE KNOWLEDGE TEST'} ↗</button><div class="cost">${entry.hasLicense ? cash(config.replacementCardPrice) + ' · PRINT FEE' : entry.theoryPassed ? 'READY FOR YOUR EXAMINER' : cash(entry.price) + ' · EXAM FEE'}</div><button class="study" data-study="${esc(entry.id)}">READ THE HANDBOOK →</button></div></article>`).join('')}</div>`;
+                `<div class="tiles">${(config.licenseTypes || [])
+                    .map((entry) => {
+                        const held = !!entry.hasLicense,
+                            theory = held || !!entry.theoryPassed;
+                        const service = held ? 'buyReplacementCard' : theory ? 'startPractical' : 'requestExam';
+                        const action = held ? 'REPLACE CARD' : theory ? 'START PRACTICAL' : 'START TEST';
+                        const price = held ? cash(config.replacementCardPrice) : theory ? 'PAID' : cash(entry.price);
+                        const note = held ? 'Print fee' : theory ? 'Ready for your examiner' : 'Exam fee';
+                        return `<article class="tile ${theory && !held ? 'active' : ''} ${held ? 'held' : ''}"><span class="ghost" aria-hidden="true">${esc(entry.class)}</span><div class="tile-top"><small>CLASS ${esc(entry.class)}${held ? ' · <em>LICENSED</em>' : ''}</small><h2>${esc(entry.label)}</h2><p>${esc(entry.description)}</p></div><ol class="steps"><li><i class="${theory ? 'done' : ''}"></i>Theory</li><li><i class="${held ? 'done' : ''}"></i>Practical</li><li><i class="${held ? 'done' : ''}"></i>Card</li></ol><div class="tile-foot"><div class="price"><b>${price}</b><small>${note}</small></div><button class="${held ? 'ghost-btn' : 'primary'}" data-service="${service}" data-license="${esc(entry.id)}">${action}</button></div><button class="study" data-study="${esc(entry.id)}">Read the handbook →</button></article>`;
+                    })
+                    .join('')}</div>`;
         } else if (page === 'identity') {
             intro(
                 'CITIZEN SERVICES / OFFICIAL DOCUMENTS',
@@ -370,7 +380,7 @@
         if (d.schoolTerminal === 'key' && dui && live) keyboard(d);
         switch (d.action) {
             case 'showMenu':
-                if (!dui && !preview) return;
+                if (!dui && !preview && !d.npc) return;
                 lock(false);
                 revision++;
                 busy = false;

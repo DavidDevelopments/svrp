@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en">
     <head>
-<!-- Dracula quiet console -->
-<script>// Dracula quiet startup: keep diagnostics, suppress routine script/browser logging.
+<!-- Vision quiet console -->
+<script>// Vision quiet startup: keep diagnostics, suppress routine script/browser logging.
 (() => {
     if (globalThis.__drQuietConsole) return;
     globalThis.__drQuietConsole = true;
@@ -27,7 +27,7 @@
         <section id="terminal" hidden>
             <header class="system-bar">
                 <strong>SA / DMV</strong
-                ><span>VESPUCCI CITY HALL · TRAINING CLASSROOM</span
+                ><span>DRIVING SCHOOL</span
                 ><time id="clock"></time>
             </header>
             <div id="idle">
@@ -42,49 +42,31 @@
                 </div>
             </div>
             <div id="desktop" hidden>
-                <aside>
-                    <div class="brand">
-                        DMV<span>DEPARTMENT OF<br />MOTOR VEHICLES</span>
-                    </div>
-                    <nav>
-                        <button data-page="licenses" class="selected">
-                            01 <span>DRIVING LICENSES</span></button
-                        ><button data-page="identity">
-                            02 <span>IDENTITY SERVICES</span></button
-                        ><button data-page="guide">
-                            03 <span>BEFORE YOU DRIVE</span>
+                <main class="panel">
+                    <header class="panel-head">
+                        <img class="logo" src="images/social-logo.png" alt="" />
+                        <div class="titles">
+                            <span id="eyebrow" class="eyebrow">DRIVER SERVICES</span>
+                            <h1 id="heading">PICK YOUR LICENCE</h1>
+                        </div>
+                        <nav class="pills" aria-label="Sections">
+                            <button data-page="licenses" class="selected">Licences</button
+                            ><button data-page="identity">ID card</button
+                            ><button data-page="guide">Handbook</button>
+                        </nav>
+                        <button id="refresh" class="icon-btn" title="Refresh" aria-label="Refresh">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg>
                         </button>
-                    </nav>
-                    <div class="office">
-                        <small>YOUR LOCAL OFFICE</small><b>VESPUCCI</b
-                        ><span>City Hall / Training Class</span>
-                        <p>
-                            Official state credentials.<br />Issued to your
-                            current character.
-                        </p>
-                    </div>
-                    <button id="exit">↩ END SESSION</button>
-                </aside>
-                <main>
-                    <div class="page-label">
-                        <span id="eyebrow">DRIVER SERVICES</span
-                        ><span class="secure">● SECURE SESSION</span>
-                    </div>
-                    <div class="title-row">
-                        <h1 id="heading">YOUR NEXT CHAPTER.</h1>
-                        <button id="refresh" title="Refresh entitlements">
-                            ↻ REFRESH
+                        <button id="exit" class="icon-btn" title="Close" aria-label="Close">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
                         </button>
-                    </div>
+                    </header>
                     <p id="intro"></p>
                     <div id="content"></div>
                     <div id="status" role="status"></div>
-                    <footer>
-                        <span>SAN ANDREAS DMV <b> / </b> VESPUCCI OFFICE</span
-                        ><span
-                            ><kbd>TAB</kbd> SELECT <kbd>↵</kbd> CONFIRM
-                            <kbd>ESC</kbd> EXIT</span
-                        >
+                    <footer class="panel-foot">
+                        <span>Progress is saved to your character. Fees are charged when a test starts.</span>
+                        <span class="keys"><b>TAB</b> Move <b>ENTER</b> Select <b>ESC</b> Close</span>
                     </footer>
                 </main>
             </div>

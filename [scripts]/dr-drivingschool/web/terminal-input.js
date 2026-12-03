@@ -29,7 +29,7 @@
     const resource =
         typeof GetParentResourceName === 'function'
             ? GetParentResourceName()
-            : 'dr-drivingschool';
+            : 'vision-drivingschool';
     let active = false,
         session = 0,
         move = null,
