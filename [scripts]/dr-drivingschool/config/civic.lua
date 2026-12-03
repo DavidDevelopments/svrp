@@ -1,8 +1,9 @@
 -- Instructor computer in the Vespucci City Hall training classroom.
+-- DISABLED: everything runs from the driving school NPC (Config.Menu.npcCoords) instead.
 -- MLO instance rotation is used directly (-50 degrees); unlike ordinary entities,
 -- its quaternion must NOT be inverted. Computer is beside the printer and chair.
 Config.Terminal = {
-    enabled = true,
+    enabled = false,
     coords = vector3(-1299.412595, -571.865720, 34.241956),
     model = 'prop_trailer_monitor_01',
     heading = 40.0, -- MLO rotation -50 degrees + inverted ordinary entity rotation 90 degrees.
@@ -28,24 +29,41 @@ Config.Terminal = {
 }
 Config.IdentityCard = { item = 'id_card', price = 500, validityYears = 5 }
 Config.CardValidityYears = 5
-Config.Menu.npcEnabled = false
-Config.Menu.coords = vector4(-1298.680043, -572.295361, 33.3738, 40.0)
+-- cad-identity link: ID and licence cards are given as cad-identity items and open its card UI.
+-- Set enabled = false to go back to the driving school's own cards.
+Config.CadIdentity = {
+    enabled = true,
+    idItem = 'idcard', -- ID card sold from the NPC menu
+    licenseItems = { -- licence -> cad-identity card; classes sharing a card are listed together ("A / B / C E")
+        drive_b = 'drivinglicense',
+        drive_a = 'drivinglicense',
+        drive_c = 'drivinglicense',
+        drive_boat = 'drivinglicense',
+        drive_h = 'flyinglicense',
+        drive_plane = 'flyinglicense',
+    },
+}
+Config.Menu.npcEnabled = true
+-- Driving school NPC position (x, y, z, heading). Z is ground level; the ped is snapped to the ground.
+Config.Menu.npcCoords = vector4(-646.56, -2242.2, 4.84, 352.41)
+-- Blip location and where the player is returned after the practical exam (just in front of the NPC, facing it)
+Config.Menu.coords = vector4(-646.35, -2240.71, 5.84, 172.41)
 Config.NPCCamera.enabled = false
 -- Existing practical routes, vehicles, hazards and prices are retained.
 Config.Functions.onPracticalPassedServer = function(source, data)
     local issued, message = CivicIssueLicenseCard(source, data.licenseName)
     if not issued then
         TriggerClientEvent(
-            'dr-drivingschool:client:notice',
+            'vision-drivingschool:client:notice',
             source,
-            'Your license is recorded. Collect the card at the classroom computer. ' .. (message or ''),
+            'Your license is recorded. Get the card from the driving school instructor (Replace card). ' .. (message or ''),
             'inform'
         )
     end
 end
 Config.Functions.notify = function(first, second, third)
     if IsDuplicityVersion() then
-        TriggerClientEvent('dr-drivingschool:client:notice', first, second, third or 'inform')
+        TriggerClientEvent('vision-drivingschool:client:notice', first, second, third or 'inform')
     elseif GetResourceState('dr-notify') == 'started' then
         exports['dr-notify']:Notify(second, first, 5000)
     else

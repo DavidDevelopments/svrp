@@ -2,8 +2,8 @@ shared_script '@adminconfig/shared/runtime.lua'
 -- Quiet policy runs before framework imports and resource scripts.
 shared_script 'dr_quiet_runtime.lua'
 
-author 'Dracula'
-description 'Drivingschool for Dracula V6'
+author 'Vision'
+description 'Drivingschool for Vision'
 fx_version 'cerulean'
 game 'gta5'
 lua54 "yes"
@@ -63,8 +63,8 @@ escrow_ignore {
 
 dependencies {
     'oxmysql',
-    'ox_lib',
-    'interact'
+    'ox_lib'
+    -- 'interact' is optional: used for the terminal if started, otherwise ox_target is used
 }
 dependency '/assetpacks'
 dependency 'adminconfig'

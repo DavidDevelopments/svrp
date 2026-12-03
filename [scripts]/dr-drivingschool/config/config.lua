@@ -7,7 +7,7 @@ Config.SpeedType = 'kmh' -- 'kmh' or 'mph'
 
 Config.Menu = {
     model = 'u_m_m_jewelsec_01', -- https://docs.fivem.net/docs/game-references/ped-models/
-    coords = vector4(-650.24, -2243.51, 5.93, 318.0),
+    coords = vector4(-646.56, -2242.2, 4.84, 352.41), -- overridden in civic.lua (see Config.Menu.npcCoords there)
     scenario = 'WORLD_HUMAN_CLIPBOARD', -- https://wiki.rage.mp/wiki/Scenarios
     blip = { -- https://docs.fivem.net/docs/game-references/blips/
         enabled = true,
@@ -444,7 +444,7 @@ Config.Functions = {
 
                 local ok, response = exports['ox_inventory']:AddItem(source, itemName, 1, metadata)
                 if not ok then
-                    print(('[dr-drivingschool] Failed to give %s to %s (%s)'):format(itemName, source, response or 'unknown'))
+                    print(('[vision-drivingschool] Failed to give %s to %s (%s)'):format(itemName, source, response or 'unknown'))
                 end
             end
         elseif GetResourceState('cs_license') == 'started' then
