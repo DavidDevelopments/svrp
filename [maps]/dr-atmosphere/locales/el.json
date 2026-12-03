@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Ανελκυστήρας",
+  "elevator_notify_title": "Ανελκυστήρας",
+  "elevator_notify_arrived": "Φτάσατε στον προορισμό σας",
+  "elevator_block_a": "Διαμερίσματα Μπλοκ-A",
+  "elevator_block_b": "Διαμερίσματα Μπλοκ-B",
+  "elevator_floor_ground": "Ισόγειο",
+  "elevator_floor": "Όροφος %s",
+  "elevator_floor_rooftop": "Ταράτσα",
+  "elevator_desc_lobby": "Λόμπι & Ρεσεψιόν",
+  "elevator_desc_apartments": "Διαμερίσματα κατοίκων",
+  "elevator_desc_rooftop": "Ελικοδρόμιο & Πρόσβαση συντήρησης"
+}

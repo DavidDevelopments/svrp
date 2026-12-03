@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<CMapTypes>
+  <extensions />
+  <archetypes>
+    <Item type="CBaseArchetypeDef">
+      <lodDist value="35" />
+      <flags value="32" />
+      <specialAttribute value="0" />
+      <bsRadius value="0.552" />
+      <hdTextureDist value="35" />
+      <bbMin x="-0.27" y="-0.027" z="-0.48" />
+      <bbMax x="0.27" y="0" z="0.48" />
+      <bsCentre x="0" y="-0.013" z="0" />
+      <name>atmosphere_dui_panel</name>
+      <textureDictionary>atmosphere_dui_panel</textureDictionary>
+      <clipDictionary />
+      <drawableDictionary />
+      <physicsDictionary />
+      <assetType>ASSET_TYPE_DRAWABLE</assetType>
+      <assetName>atmosphere_dui_panel</assetName>
+      <extensions />
+    </Item>
+  </archetypes>
+  <name>atmosphere_dui_panel</name>
+  <dependencies />
+  <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

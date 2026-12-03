@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Aufzug",
+  "elevator_notify_title": "Aufzug",
+  "elevator_notify_arrived": "Sie haben Ihr Ziel erreicht",
+  "elevator_block_a": "Block-A Wohnungen",
+  "elevator_block_b": "Block-B Wohnungen",
+  "elevator_floor_ground": "Erdgeschoss",
+  "elevator_floor": "Etage %s",
+  "elevator_floor_rooftop": "Dachterrasse",
+  "elevator_desc_lobby": "Lobby & Empfang",
+  "elevator_desc_apartments": "Bewohnerwohnungen",
+  "elevator_desc_rooftop": "Helipad & Wartungszugang"
+}

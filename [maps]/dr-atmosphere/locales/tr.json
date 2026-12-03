@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Asansör",
+  "elevator_notify_title": "Asansör",
+  "elevator_notify_arrived": "Hedefinize ulaştınız",
+  "elevator_block_a": "Blok-A Daireleri",
+  "elevator_block_b": "Blok-B Daireleri",
+  "elevator_floor_ground": "Zemin Kat",
+  "elevator_floor": "Kat %s",
+  "elevator_floor_rooftop": "Çatı",
+  "elevator_desc_lobby": "Lobi ve Resepsiyon",
+  "elevator_desc_apartments": "Konut Daireleri",
+  "elevator_desc_rooftop": "Helipad ve Bakım Girişi"
+}

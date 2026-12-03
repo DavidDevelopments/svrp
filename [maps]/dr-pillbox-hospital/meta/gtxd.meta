@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapParentTxds>
+  <txdRelationships>
+    <Item>
+      <parent>chuz_is_medical_center_exterior_a</parent>
+      <child>atx_emgcy_props</child>
+    </Item>
+    <Item>
+      <parent>atx_emgcy_props</parent>
+      <child>atx_emgcy_decals</child>
+    </Item>
+    <Item>
+      <parent>atx_emgcy_decals</parent>
+      <child>atx_emgcy_details</child>
+    </Item>
+    <Item>
+      <parent>atx_emgcy_details</parent>
+      <child>atx_emgcy_base</child>
+    </Item>
+  </txdRelationships>
+</CMapParentTxds>

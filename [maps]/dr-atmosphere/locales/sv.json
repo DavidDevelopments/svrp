@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Hiss",
+  "elevator_notify_title": "Hiss",
+  "elevator_notify_arrived": "Du har nått din destination",
+  "elevator_block_a": "Block-A Lägenheter",
+  "elevator_block_b": "Block-B Lägenheter",
+  "elevator_floor_ground": "Bottenvåning",
+  "elevator_floor": "Våning %s",
+  "elevator_floor_rooftop": "Tak",
+  "elevator_desc_lobby": "Lobby & Reception",
+  "elevator_desc_apartments": "Boendelägenheter",
+  "elevator_desc_rooftop": "Helipad & Underhållsaccess"
+}

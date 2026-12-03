@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Лифт",
+  "elevator_notify_title": "Лифт",
+  "elevator_notify_arrived": "Вы прибыли в пункт назначения",
+  "elevator_block_a": "Апартаменты Блок-A",
+  "elevator_block_b": "Апартаменты Блок-B",
+  "elevator_floor_ground": "Первый этаж",
+  "elevator_floor": "Этаж %s",
+  "elevator_floor_rooftop": "Крыша",
+  "elevator_desc_lobby": "Лобби и ресепшен",
+  "elevator_desc_apartments": "Жилые апартаменты",
+  "elevator_desc_rooftop": "Вертолётная площадка и доступ для обслуживания"
+}

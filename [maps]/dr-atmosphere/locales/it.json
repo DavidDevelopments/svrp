@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Ascensore",
+  "elevator_notify_title": "Ascensore",
+  "elevator_notify_arrived": "Hai raggiunto la destinazione",
+  "elevator_block_a": "Appartamenti Blocco-A",
+  "elevator_block_b": "Appartamenti Blocco-B",
+  "elevator_floor_ground": "Piano terra",
+  "elevator_floor": "Piano %s",
+  "elevator_floor_rooftop": "Tetto",
+  "elevator_desc_lobby": "Lobby e reception",
+  "elevator_desc_apartments": "Appartamenti residenziali",
+  "elevator_desc_rooftop": "Eliporto e accesso manutenzione"
+}

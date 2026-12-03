@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Dracula quiet console -->
+<script>// Dracula quiet startup: keep diagnostics, suppress routine script/browser logging.
+(() => {
+    if (globalThis.__drQuietConsole) return;
+    globalThis.__drQuietConsole = true;
+    const diagnostic = /error|fail|exception|invalid|traceback|not found|missing|unable|cannot|could not|timed out|timeout|denied|refused|fatal|corrupt|does not exist|not started/i;
+    for (const method of ['log', 'info', 'debug']) {
+        const original = console[method].bind(console);
+        console[method] = (...args) => {
+            if (args.some(value => value instanceof Error || (typeof value === 'string' && diagnostic.test(value)))) original(...args);
+        };
+    }
+    // console.error, console.warn, uncaught exceptions and promise rejections stay available.
+})();
+</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atmosphere Elevator</title><link rel="stylesheet" href="style.css"><script>if(!location.search.includes('generation='))document.documentElement.classList.add('shell')</script><script src="../../adminconfig-bridge.js"></script>
+</head>
+<body>
+  <div id="catcher"></div>
+  <main class="panel">
+    <header><div class="brand"><span class="mark">A</span><div><h1>ATMOSPHERE</h1><p>ELEVATOR <span id="block">—</span></p></div></div><div class="clock"><time id="time">--:--</time><span id="date"></span></div></header>
+    <section class="display"><span class="eyebrow">CURRENT FLOOR</span><div id="current">G</div><span id="current-label">Ground Floor / Lobby</span><div class="display-line"></div></section>
+    <section class="destinations"><div class="section-heading"><h2>Select Floor</h2><span id="selection">CHOOSE A DESTINATION</span></div><div id="grid" class="grid"></div><div class="special"><button id="ground" class="floor ground" type="button"><span>G</span>Ground Floor</button><button id="roof" class="floor roof" type="button">R<span>Roof</span></button></div></section>
+    <section class="status"><div><span class="eyebrow">CAPACITY</span><strong>8 persons <span>· 630 kg</span></strong></div><div class="status-right"><span class="eyebrow">ELEVATOR STATUS</span><strong><i id="status-light"></i><span id="status">IDLE</span></strong></div></section>
+    <p id="feedback" role="status">Press E near the panel to select a floor.</p>
+    <button id="confirm" class="confirm" type="button" disabled>Confirm <span>→</span></button>
+    <nav class="controls" aria-label="Elevator controls">
+      <button type="button" data-action="stop"><b class="stop-icon">■</b><span>Stop</span></button>
+      <button type="button" data-action="help"><b>?</b><span>Help</span></button>
+    </nav>
+    <footer>ESC / BACKSPACE TO CLOSE <span>ATMOSPHERE RESIDENCES</span></footer>
+  </main><script src="app.js"></script>
+
+</body></html>

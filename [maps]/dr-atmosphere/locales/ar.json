@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] المصعد",
+  "elevator_notify_title": "المصعد",
+  "elevator_notify_arrived": "لقد وصلت إلى وجهتك",
+  "elevator_block_a": "شقق المبنى أ",
+  "elevator_block_b": "شقق المبنى ب",
+  "elevator_floor_ground": "الطابق الأرضي",
+  "elevator_floor": "الطابق %s",
+  "elevator_floor_rooftop": "السطح",
+  "elevator_desc_lobby": "الردهة والاستقبال",
+  "elevator_desc_apartments": "شقق سكنية",
+  "elevator_desc_rooftop": "مهبط طائرات وهبوط الصيانة"
+}

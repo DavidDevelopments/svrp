@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapParentTxds>
+  <txdRelationships>
+  <Item>
+      <parent>subham_atmosphere_ext_txd</parent>
+      <child>subham_atmosphere_reception_txd</child>
+    </Item>
+    <Item>
+      <parent>subham_atmosphere_reception_txd</parent>
+      <child>subham_atmosphere_corridor01_txd</child>
+    </Item>
+    <Item>
+      <parent>subham_atmosphere_corridor01_txd</parent>
+      <child>subham_atmosphere_regular01_txd</child>
+    </Item>
+    <Item>
+      <parent>subham_atmosphere_regular01_txd</parent>
+      <child>subham_atmosphere_floor_11_txd</child>
+    </Item>
+    <Item>
+      <parent>subham_atmosphere_floor_11_txd</parent>
+      <child>subham_atmosphere_luxury01_txd</child>
+    </Item>
+    <Item>
+      <parent>subham_atmosphere_luxury01_txd</parent>
+      <child>subham_atmosphere_luxury02_txd</child>
+    </Item>
+    <Item>
+      <parent>subham_atmosphere_luxury02_txd</parent>
+      <child>subham_atmosphere_directories_txd</child>
+    </Item>
+    <Item>
+      <parent>subham_atmosphere_directories_txd</parent>
+      <child>subham_atmosphere_regular_props_txd</child>
+    </Item>
+    <Item>
+      <parent>subham_atmosphere_regular_props_txd</parent>
+      <child>subham_atmosphere_luxury_props_txd</child>
+    </Item>
+    <Item>
+      <parent>subham_atmosphere_luxury_props_txd</parent>
+      <child>subham_atmosphere_terrace_props_txd</child>
+    </Item>
+  </txdRelationships>
+</CMapParentTxds>

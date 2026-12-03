@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Lift",
+  "elevator_notify_title": "Lift",
+  "elevator_notify_arrived": "Megérkeztél a célállomásra",
+  "elevator_block_a": "A-blokk lakások",
+  "elevator_block_b": "B-blokk lakások",
+  "elevator_floor_ground": "Földszint",
+  "elevator_floor": "%s. emelet",
+  "elevator_floor_rooftop": "Tetőterasz",
+  "elevator_desc_lobby": "Előcsarnok és recepció",
+  "elevator_desc_apartments": "Lakóapartmanok",
+  "elevator_desc_rooftop": "Helipad és karbantartási hozzáférés"
+}

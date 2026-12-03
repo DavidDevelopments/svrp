@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Elevator",
+  "elevator_notify_title": "Elevator",
+  "elevator_notify_arrived": "Du er ankommet til din destination",
+  "elevator_block_a": "Blok-A Lejligheder",
+  "elevator_block_b": "Blok-B Lejligheder",
+  "elevator_floor_ground": "Stueetage",
+  "elevator_floor": "Etage %s",
+  "elevator_floor_rooftop": "Tagterrasse",
+  "elevator_desc_lobby": "Lobby & Reception",
+  "elevator_desc_apartments": "Beboerlejligheder",
+  "elevator_desc_rooftop": "Helipad & Vedligeholdelsesadgang"
+}

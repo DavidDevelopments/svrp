@@ -1,0 +1,34 @@
+-- Read-only inspection: does not move, spawn, hide or delete anything.
+local candidates={'subham_atmosphere_lift','v_ilev_tow_doorliftb'}
+for i=0,21 do candidates[#candidates+1]=('subham_atmosphere_lift_floor_%02d'):format(i) end
+local names={}
+for _,name in ipairs(candidates) do names[joaat(name)]=name end
+local function point(p) return {x=p.x,y=p.y,z=p.z} end
+RegisterCommand('liftinspect',function(_,args)
+    if not lib.callback.await('atmosphere:lift:inspectAllowed',false) then
+        lib.notify({description='Requires atmosphere.elevator.inspect ACE permission.',type='error'})
+        return
+    end
+    local radius=math.max(1,math.min(tonumber(args[1]) or 8,30))
+    local ped=PlayerPedId()
+    local origin=GetEntityCoords(ped)
+    local result={player=point(origin),heading=GetEntityHeading(ped),interior=GetInteriorFromEntity(ped),objects={}}
+    for _,entity in ipairs(GetGamePool('CObject')) do
+        local coords=GetEntityCoords(entity)
+        if #(coords-origin)<=radius then
+            local model=GetEntityModel(entity)
+            local lo,hi=GetModelDimensions(model)
+            result.objects[#result.objects+1]={
+                model=names[model] or model,search=point(coords),closed=point(coords),
+                heading=GetEntityHeading(entity),rotation=point(GetEntityRotation(entity,2)),
+                bounds={min=point(lo),max=point(hi)},networked=NetworkGetEntityIsNetworked(entity),
+                collisionLoaded=HasCollisionLoadedAroundEntity(entity),distance=#(coords-origin)
+            }
+        end
+    end
+    table.sort(result.objects,function(a,b) return a.distance<b.distance end)
+    local text=json.encode(result,{indent=true})
+    print('[Elevator inspection] '..text)
+    lib.setClipboard(text)
+    lib.notify({title='Elevator inspection',description=('%d objects copied to clipboard and printed in F8. Capture cabin, each landing, and doors.'):format(#result.objects),type='success'})
+end,false)

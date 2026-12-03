@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Dvigalo",
+  "elevator_notify_title": "Dvigalo",
+  "elevator_notify_arrived": "Prispeli ste na cilj",
+  "elevator_block_a": "Apartmaji Blok-A",
+  "elevator_block_b": "Apartmaji Blok-B",
+  "elevator_floor_ground": "Pritličje",
+  "elevator_floor": "Nadstropje %s",
+  "elevator_floor_rooftop": "Streha",
+  "elevator_desc_lobby": "Lobi in recepcija",
+  "elevator_desc_apartments": "Stanovanjski apartmaji",
+  "elevator_desc_rooftop": "Helipad in dostop za vzdrževanje"
+}

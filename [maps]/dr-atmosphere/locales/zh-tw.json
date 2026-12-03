@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] 電梯",
+  "elevator_notify_title": "電梯",
+  "elevator_notify_arrived": "您已到達目的地",
+  "elevator_block_a": "A棟公寓",
+  "elevator_block_b": "B棟公寓",
+  "elevator_floor_ground": "一樓",
+  "elevator_floor": "%s 樓",
+  "elevator_floor_rooftop": "屋頂",
+  "elevator_desc_lobby": "大廳與櫃檯",
+  "elevator_desc_apartments": "住戶公寓",
+  "elevator_desc_rooftop": "直升機停機坪與維修通道"
+}

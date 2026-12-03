@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Lift",
+  "elevator_notify_title": "Lift",
+  "elevator_notify_arrived": "Olete jõudnud sihtkohta",
+  "elevator_block_a": "Blokk-A korterid",
+  "elevator_block_b": "Blokk-B korterid",
+  "elevator_floor_ground": "Esimene korrus",
+  "elevator_floor": "Korrus %s",
+  "elevator_floor_rooftop": "Katus",
+  "elevator_desc_lobby": "Fuajee ja vastuvõtt",
+  "elevator_desc_apartments": "Elanikukorterid",
+  "elevator_desc_rooftop": "Helipad ja hooldusjuurdepääs"
+}

@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Elevator",
+  "elevator_notify_title": "Elevator",
+  "elevator_notify_arrived": "You have reached your destination",
+  "elevator_block_a": "Block-A Apartments",
+  "elevator_block_b": "Block-B Apartments",
+  "elevator_floor_ground": "Ground Floor",
+  "elevator_floor": "Floor %s",
+  "elevator_floor_rooftop": "Rooftop",
+  "elevator_desc_lobby": "Lobby & Reception",
+  "elevator_desc_apartments": "Resident Apartments",
+  "elevator_desc_rooftop": "Helipad & Maintenance Access"
+}

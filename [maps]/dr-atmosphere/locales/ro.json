@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Lift",
+  "elevator_notify_title": "Lift",
+  "elevator_notify_arrived": "Ai ajuns la destinație",
+  "elevator_block_a": "Apartamente Bloc-A",
+  "elevator_block_b": "Apartamente Bloc-B",
+  "elevator_floor_ground": "Parter",
+  "elevator_floor": "Etajul %s",
+  "elevator_floor_rooftop": "Acoperiș",
+  "elevator_desc_lobby": "Lobby și recepție",
+  "elevator_desc_apartments": "Apartamente rezidențiale",
+  "elevator_desc_rooftop": "Helipad și acces mentenanță"
+}

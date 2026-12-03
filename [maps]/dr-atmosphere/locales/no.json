@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Heis",
+  "elevator_notify_title": "Heis",
+  "elevator_notify_arrived": "Du har ankommet destinasjonen",
+  "elevator_block_a": "Blokk-A Leiligheter",
+  "elevator_block_b": "Blokk-B Leiligheter",
+  "elevator_floor_ground": "Første etasje",
+  "elevator_floor": "Etasje %s",
+  "elevator_floor_rooftop": "Tak",
+  "elevator_desc_lobby": "Lobby og resepsjon",
+  "elevator_desc_apartments": "Beboerlejligheter",
+  "elevator_desc_rooftop": "Helipad og vedlikeholdsadgang"
+}

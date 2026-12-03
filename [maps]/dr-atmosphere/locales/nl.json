@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Lift",
+  "elevator_notify_title": "Lift",
+  "elevator_notify_arrived": "Je bent aangekomen op je bestemming",
+  "elevator_block_a": "Blok-A Appartementen",
+  "elevator_block_b": "Blok-B Appartementen",
+  "elevator_floor_ground": "Begane grond",
+  "elevator_floor": "Verdieping %s",
+  "elevator_floor_rooftop": "Dakterras",
+  "elevator_desc_lobby": "Lobby & Receptie",
+  "elevator_desc_apartments": "Bewonersappartementen",
+  "elevator_desc_rooftop": "Helipad & Onderhoudstoegang"
+}

@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] エレベーター",
+  "elevator_notify_title": "エレベーター",
+  "elevator_notify_arrived": "目的地に到着しました",
+  "elevator_block_a": "ブロックAアパート",
+  "elevator_block_b": "ブロックBアパート",
+  "elevator_floor_ground": "1階",
+  "elevator_floor": "%s階",
+  "elevator_floor_rooftop": "屋上",
+  "elevator_desc_lobby": "ロビー＆受付",
+  "elevator_desc_apartments": "居住者アパート",
+  "elevator_desc_rooftop": "ヘリパッド＆メンテナンス入口"
+}

@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] ლიფტი",
+  "elevator_notify_title": "ლიფტი",
+  "elevator_notify_arrived": "თქვენ მიაღწიეთ დანიშნულების ადგილს",
+  "elevator_block_a": "ბლოკი-A ბინები",
+  "elevator_block_b": "ბლოკი-B ბინები",
+  "elevator_floor_ground": "პირველი სართული",
+  "elevator_floor": "სართული %s",
+  "elevator_floor_rooftop": "სახურავი",
+  "elevator_desc_lobby": "ლობი და რეცეფცია",
+  "elevator_desc_apartments": "საცხოვრებელი ბინები",
+  "elevator_desc_rooftop": "ჰელიპადი და ტექნიკური შესვლა"
+}

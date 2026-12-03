@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Hissi",
+  "elevator_notify_title": "Hissi",
+  "elevator_notify_arrived": "Olet saapunut määränpäähän",
+  "elevator_block_a": "Lohko-A asunnot",
+  "elevator_block_b": "Lohko-B asunnot",
+  "elevator_floor_ground": "Pohjakerros",
+  "elevator_floor": "Kerros %s",
+  "elevator_floor_rooftop": "Katto",
+  "elevator_desc_lobby": "Aula ja vastaanotto",
+  "elevator_desc_apartments": "Asukas asunnot",
+  "elevator_desc_rooftop": "Helipad ja huoltokäynti"
+}

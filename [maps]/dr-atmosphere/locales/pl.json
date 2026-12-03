@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Winda",
+  "elevator_notify_title": "Winda",
+  "elevator_notify_arrived": "Dotarłeś do celu",
+  "elevator_block_a": "Apartamenty Blok-A",
+  "elevator_block_b": "Apartamenty Blok-B",
+  "elevator_floor_ground": "Parter",
+  "elevator_floor": "Piętro %s",
+  "elevator_floor_rooftop": "Dach",
+  "elevator_desc_lobby": "Lobby i recepcja",
+  "elevator_desc_apartments": "Apartamenty mieszkalne",
+  "elevator_desc_rooftop": "Helipad i dostęp serwisowy"
+}

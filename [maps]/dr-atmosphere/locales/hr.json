@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Dizalo",
+  "elevator_notify_title": "Dizalo",
+  "elevator_notify_arrived": "Stigli ste na odredište",
+  "elevator_block_a": "Apartmani Blok-A",
+  "elevator_block_b": "Apartmani Blok-B",
+  "elevator_floor_ground": "Prizemlje",
+  "elevator_floor": "Kat %s",
+  "elevator_floor_rooftop": "Krov",
+  "elevator_desc_lobby": "Lobi i recepcija",
+  "elevator_desc_apartments": "Stambeni apartmani",
+  "elevator_desc_rooftop": "Heliodrom i pristup održavanju"
+}

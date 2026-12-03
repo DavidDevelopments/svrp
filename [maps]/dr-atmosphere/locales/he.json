@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] מעלית",
+  "elevator_notify_title": "מעלית",
+  "elevator_notify_arrived": "הגעת ליעד שלך",
+  "elevator_block_a": "דירות בלוק-A",
+  "elevator_block_b": "דירות בלוק-B",
+  "elevator_floor_ground": "קומת קרקע",
+  "elevator_floor": "קומה %s",
+  "elevator_floor_rooftop": "גג",
+  "elevator_desc_lobby": "לובי וקבלה",
+  "elevator_desc_apartments": "דירות מגורים",
+  "elevator_desc_rooftop": "מנחת מסוקים וגישת תחזוקה"
+}

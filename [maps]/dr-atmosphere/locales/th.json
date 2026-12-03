@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] ลิฟต์",
+  "elevator_notify_title": "ลิฟต์",
+  "elevator_notify_arrived": "คุณถึงจุดหมายแล้ว",
+  "elevator_block_a": "อพาร์ตเมนต์บล็อก A",
+  "elevator_block_b": "อพาร์ตเมนต์บล็อก B",
+  "elevator_floor_ground": "ชั้นล่าง",
+  "elevator_floor": "ชั้น %s",
+  "elevator_floor_rooftop": "ดาดฟ้า",
+  "elevator_desc_lobby": "ล็อบบี้และแผนกต้อนรับ",
+  "elevator_desc_apartments": "อพาร์ตเมนต์ที่พักอาศัย",
+  "elevator_desc_rooftop": "ลานฮลิคอปเตอร์และทางเข้าซ่อมบำรุง"
+}

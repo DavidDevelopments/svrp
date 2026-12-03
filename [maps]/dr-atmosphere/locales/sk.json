@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Výťah",
+  "elevator_notify_title": "Výťah",
+  "elevator_notify_arrived": "Dorazili ste do cieľa",
+  "elevator_block_a": "Apartmány Blok-A",
+  "elevator_block_b": "Apartmány Blok-B",
+  "elevator_floor_ground": "Prízemie",
+  "elevator_floor": "Poschodie %s",
+  "elevator_floor_rooftop": "Strecha",
+  "elevator_desc_lobby": "Lobby a recepcia",
+  "elevator_desc_apartments": "Obytné apartmány",
+  "elevator_desc_rooftop": "Heliport a prístup k údržbe"
+}

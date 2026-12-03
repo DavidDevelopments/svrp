@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Liftas",
+  "elevator_notify_title": "Liftas",
+  "elevator_notify_arrived": "Pasiekėte kelionės tikslą",
+  "elevator_block_a": "A bloko butai",
+  "elevator_block_b": "B bloko butai",
+  "elevator_floor_ground": "Pirmas aukštas",
+  "elevator_floor": "%s aukštas",
+  "elevator_floor_rooftop": "Stogas",
+  "elevator_desc_lobby": "Lobė ir registratūra",
+  "elevator_desc_apartments": "Gyventojų butai",
+  "elevator_desc_rooftop": "Sraigtasparnių aikštelė ir priežiūros įėjimas"
+}

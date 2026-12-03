@@ -1,0 +1,13 @@
+{
+  "elevator_textui": "[E] Lift",
+  "elevator_notify_title": "Lift",
+  "elevator_notify_arrived": "Anda telah sampai di tujuan",
+  "elevator_block_a": "Apartemen Blok-A",
+  "elevator_block_b": "Apartemen Blok-B",
+  "elevator_floor_ground": "Lantai Dasar",
+  "elevator_floor": "Lantai %s",
+  "elevator_floor_rooftop": "Atap",
+  "elevator_desc_lobby": "Lobi & Resepsionis",
+  "elevator_desc_apartments": "Apartemen Penghuni",
+  "elevator_desc_rooftop": "Helipad & Akses Pemeliharaan"
+}
