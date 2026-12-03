@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Dracula quiet console -->
+<script>// Dracula quiet startup: keep diagnostics, suppress routine script/browser logging.
+(() => {
+    if (globalThis.__drQuietConsole) return;
+    globalThis.__drQuietConsole = true;
+    const diagnostic = /error|fail|exception|invalid|traceback|not found|missing|unable|cannot|could not|timed out|timeout|denied|refused|fatal|corrupt|does not exist|not started/i;
+    for (const method of ['log', 'info', 'debug']) {
+        const original = console[method].bind(console);
+        console[method] = (...args) => {
+            if (args.some(value => value instanceof Error || (typeof value === 'string' && diagnostic.test(value)))) original(...args);
+        };
+    }
+    // console.error, console.warn, uncaught exceptions and promise rejections stay available.
+})();
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dracula V7 — Loading</title>
+<!-- warm up the Google Fonts connection ASAP (only used when theme.font.useCDN) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script src="../adminconfig-bridge.js"></script>
+</head>
+<body>
+
+    <!-- ═══ BACKGROUND LAYERS ═══ -->
+    <div id="bg-root">
+        <!-- local file (ui/assets/*.mp4 | *.webm) — app.js loads immediately and reveals decoded playback -->
+        <video id="bg-video" class="bg-layer" autoplay muted loop playsinline preload="auto" disablepictureinpicture hidden></video>
+        <div id="bg-image" class="bg-layer" hidden></div>
+        <div id="bg-slideshow" class="bg-layer" hidden></div>
+        <div id="bg-gradient" class="bg-layer" hidden></div>
+    </div>
+
+    <!-- ═══ ATMOSPHERE / FX ═══ -->
+    <div id="fx-aurora" hidden>
+        <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+    </div>
+    <div id="fx-dim"></div>
+    <div id="fx-tint" hidden></div>
+    <canvas id="fx-particles" hidden></canvas>
+    <div id="fx-grain" hidden></div>
+    <div id="fx-vignette" hidden></div>
+    <div id="fx-frame" hidden><span class="c1"></span><span class="c2"></span><span class="c3"></span><span class="c4"></span></div>
+
+    <!-- ═══ TOP BAR ═══ -->
+    <header id="topbar">
+        <div id="tb-brand" class="glass pill" hidden>
+            <img id="tb-logo" alt="" hidden>
+            <span id="tb-name"></span>
+        </div>
+        <div class="tb-spacer"></div>
+        <!-- background-video mute toggle (SPACE or click) — shown by app.js -->
+        <button id="tb-mute" class="glass pill" type="button" hidden>
+            <svg id="tb-mute-on" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06A9 9 0 0 0 14 3.23z"/></svg>
+            <svg id="tb-mute-off" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style="display:none"><path d="M3 9v6h4l5 5V4L7 9H3zm13.59 3L14 9.41 15.41 8 18 10.59 20.59 8 22 9.41 19.41 12 22 14.59 20.59 16 18 13.41 15.41 16 14 14.59z"/></svg>
+            <kbd id="tb-mute-key">SPACE</kbd>
+        </button>
+        <div id="tb-clock" class="glass pill" hidden>
+            <span id="tb-time">00:00</span>
+            <span id="tb-date" class="tb-sub"></span>
+        </div>
+    </header>
+
+    <!-- ═══ HERO ═══ -->
+    <main id="hero">
+        <div id="hero-core">
+            <img id="hero-logo" alt="" hidden>
+            <h1 id="hero-title"><span id="hero-name"></span><span id="hero-accent"></span></h1>
+            <p id="hero-tagline"><span id="hero-tagline-text"></span></p>
+
+            <div id="hero-status">
+                <div id="status-loading" class="glass">
+                    <span class="status-dot"></span>
+                    <span id="status-stage"></span>
+                    <span id="status-pct" hidden></span>
+                </div>
+                <button id="enter-btn" class="glass" hidden>
+                    <span id="enter-label"></span>
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+                <div id="enter-keyhint" hidden>
+                    <span id="enter-keyhint-text"></span>
+                </div>
+            </div>
+        </div>
+
+        <div id="tips" class="glass pill" hidden>
+            <span id="tips-label"></span>
+            <span id="tips-text"></span>
+        </div>
+    </main>
+
+    <!-- ═══ PROGRESS RING (style: ring) ═══ -->
+    <div id="ring-wrap" hidden>
+        <div id="ring"></div>
+        <span id="ring-pct">0%</span>
+    </div>
+
+    <!-- ═══ MUSIC PLAYER — CarPlay-style Now Playing card (bottom-left) ═══ -->
+    <aside id="player" class="glass" hidden>
+        <div id="pl-top">
+            <div id="pl-art">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M9 18.5A2.5 2.5 0 1 1 6.5 16c.17 0 .34.02.5.05V6.2c0-.46.31-.86.76-.97l8-2A1 1 0 0 1 17 4.2v9.85a2.5 2.5 0 1 1-2-2.45V7.28l-6 1.5v9.72z"/></svg>
+                <div id="pl-viz" hidden><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div id="pl-meta">
+                <span id="pl-state"></span>
+                <span id="pl-title"></span>
+                <span id="pl-artist"></span>
+            </div>
+        </div>
+        <div id="pl-track">
+            <span id="pl-time-cur">0:00</span>
+            <div id="pl-progress"><i id="pl-progress-fill"></i></div>
+            <span id="pl-time-dur">0:00</span>
+        </div>
+        <div id="pl-bottom">
+            <button id="pl-shuffle" class="pl-btn"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg></button>
+            <button id="pl-prev" class="pl-btn"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14l-10-7z"/></svg></button>
+            <!-- NOTE: the two icons are toggled via style.display — the `hidden`
+                 property does NOT exist on SVG elements (HTMLElement-only). -->
+            <button id="pl-play" class="pl-btn main"><svg id="pl-icon-play" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><svg id="pl-icon-pause" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" style="display:none"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+            <button id="pl-next" class="pl-btn"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M16 5h2v14h-2zM4 5v14l10-7z"/></svg></button>
+            <div id="pl-volume">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg>
+                <input id="pl-vol" type="range" min="0" max="100" step="1">
+            </div>
+            <button id="pl-expand" class="pl-btn"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14l6-6 6 6"/></svg></button>
+        </div>
+    </aside>
+
+    <!-- ═══ DOCK (bottom-center, built by JS) ═══ -->
+    <nav id="dock" class="glass" hidden></nav>
+
+    <!-- ═══ SOCIALS (bottom-right, built by JS) ═══ -->
+    <aside id="socials" hidden></aside>
+
+    <!-- ═══ PROGRESS (bottom edge) ═══ -->
+    <footer id="progress-zone">
+        <div id="progress-info">
+            <span id="progress-pct">0%</span>
+            <span id="progress-log" hidden></span>
+        </div>
+        <div id="progress-bar"><div id="progress-fill"><span id="progress-shine"></span></div></div>
+    </footer>
+
+    <!-- ═══ MODAL ═══ -->
+    <div id="modal-root" hidden>
+        <div id="modal-backdrop"></div>
+        <section id="modal" class="glass-sheet">
+            <header id="modal-head">
+                <div>
+                    <h2 id="modal-title"></h2>
+                    <p id="modal-sub"></p>
+                </div>
+                <button id="modal-close" class="glass">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+                </button>
+            </header>
+            <div id="modal-body">
+                <section id="tab-keyboard" class="tab" hidden>
+                    <div id="kb-toolbar">
+                        <input id="kb-search" type="text" spellcheck="false">
+                        <div id="kb-cats"></div>
+                    </div>
+                    <div id="kb-stage">
+                        <div id="kb-board"></div>
+                        <div id="kb-side">
+                            <div id="kb-mouse" hidden>
+                                <span id="kb-mouse-label" class="kb-side-label"></span>
+                                <div id="kb-mouse-fig">
+                                    <div class="m-btn m-left" data-kid="MOUSE1"><span>L</span></div>
+                                    <div class="m-btn m-right" data-kid="MOUSE2"><span>R</span></div>
+                                    <div class="m-wheel">
+                                        <div class="m-btn m-wup" data-kid="MWHEELUP"><span>▲</span></div>
+                                        <div class="m-btn m-mid" data-kid="MOUSE3"></div>
+                                        <div class="m-btn m-wdn" data-kid="MWHEELDOWN"><span>▼</span></div>
+                                    </div>
+                                    <div class="m-palm"><span class="m-glowline"></span></div>
+                                    <div class="m-side">
+                                        <div class="m-btn m-s4" data-kid="MOUSE4"><span>M4</span></div>
+                                        <div class="m-btn m-s5" data-kid="MOUSE5"><span>M5</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <span id="kb-legend-label" class="kb-side-label"></span>
+                            <div id="kb-legend"></div>
+                        </div>
+                    </div>
+                </section>
+                <section id="tab-updates" class="tab" hidden></section>
+                <section id="tab-staff" class="tab" hidden></section>
+                <section id="tab-rules" class="tab" hidden></section>
+            </div>
+        </section>
+    </div>
+
+    <!-- ═══ LAYOUT EDITOR (/loadingeditor) ═══ -->
+    <div id="editor-panel" class="glass" hidden>
+        <div id="ed-main">
+            <div id="ed-head">
+                <span id="ed-title"></span>
+                <span id="ed-hint"></span>
+            </div>
+            <div id="ed-sel">
+                <span id="ed-sel-name"></span>
+                <div id="ed-scale">
+                    <button id="ed-s-minus" class="ed-btn">−</button>
+                    <span id="ed-s-val">100%</span>
+                    <button id="ed-s-plus" class="ed-btn">+</button>
+                </div>
+                <button id="ed-reset" class="ed-btn wide"></button>
+            </div>
+            <div id="ed-actions">
+                <button id="ed-reset-all" class="ed-btn wide"></button>
+                <button id="ed-save" class="ed-btn wide primary"></button>
+                <button id="ed-exit" class="ed-btn wide danger"></button>
+            </div>
+        </div>
+        <div id="ed-elements"></div>
+        <div id="ed-theme">
+            <span id="ed-theme-label"></span>
+            <div id="ed-theme-swatches"></div>
+            <input id="ed-theme-custom" type="color" value="#0A84FF">
+            <button id="ed-theme-reset" class="ed-btn"></button>
+        </div>
+        <div id="ed-variants" hidden>
+            <span id="ed-variants-label"></span>
+            <div id="ed-variant-list"></div>
+        </div>
+    </div>
+    <!-- Tooltip lives OUTSIDE the modal: backdrop-filter would rebase its
+         position:fixed coordinates (filter ancestors become containing blocks) -->
+    <div id="kb-tooltip" hidden></div>
+    <div id="toast-root"></div>
+    <!-- media check HUD — only ever shown in /loadingtest & /loadingeditor -->
+    <div id="media-diag" hidden></div>
+    <div id="fade-out"></div>
+
+    <script src="config.js"></script>
+    <script src="locales.js"></script>
+    <script src="js/keyboard-layout.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

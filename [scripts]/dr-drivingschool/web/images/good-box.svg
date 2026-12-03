@@ -1,0 +1,22 @@
+<svg width="85" height="67" viewBox="0 0 85 67" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_2002_5)">
+<mask id="path-1-inside-1_2002_5" fill="white">
+<path d="M0 12C0 5.37258 5.37258 0 12 0H73C79.6274 0 85 5.37258 85 12V55C85 61.6274 79.6274 67 73 67H12C5.37258 67 0 61.6274 0 55V12Z"/>
+</mask>
+<path d="M0 12C0 5.37258 5.37258 0 12 0H73C79.6274 0 85 5.37258 85 12V55C85 61.6274 79.6274 67 73 67H12C5.37258 67 0 61.6274 0 55V12Z" fill="url(#paint0_radial_2002_5)" fill-opacity="0.47"/>
+</g>
+<path d="M0 0H85H0ZM85 67H0H85ZM12 67C4.8203 67 -1 61.1797 -1 54V13C-1 5.8203 4.8203 0 12 0C5.92487 0 1 5.37258 1 12V55C1 61.6274 5.92487 67 12 67ZM85 0V67V0Z" fill="url(#paint1_linear_2002_5)" mask="url(#path-1-inside-1_2002_5)"/>
+<defs>
+<radialGradient id="paint0_radial_2002_5" cx="0" cy="0" r="1" gradientTransform="matrix(92.5709 -0.500004 0.190765 298.234 42.5 33.5)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#083F25" stop-opacity="0.78"/>
+<stop offset="0.841346" stop-color="#104230" stop-opacity="0.31"/>
+</radialGradient>
+<linearGradient id="paint1_linear_2002_5" x1="-7.5" y1="33.5" x2="85" y2="33.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#76FFAF"/>
+<stop offset="1" stop-color="#76FFAF" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="clip0_2002_5">
+<path d="M0 12C0 5.37258 5.37258 0 12 0H73C79.6274 0 85 5.37258 85 12V55C85 61.6274 79.6274 67 73 67H12C5.37258 67 0 61.6274 0 55V12Z" fill="white"/>
+</clipPath>
+</defs>
+</svg>

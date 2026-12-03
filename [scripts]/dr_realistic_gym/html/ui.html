@@ -1,0 +1,1234 @@
+<!-- This script was leaked inside at TCHub Website so check that out https://tchub.st/dashboard -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Dracula quiet console -->
+<script>// Dracula quiet startup: keep diagnostics, suppress routine script/browser logging.
+(() => {
+    if (globalThis.__drQuietConsole) return;
+    globalThis.__drQuietConsole = true;
+    const diagnostic = /error|fail|exception|invalid|traceback|not found|missing|unable|cannot|could not|timed out|timeout|denied|refused|fatal|corrupt|does not exist|not started/i;
+    for (const method of ['log', 'info', 'debug']) {
+        const original = console[method].bind(console);
+        console[method] = (...args) => {
+            if (args.some(value => value instanceof Error || (typeof value === 'string' && diagnostic.test(value)))) original(...args);
+        };
+    }
+    // console.error, console.warn, uncaught exceptions and promise rejections stay available.
+})();
+</script>
+
+	<meta charset="UTF-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+	<title>RTX GYM</title>
+	<link rel="stylesheet" href="vendor/fontawesome/css/all.min.css"/>
+	<script src="vendor/jquery.min.js"></script>
+	<script src="https://code.createjs.com/1.0.0/soundjs.min.js"></script>
+	<link rel="stylesheet" href="styles.css"/>
+	<link rel="stylesheet" href="karma.css"/>
+	<script type="module" crossorigin src="gizmoapi.js"></script>
+<script src="../adminconfig-bridge.js"></script>
+</head>
+<body>
+
+<div class="gym-panel" id="gym-entry">
+	<div class="gym-head">
+		<div class="gym-badge gym-badge-lg"><i class="fa-solid fa-dumbbell"></i></div>
+		<div class="gym-head-text">
+			<div class="gym-head-title" id="gyme-name" data-i18n="ui.gym">Gym</div>
+			<div class="gym-head-sub" id="gyme-sub"></div>
+		</div>
+		<button class="gym-close" id="gyme-close" data-i18n-title="ui.close"><i class="fa-solid fa-xmark"></i></button>
+	</div>
+
+	<div class="gym-access-bar gym-hidden" id="gyme-access">
+		<div class="gym-access-text" id="gyme-access-text"></div>
+		<div class="gym-access-meter gym-hidden" id="gyme-access-meter"><div class="gym-meter"><span></span></div></div>
+	</div>
+
+	<div class="gym-body">
+		<div class="gym-block" id="gyme-entry-block">
+			<div class="gym-block-head"><div class="gym-kicker" data-i18n="entry.kickerToday">Just for today</div></div>
+			<div class="gym-list" id="gyme-entry-list"></div>
+		</div>
+
+		<div class="gym-block" id="gyme-pass-block">
+			<div class="gym-block-head">
+				<div class="gym-kicker" data-i18n="entry.kickerPasses">Passes for longer</div>
+				<div class="gym-chip gym-hidden" id="gyme-pass-note"><i class="fa-solid fa-id-card"></i><span data-i18n="entry.passIsItem">Handed out as an item</span></div>
+			</div>
+			<div class="gym-list" id="gyme-pass-list"></div>
+		</div>
+
+		<div class="gym-block gym-hidden" id="gyme-free-block">
+			<div class="gym-block-head"><div class="gym-kicker" data-i18n="entry.kickerFree">Free to use</div></div>
+			<div class="gym-empty" data-i18n="entry.freeText">Nothing to buy here. Walk up to any machine and start training.</div>
+		</div>
+
+		<div class="gym-block gym-hidden" id="gyme-locked-block">
+			<div class="gym-block-head"><div class="gym-kicker" data-i18n="entry.kickerClosed">Closed</div></div>
+			<div class="gym-empty" data-i18n="entry.closedText">Closed right now. Nothing is on sale and the machines are off limits.</div>
+		</div>
+
+		<div class="gym-block gym-hidden" id="gyme-shop-block">
+			<div class="gym-block-head"><div class="gym-kicker" data-i18n="entry.kickerSupplements">Supplements</div></div>
+			<div class="gym-row">
+				<div class="gym-row-text">
+					<div class="gym-row-title" data-i18n="entry.storeTitle">Supplement store</div>
+					<div class="gym-row-sub" id="gyme-shop-sub" data-i18n="entry.storeSub">Protein, creatine and everything else on the shelf.</div>
+				</div>
+				<div class="gym-row-right">
+					<button class="gym-button gym-button-primary gym-button-wide" id="gyme-open-shop" data-i18n="entry.openStore">Open store</button>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="gym-panel" id="gym-shop">
+	<div class="gym-head">
+		<div class="gym-badge gym-badge-lg"><i class="fa-solid fa-bottle-water"></i></div>
+		<div class="gym-head-text">
+			<div class="gym-head-title" id="gyms-name" data-i18n="shop.title">Supplement store</div>
+			<div class="gym-head-sub" id="gyms-sub"></div>
+		</div>
+		<button class="gym-close" id="gyms-close" data-i18n-title="ui.close"><i class="fa-solid fa-xmark"></i></button>
+	</div>
+
+	<div class="gym-body">
+		<div class="gym-block">
+			<div class="gym-block-head"><div class="gym-kicker" data-i18n="shop.kickerShelf">On the shelf</div></div>
+			<div class="gym-list" id="gyms-list"></div>
+		</div>
+	</div>
+
+	<div class="gymp-tooltip" id="gyms-tooltip"></div>
+</div>
+
+<div class="gym-panel" id="gym-stats">
+	<div class="gym-head">
+		<div class="gym-badge gym-badge-lg"><i class="fa-solid fa-chart-simple"></i></div>
+		<div class="gym-head-text">
+			<div class="gym-head-title" data-i18n="stats.title">Mes stats</div>
+			<div class="gym-head-sub" id="gymp-sub"></div>
+		</div>
+		<button class="gym-close" id="gymp-close" data-i18n-title="ui.close"><i class="fa-solid fa-xmark"></i></button>
+	</div>
+
+	<div class="gym-body">
+		<div class="gymp-hero">
+			<div class="gymp-hero-ring">
+				<svg viewBox="0 0 44 44">
+					<circle class="gymp-ring-bg" cx="22" cy="22" r="19"></circle>
+					<circle class="gymp-ring-fill" id="gymp-ring" cx="22" cy="22" r="19"></circle>
+				</svg>
+				<div class="gymp-hero-ring-text"><b id="gymp-overall">0</b></div>
+			</div>
+			<div class="gymp-hero-text">
+				<div class="gymp-hero-title" data-i18n="stats.heroTitle">Forme générale</div>
+				<div class="gymp-hero-sub" id="gymp-hero-sub"></div>
+				<div class="gymp-hero-meta">
+					<span><b id="gymp-reps">0</b> <span data-i18n="stats.totalReps">répétitions propres</span></span>
+					<span><b id="gymp-sessions">0</b> <span data-i18n="stats.totalSessions">séances</span></span>
+					<span><b id="gymp-levels">0</b> <span data-i18n="stats.totalLevels">niveaux</span></span>
+				</div>
+			</div>
+		</div>
+
+		<div class="gym-block gym-hidden" id="gymp-energy-block">
+			<div class="gym-block-head"><div class="gym-kicker" data-i18n="stats.energy">Énergie</div></div>
+			<div class="gymp-energy">
+				<div class="gymp-energy-icon"><i id="gymp-energy-icon" class="fa-solid fa-battery-full"></i></div>
+				<div class="gymp-energy-body">
+					<div class="gymp-energy-top">
+						<div class="gymp-energy-name">
+							<span data-i18n="stats.energy">Énergie</span>
+							<span class="gymp-tip" id="gymp-energy-tip"><i class="fa-solid fa-circle-info"></i></span>
+						</div>
+						<div class="gymp-stat-pill" id="gymp-energy-pill">100%</div>
+					</div>
+					<div class="gymp-stat-desc" id="gymp-energy-state"></div>
+					<div class="gym-meter gymp-energy-meter"><span id="gymp-energy-fill"></span></div>
+				</div>
+			</div>
+		</div>
+
+		<div class="gym-block">
+			<div class="gym-block-head"><div class="gym-kicker" data-i18n="stats.kickerStats">Ce que l'entraînement t'a donné</div></div>
+			<div class="gymp-list" id="gymp-list"></div>
+		</div>
+	</div>
+
+	<div class="gymp-tooltip" id="gymp-tooltip"></div>
+</div>
+
+<div class="gym-panel" id="gym-buy">
+	<div class="gym-head">
+		<div class="gym-badge gym-badge-lg"><i class="fa-solid fa-key"></i></div>
+		<div class="gym-head-text">
+			<div class="gym-head-title" id="gymb-name" data-i18n="ui.gym">Gym</div>
+			<div class="gym-head-sub" data-i18n="buy.forSale">This business is for sale</div>
+		</div>
+		<button class="gym-close" id="gymb-close" data-i18n-title="ui.close"><i class="fa-solid fa-xmark"></i></button>
+	</div>
+
+	<div class="gym-body">
+		<div class="gym-block">
+			<div class="gym-block-head"><div class="gym-kicker" data-i18n="buy.kickerBusiness">The business</div></div>
+			<div class="gym-spec" id="gymb-spec"></div>
+		</div>
+
+		<div class="gym-block">
+			<div class="gym-block-head"><div class="gym-kicker" data-i18n="buy.kickerPrice">Price</div></div>
+			<div class="gym-row">
+				<div class="gym-row-text">
+					<div class="gym-row-title" data-i18n="buy.takeOver">Take it over</div>
+					<div class="gym-row-sub" data-i18n="buy.takeOverSub">Set the price, sell passes, lock the doors, keep the takings.</div>
+					<div class="gym-row-price" id="gymb-price">$0</div>
+				</div>
+			</div>
+			<div class="gym-list" style="margin-top:7px">
+				<button class="gym-button gym-button-primary gym-button-block" id="gymb-confirm" data-i18n="buy.confirm">Buy it</button>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="gym-panel" id="gym-managment">
+	<div class="gym-head">
+		<div class="gym-badge gym-badge-lg"><i class="fa-solid fa-dumbbell"></i></div>
+		<div class="gym-head-text">
+			<div class="gym-head-title" id="gymm-name" data-i18n="ui.gym">Gym</div>
+			<div class="gym-head-sub" id="gymm-owner"></div>
+		</div>
+		<button class="gym-close" id="gymm-close" data-i18n-title="ui.close"><i class="fa-solid fa-xmark"></i></button>
+	</div>
+
+	<div class="gymm-tabs">
+		<div class="gym-segment">
+			<button class="gym-segment-item active" data-tab="overview"><i class="fa-solid fa-gauge-high"></i><span data-i18n="managment.tabOverview">Overview</span></button>
+			<button class="gym-segment-item" data-tab="pricing"><i class="fa-solid fa-tag"></i><span data-i18n="managment.tabPricing">Pricing</span></button>
+			<button class="gym-segment-item gym-hidden" data-tab="shop"><i class="fa-solid fa-bottle-water"></i><span data-i18n="managment.tabSupplements">Supplements</span></button>
+			<button class="gym-segment-item" data-tab="stats"><i class="fa-solid fa-chart-column"></i><span data-i18n="managment.tabStatistics">Statistiques</span></button>
+			<button class="gym-segment-item" data-tab="business"><i class="fa-solid fa-handshake"></i><span data-i18n="managment.tabBusiness">Business</span></button>
+		</div>
+	</div>
+
+	<div class="gymm-content">
+
+		<section class="gymm-tab active" data-tab="overview">
+			<div class="gym-block">
+				<div class="gym-block-head">
+					<div class="gym-kicker" data-i18n="managment.kickerMoney">Money</div>
+					<button class="gym-button gym-button-primary" id="gymm-withdraw"><i class="fa-solid fa-hand-holding-dollar"></i> <span data-i18n="managment.withdraw">Withdraw</span></button>
+				</div>
+				<div class="gymm-stats">
+					<div class="gymm-stat">
+						<div class="gym-kicker" data-i18n="managment.kickerBalance">Balance</div>
+						<div class="gymm-stat-value" id="gymm-balance">$0</div>
+						<div class="gym-meter"><span id="gymm-balance-meter"></span></div>
+						<div class="gymm-stat-foot"><span data-i18n="managment.thisWeek">This week</span><b id="gymm-week">$0</b></div>
+					</div>
+					<div class="gymm-stat">
+						<div class="gym-kicker" data-i18n="managment.kickerToday">Earned today</div>
+						<div class="gymm-stat-value" id="gymm-today">$0</div>
+						<div class="gym-meter"><span id="gymm-today-meter"></span></div>
+						<div class="gymm-stat-foot"><span data-i18n="managment.bestDay">Best day</span><b id="gymm-bestday">$0</b></div>
+					</div>
+					<div class="gymm-stat">
+						<div class="gym-kicker" data-i18n="managment.kickerVisits">Visits today</div>
+						<div class="gymm-stat-value" id="gymm-todayvisits">0</div>
+						<div class="gym-meter"><span id="gymm-visits-meter"></span></div>
+						<div class="gymm-stat-foot"><span data-i18n="managment.busiestDay">Busiest day</span><b id="gymm-bestvisits">0</b></div>
+					</div>
+				</div>
+			</div>
+
+			<div class="gym-block">
+				<div class="gym-block-head"><div class="gym-kicker" data-i18n="managment.kickerRightNow">Right now</div></div>
+				<div class="gym-list">
+					<div class="gym-row">
+						<div class="gym-row-text">
+							<div class="gym-row-title" data-i18n="managment.doorsTitle">Open to members</div>
+							<div class="gym-row-sub" data-i18n="managment.doorsSub">While closed nothing is sold and nobody trains.</div>
+						</div>
+						<div class="gym-row-right">
+							<div class="gym-segment" id="gymm-doors">
+								<button class="gym-segment-item active" data-open="1" data-i18n="ui.open">Open</button>
+								<button class="gym-segment-item" data-open="0" data-i18n="ui.closed">Closed</button>
+							</div>
+						</div>
+					</div>
+					<div class="gym-row">
+						<div class="gym-row-text">
+							<div class="gym-row-title" data-i18n="managment.machinesTitle">Machines in use</div>
+							<div class="gym-row-sub" id="gymm-machines-sub">0 machines belong to this gym</div>
+						</div>
+						<div class="gym-row-right"><div class="gym-row-value" id="gymm-inuse">0</div></div>
+					</div>
+					<div class="gym-row">
+						<div class="gym-row-text">
+							<div class="gym-row-title" data-i18n="managment.passesTitle">Active passes</div>
+							<div class="gym-row-sub" data-i18n="managment.passesSub">Members who can train without buying an entry</div>
+						</div>
+						<div class="gym-row-right"><div class="gym-row-value" id="gymm-passholders">0</div></div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="gymm-tab" data-tab="pricing">
+			<div class="gym-block">
+				<div class="gym-block-head"><div class="gym-kicker" data-i18n="managment.kickerEntry">One time entry</div></div>
+				<div class="gym-row">
+					<div class="gym-row-text">
+						<div class="gym-row-title" id="gymm-entry-title">60 minutes of training</div>
+						<div class="gym-row-sub" id="gymm-entry-range"></div>
+					</div>
+					<div class="gym-row-right">
+						<div class="gym-input"><span class="gym-input-prefix">$</span><input id="gymm-entry-price" type="number" min="1"/></div>
+					</div>
+				</div>
+			</div>
+
+			<div class="gym-block">
+				<div class="gym-block-head"><div class="gym-kicker" data-i18n="managment.kickerPasses">Memberships</div></div>
+				<div class="gym-list" id="gymm-pass-list"></div>
+				<div class="gym-list" style="margin-top:10px">
+					<button class="gym-button gym-button-primary gym-button-block" id="gymm-save"><i class="fa-solid fa-floppy-disk"></i> <span data-i18n="managment.savePricing">Save</span></button>
+				</div>
+			</div>
+		</section>
+
+		<section class="gymm-tab" data-tab="shop">
+			<div class="gym-block">
+				<div class="gym-block-head">
+					<div class="gym-kicker" data-i18n="managment.kickerStore">Supplement store</div>
+					<div class="gym-segment" id="gymm-shop-open">
+						<button class="gym-segment-item active" data-open="1" data-i18n="ui.open">Open</button>
+						<button class="gym-segment-item" data-open="0" data-i18n="ui.closed">Closed</button>
+					</div>
+				</div>
+				<div class="gym-list" id="gymm-shop-list"></div>
+				<div class="gym-list" style="margin-top:10px">
+					<button class="gym-button gym-button-primary gym-button-block" id="gymm-save-shop"><i class="fa-solid fa-floppy-disk"></i> <span data-i18n="managment.saveStore">Save</span></button>
+				</div>
+			</div>
+		</section>
+
+		<section class="gymm-tab" data-tab="stats">
+			<div class="gym-block">
+				<div class="gym-block-head">
+					<div class="gym-kicker" id="gymm-stats-range" data-i18n="managment.kickerStats">Last 14 days</div>
+					<div class="gymm-note" id="gymm-earn-total">$0 earned</div>
+				</div>
+
+				<!-- The four numbers the owner is actually after, before any chart. Each one says
+				     underneath what it is counting -- a word on its own is not an explanation, and
+				     "Taken" or "Per visit" means nothing to somebody opening this the first time. -->
+				<div class="gymm-stats gymm-figures">
+					<div class="gymm-stat gymm-figure">
+						<div class="gym-kicker" data-i18n="managment.figTaken">Total taken</div>
+						<div class="gymm-stat-value" id="gymm-fig-total">$0</div>
+						<div class="gymm-figure-note" data-i18n="managment.figTakenNote">Everything the gym took in this period</div>
+					</div>
+					<div class="gymm-stat gymm-figure">
+						<div class="gym-kicker" data-i18n="managment.figVisits">Visits</div>
+						<div class="gymm-stat-value" id="gymm-fig-visits">0</div>
+						<div class="gymm-figure-note" data-i18n="managment.figVisitsNote">Players who came in and trained</div>
+					</div>
+					<div class="gymm-stat gymm-figure">
+						<div class="gym-kicker" data-i18n="managment.figPerVisit">Per visit</div>
+						<div class="gymm-stat-value" id="gymm-fig-pervisit">$0</div>
+						<div class="gymm-figure-note" data-i18n="managment.figPerVisitNote">What one visitor leaves behind on average</div>
+					</div>
+					<div class="gymm-stat gymm-figure">
+						<div class="gym-kicker" data-i18n="managment.figBusiest">Busiest day</div>
+						<div class="gymm-stat-value" id="gymm-fig-busiest">0</div>
+						<div class="gymm-figure-note" data-i18n="managment.figBusiestNote">Most visits the gym had in one day</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- WHERE THE MONEY COMES FROM.
+			     One bar for the shape of it, then a card per source with the figure written out. The
+			     log has recorded entry, pass and shop separately since the first version and nothing
+			     ever read it back -- an owner could see he took $4,000 and not that all of it was the
+			     shop and nobody was paying to get in. -->
+			<div class="gym-block">
+				<div class="gym-block-head">
+					<div class="gym-kicker" data-i18n="managment.kickerSource">Where the money came from</div>
+					<div class="gymm-note" data-i18n="managment.sourceNote">Split of everything taken in this period</div>
+				</div>
+				<div class="gymm-source">
+					<div class="gymm-source-bar" id="gymm-source-bar"></div>
+					<div class="gymm-source-keys" id="gymm-source-keys"></div>
+				</div>
+			</div>
+
+			<div class="gymm-split">
+				<div class="gymm-card">
+					<div class="gymm-card-head">
+						<div class="gym-kicker" data-i18n="managment.kickerTakings">Daily takings</div>
+						<div class="gymm-legend" id="gymm-chart-legend"></div>
+					</div>
+					<div class="gymm-chart-wrap">
+						<svg class="gymm-chart" id="gymm-chart-earnings" viewBox="0 0 400 150" role="img" aria-label="Daily takings, split by entries, passes and the store"></svg>
+						<div class="gymm-tip" id="gymm-tip-earnings"></div>
+					</div>
+				</div>
+				<div class="gymm-card">
+					<div class="gymm-card-head"><div class="gym-kicker" data-i18n="managment.kickerDailyVisits">Daily visits</div></div>
+					<div class="gymm-chart-wrap">
+						<svg class="gymm-chart" id="gymm-chart-visits" viewBox="0 0 400 150" role="img" aria-label="Daily visits"></svg>
+						<div class="gymm-tip" id="gymm-tip-visits"></div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="gymm-tab" data-tab="business">
+			<div class="gymm-split">
+				<div class="gymm-card">
+					<div class="gymm-card-head"><div class="gym-kicker" data-i18n="managment.kickerSell">Sell to the city</div></div>
+					<div class="gymm-stat-value" id="gymm-sell-price">$0</div>
+					<div class="gymm-stat-foot"><span id="gymm-sell-note" data-i18n="managment.sellNote">A part of what the gym is worth.</span></div>
+					<div class="gym-spec" id="gymm-sell-spec"></div>
+					<div class="gymm-mta">
+						<button class="gym-button gym-button-primary gym-button-block" id="gymm-sell"><i class="fa-solid fa-money-bill-transfer"></i> <span data-i18n="managment.sellGym">Sell it</span></button>
+					</div>
+				</div>
+
+				<div class="gymm-card">
+					<div class="gymm-card-head"><div class="gym-kicker" data-i18n="managment.kickerTransfer">Transfer to a player</div></div>
+					<div class="gym-list gymm-scroll" id="gymm-nearby"></div>
+					<div class="gymm-mta">
+						<button class="gym-button gym-button-primary gym-button-block is-disabled" id="gymm-transfer"><i class="fa-solid fa-arrow-right-arrow-left"></i> <span data-i18n="managment.transferGym">Transfer it</span></button>
+					</div>
+				</div>
+			</div>
+		</section>
+
+	</div>
+</div>
+
+<div class="gym-panel" id="gym-creator">
+	<div class="gym-head">
+		<div class="gym-badge gym-badge-lg"><i class="fa-solid fa-dumbbell"></i></div>
+		<div class="gym-head-text">
+			<div class="gym-head-title" data-i18n="creator.title">Gym Creator</div>
+			<div class="gym-head-sub" id="gymc-sub" data-i18n="creator.subtitle">Build a gym anywhere in the city</div>
+		</div>
+		<button class="gym-close" id="gymc-close" data-i18n-title="ui.close"><i class="fa-solid fa-xmark"></i></button>
+	</div>
+
+	<div class="gymc-view active" id="gymc-home">
+		<div class="gym-body">
+			<div class="gymc-home">
+				<div class="gymc-welcome">
+					<div class="gymc-welcome-title" data-i18n="creator.welcome">Welcome back</div>
+					<div class="gymc-welcome-sub" data-i18n="creator.welcomeSub">Create new gyms or manage the ones you already built.</div>
+					<div class="gymc-stats">
+						<div class="gymc-stat"><span data-i18n="creator.statTotal">Total</span><b id="gymc-stat-total">0</b></div>
+						<div class="gymc-stat"><span data-i18n="creator.statOwned">Owned</span><b id="gymc-stat-owned">0</b></div>
+						<div class="gymc-stat"><span data-i18n="creator.statSale">For sale</span><b id="gymc-stat-sale">0</b></div>
+					</div>
+					<div class="gymc-welcome-actions">
+						<button class="gym-button gym-button-primary" id="gymc-new"><i class="fa-solid fa-layer-group"></i> <span data-i18n="creator.createGym">Create</span></button>
+						<button class="gym-button" id="gymc-open-list"><i class="fa-solid fa-list"></i> <span data-i18n="creator.gyms">Gyms</span></button>
+					</div>
+				</div>
+				<div class="gymc-home-side">
+					<button class="gymc-info" id="gymc-info-new">
+						<div class="gymc-info-icon"><i class="fa-solid fa-dumbbell"></i></div>
+						<div class="gymc-info-text">
+							<div class="gymc-info-title" data-i18n="creator.infoCreate">Creator</div>
+							<div class="gymc-info-sub" data-i18n="creator.infoCreateSub">Build a gym right where you stand — place the points, drop the machines and set the prices.</div>
+						</div>
+					</button>
+					<button class="gymc-info" id="gymc-info-list">
+						<div class="gymc-info-icon"><i class="fa-regular fa-folder-open"></i></div>
+						<div class="gymc-info-text">
+							<div class="gymc-info-title" data-i18n="creator.infoManage">Management</div>
+							<div class="gymc-info-sub" data-i18n="creator.infoManageSub">Edit a gym, teleport to it, see who owns it or take it off the map.</div>
+						</div>
+					</button>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="gymc-view" id="gymc-list-view">
+		<div class="gymc-listbar">
+			<button class="gym-button" id="gymc-back-list"><i class="fa-solid fa-arrow-left"></i> <span data-i18n="creator.back">Back</span></button>
+			<div class="gym-input gymc-search"><i class="fa-solid fa-magnifying-glass"></i><input id="gymc-search" type="text" data-i18n-placeholder="creator.searchPlaceholder" placeholder="Search a gym"/></div>
+		</div>
+		<div class="gym-body">
+			<div class="gym-list" id="gymc-list"></div>
+		</div>
+	</div>
+
+	<div class="gymc-view" id="gymc-edit">
+		<div class="gymc-split">
+			<div class="gymc-nav">
+				<button class="gymc-nav-item active" data-section="details">
+					<i class="fa-solid fa-circle-info"></i><span data-i18n="creator.navDetails">Details</span>
+					<span class="gymc-nav-state" data-state="details"></span>
+				</button>
+				<button class="gymc-nav-item" data-section="location">
+					<i class="fa-solid fa-location-dot"></i><span data-i18n="creator.navLocation">Location</span>
+					<span class="gymc-nav-state" data-state="location"></span>
+				</button>
+				<button class="gymc-nav-item" data-section="reception">
+					<i class="fa-solid fa-user-tie"></i><span data-i18n="creator.navReception">Reception</span>
+					<span class="gymc-nav-state" data-state="reception"></span>
+				</button>
+				<button class="gymc-nav-item" data-section="blip">
+					<i class="fa-solid fa-map-location-dot"></i><span data-i18n="creator.navBlip">Map Blip</span>
+					<span class="gymc-nav-state" data-state="blip"></span>
+				</button>
+				<button class="gymc-nav-item" data-section="pricing">
+					<i class="fa-solid fa-tag"></i><span data-i18n="creator.navPricing">Pricing</span>
+					<span class="gymc-nav-state" data-state="pricing"></span>
+				</button>
+				<button class="gymc-nav-item" data-section="supplements">
+					<i class="fa-solid fa-bottle-water"></i><span data-i18n="creator.navSupplements">Supplements</span>
+					<span class="gymc-nav-state" data-state="supplements"></span>
+				</button>
+				<button class="gymc-nav-item" data-section="machines">
+					<i class="fa-solid fa-dumbbell"></i><span data-i18n="creator.navMachines">Machines</span>
+					<span class="gymc-nav-count" id="gymc-nav-machines">0</span>
+				</button>
+			</div>
+
+			<div class="gymc-content">
+
+				<div class="gymc-hero">
+					<div class="gymc-hero-text">
+						<div class="gymc-hero-title" id="gymc-hero-name" data-i18n="creator.untitled">Untitled</div>
+						<div class="gymc-hero-sub"><i class="fa-solid fa-location-dot"></i><span id="gymc-hero-address" data-i18n="creator.addressPending">Place the entry point and the address fills itself in</span></div>
+						<div class="gymc-hero-meta" id="gymc-hero-meta"></div>
+					</div>
+					<div class="gymc-hero-progress">
+						<div class="gymc-hero-progress-head">
+							<span class="gym-kicker" data-i18n="creator.setup">Setup</span>
+							<b id="gymc-hero-steps">0 / 7</b>
+						</div>
+						<div class="gym-meter"><span id="gymc-hero-meter"></span></div>
+					</div>
+				</div>
+
+				<section class="gymc-section active" data-section="details">
+					<div class="gym-block">
+						<div class="gym-block-head"><div class="gym-kicker" data-i18n="creator.navDetails">Details</div></div>
+						<div class="gym-list">
+							<div class="gym-row">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.gymName">Name</div>
+									<div class="gym-row-sub" data-i18n="creator.gymNameSub">The gym's name, shown in the entry menu and on the map.</div>
+								</div>
+								<div class="gym-row-right"><div class="gym-input gym-input-text"><input id="gymc-name" type="text" maxlength="40" data-i18n-placeholder="creator.gymNamePlaceholder" placeholder="Muscle Sands"/></div></div>
+							</div>
+							<div class="gym-row">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.gymAddress">Address</div>
+									<div class="gym-row-sub" data-i18n="creator.gymAddressSub">Read from the street you placed the entry on.</div>
+								</div>
+								<div class="gym-row-right"><div class="gymc-point gymc-empty" id="gymc-address" data-i18n="creator.addressWaiting">Waiting for the entry point</div></div>
+							</div>
+						</div>
+					</div>
+
+					<div class="gym-block">
+						<div class="gym-block-head"><div class="gym-kicker" data-i18n="creator.kickerOwnership">Ownership</div></div>
+						<div class="gym-list">
+							<div class="gym-row">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.availability">Type</div>
+									<div class="gym-row-sub" data-i18n="creator.availabilitySub">For sale, city owned, or free to walk into. A free gym has no entry menu and no owner.</div>
+								</div>
+								<div class="gym-row-right">
+									<div class="gym-segment" id="gymc-mode">
+										<button class="gym-segment-item active" data-mode="sale" data-i18n="creator.modeSale">For sale</button>
+										<button class="gym-segment-item" data-mode="city" data-i18n="creator.modeCity">City owned</button>
+										<button class="gym-segment-item" data-mode="free" data-i18n="creator.modeFree">Free</button>
+									</div>
+								</div>
+							</div>
+							<div class="gym-row gymc-sale-field">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.price">Buyout price</div>
+									<div class="gym-row-sub" data-i18n="creator.priceSub">What a player pays to take it over.</div>
+								</div>
+								<div class="gym-row-right"><div class="gym-input"><span class="gym-input-prefix">$</span><input id="gymc-price" type="number" min="0" step="1000"/></div></div>
+							</div>
+							<div class="gym-row gymc-owned-field">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.itemOn">Pass as an item</div>
+									<div class="gym-row-sub" data-i18n="creator.itemOnSub">A pass players can carry, hand to someone else and use later.</div>
+								</div>
+								<div class="gym-row-right">
+									<div class="gym-segment gymc-toggle" id="gymc-item-on">
+										<button class="gym-segment-item" data-on="1" data-i18n="ui.on">On</button>
+										<button class="gym-segment-item active" data-on="0" data-i18n="ui.off">Off</button>
+									</div>
+								</div>
+							</div>
+							<div class="gym-row gymc-item-field">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.itemName">Item name</div>
+									<div class="gym-row-sub" data-i18n="creator.itemNameSub">Exactly as it is written in your inventory.</div>
+								</div>
+								<div class="gym-row-right"><div class="gym-input gym-input-text"><input id="gymc-item-name" type="text" maxlength="40"/></div></div>
+							</div>
+							<div class="gym-row gymc-item-field">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.itemDays">Length</div>
+									<div class="gym-row-sub" data-i18n="creator.itemDaysSub">Days the pass lasts once the item is used.</div>
+								</div>
+								<div class="gym-row-right"><div class="gym-input"><input id="gymc-item-days" type="number" min="1" max="365" step="1"/></div></div>
+							</div>
+						</div>
+					</div>
+
+					<div class="gym-block">
+						<div class="gym-block-head">
+							<div class="gym-kicker" data-i18n="creator.kickerHours">Opening hours</div>
+							<div class="gym-segment gymc-toggle" id="gymc-hours-on">
+								<button class="gym-segment-item" data-on="1" data-i18n="ui.on">On</button>
+								<button class="gym-segment-item active" data-on="0" data-i18n="ui.off">Off</button>
+							</div>
+						</div>
+						<div class="gym-list gymc-hours-off">
+							<div class="gym-row">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.hoursAlways">Open around the clock</div>
+									<div class="gym-row-sub" data-i18n="creator.hoursAlwaysSub">Only the owner decides when the doors are locked.</div>
+								</div>
+							</div>
+						</div>
+						<div class="gym-list gymc-hours-field">
+							<div class="gym-row">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.hoursOpen">Opens at</div>
+									<div class="gym-row-sub" data-i18n="creator.hoursOpenSub">Game hour the doors unlock, 0 to 23.</div>
+								</div>
+								<div class="gym-row-right"><div class="gym-input"><input id="gymc-hours-open" type="number" min="0" max="23" step="1"/></div></div>
+							</div>
+							<div class="gym-row">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.hoursClose">Closes at</div>
+									<div class="gym-row-sub" id="gymc-hours-note"></div>
+								</div>
+								<div class="gym-row-right"><div class="gym-input"><input id="gymc-hours-close" type="number" min="0" max="23" step="1"/></div></div>
+							</div>
+						</div>
+					</div>
+
+					<div class="gym-block">
+						<div class="gym-block-head"><div class="gym-kicker" data-i18n="creator.kickerWhitelist">Who can get in</div></div>
+						<div class="gym-list">
+							<div class="gym-row">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.whitelist">Allowlist</div>
+									<div class="gym-row-sub" data-i18n="creator.whitelistSub">Handy for a police gym or a gang basement — gangs use jobs too.</div>
+								</div>
+								<div class="gym-row-right">
+									<div class="gym-segment" id="gymc-whitelist">
+										<button class="gym-segment-item active" data-wl="all" data-i18n="creator.whitelistAll">Everyone</button>
+										<button class="gym-segment-item" data-wl="job" data-i18n="creator.whitelistJob">Only these jobs</button>
+									</div>
+								</div>
+							</div>
+							<div class="gym-row gymc-whitelist-field">
+								<div class="gym-row-text">
+									<div class="gym-row-title" id="gymc-whitelist-title"></div>
+									<div class="gym-row-sub" data-i18n="creator.whitelistNamesSub">Separate them with commas, exactly as your framework spells them.</div>
+								</div>
+								<div class="gym-row-right"><div class="gym-input gym-input-text"><input id="gymc-whitelist-names" type="text" maxlength="200" placeholder="police, sheriff"/></div></div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section class="gymc-section" data-section="location">
+					<div class="gym-block">
+						<div class="gym-block-head"><div class="gym-kicker" data-i18n="creator.navLocation">Location</div></div>
+						<div class="gym-list">
+							<div class="gym-row">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.entryPoint">Entry point</div>
+									<div class="gym-row-sub" data-i18n="creator.entryPointSub">Where players buy an entry or a pass.</div>
+								</div>
+								<div class="gym-row-right">
+									<div class="gymc-point gymc-empty" id="gymc-point-entry" data-i18n="creator.notPlaced">Not placed yet</div>
+									<button class="gym-button gymc-place" data-point="entry"><i class="fa-solid fa-location-crosshairs"></i> <span data-i18n="creator.place">Place</span></button>
+								</div>
+							</div>
+							<div class="gym-row gymc-owned-field">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.mgmtPoint">Management point</div>
+									<div class="gym-row-sub" data-i18n="creator.mgmtPointSub">Where the owner opens the management menu.</div>
+								</div>
+								<div class="gym-row-right">
+									<div class="gymc-point gymc-empty" id="gymc-point-mgmt" data-i18n="creator.notPlaced">Not placed yet</div>
+									<button class="gym-button gymc-place" data-point="mgmt"><i class="fa-solid fa-location-crosshairs"></i> <span data-i18n="creator.place">Place</span></button>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="gym-block">
+						<div class="gym-block-head">
+							<div class="gym-kicker" data-i18n="creator.kickerMarkers">Markers</div>
+							<div class="gym-segment gymc-toggle" id="gymc-marker-on">
+								<button class="gym-segment-item active" data-on="1" data-i18n="ui.on">On</button>
+								<button class="gym-segment-item" data-on="0" data-i18n="ui.off">Off</button>
+							</div>
+						</div>
+						<div class="gym-list gymc-marker-off">
+							<div class="gym-row">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.markerOff">No markers</div>
+									<div class="gym-row-sub" data-i18n="creator.markerOffSub">Only the prompt shows up when a player walks close.</div>
+								</div>
+							</div>
+						</div>
+						<div class="gym-list gymc-marker-field">
+							<div class="gym-row">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.markerType">Marker shape</div>
+									<div class="gym-row-sub" data-i18n="creator.markerTypeSub">Drawn at the entry and the management point.</div>
+								</div>
+								<div class="gym-row-right">
+									<div class="gym-select"><select id="gymc-marker-type"></select><i class="fa-solid fa-chevron-down"></i></div>
+								</div>
+							</div>
+							<div class="gym-row">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.markerColor">Marker colour</div>
+									<div class="gym-row-sub" data-i18n="creator.markerColorSub">Click the circle to pick any colour you want.</div>
+								</div>
+								<div class="gym-row-right gymc-cp-anchor">
+									<button class="gymc-swatch-preview" id="gymc-marker-preview"></button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section class="gymc-section" data-section="reception">
+					<div class="gym-block">
+						<div class="gym-block-head">
+							<div class="gym-kicker" data-i18n="creator.navReception">Reception</div>
+							<div class="gym-segment gymc-toggle" id="gymc-ped-on">
+								<button class="gym-segment-item" data-on="1" data-i18n="ui.on">On</button>
+								<button class="gym-segment-item active" data-on="0" data-i18n="ui.off">Off</button>
+							</div>
+						</div>
+						<div class="gym-list">
+							<div class="gym-row gymc-ped-off">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.pedOff">No receptionist</div>
+									<div class="gym-row-sub" data-i18n="creator.pedOffSub">Players walk up to the entry point and the menu opens on its own.</div>
+								</div>
+							</div>
+							<div class="gym-row gymc-ped-field">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.pedModel">Ped model</div>
+									<div class="gym-row-sub" data-i18n="creator.pedModelSub">Add your own to Config.GymPeds.</div>
+								</div>
+								<div class="gym-row-right"><div class="gym-select"><select id="gymc-ped-model"></select><i class="fa-solid fa-chevron-down"></i></div></div>
+							</div>
+							<div class="gym-row gymc-ped-field">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.pedAnim">Animation</div>
+									<div class="gym-row-sub" data-i18n="creator.pedAnimSub">The idle it stands in. Add your own in Config.GymPedAnims.</div>
+								</div>
+								<div class="gym-row-right"><div class="gym-select"><select id="gymc-ped-anim"></select><i class="fa-solid fa-chevron-down"></i></div></div>
+							</div>
+							<div class="gym-row gymc-ped-field">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.pedPoint">Position</div>
+									<div class="gym-row-sub" data-i18n="creator.pedPointSub">Stand where you want it, facing the way it should face.</div>
+								</div>
+								<div class="gym-row-right">
+									<div class="gymc-point gymc-empty" id="gymc-point-ped" data-i18n="creator.notPlaced">Not placed yet</div>
+									<button class="gym-button gymc-place" data-point="ped"><i class="fa-solid fa-location-crosshairs"></i> <span data-i18n="creator.placePed">Place ped</span></button>
+								</div>
+							</div>
+							<div class="gym-row gymc-ped-field">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.pedHeading">Heading</div>
+									<div class="gym-row-sub" data-i18n="creator.pedHeadingSub">Taken from you when you place it, tweak it here.</div>
+								</div>
+								<div class="gym-row-right"><div class="gym-input"><input id="gymc-ped-heading" type="number" min="0" max="360" step="1"/></div></div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section class="gymc-section" data-section="blip">
+					<div class="gym-block">
+						<div class="gym-block-head">
+							<div class="gym-kicker" data-i18n="creator.navBlip">Map Blip</div>
+							<div class="gym-segment gymc-toggle" id="gymc-blip-on">
+								<button class="gym-segment-item active" data-on="1" data-i18n="ui.on">On</button>
+								<button class="gym-segment-item" data-on="0" data-i18n="ui.off">Off</button>
+							</div>
+						</div>
+						<div class="gym-list">
+							<div class="gym-row gymc-blip-off">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.blipOff">Not on the map</div>
+									<div class="gym-row-sub" data-i18n="creator.blipOffSub">Only players who know where it is will find it.</div>
+								</div>
+							</div>
+							<div class="gym-row gymc-blip-field">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.blipSprite">Icon</div>
+									<div class="gym-row-sub" data-i18n="creator.blipSpriteSub">The GTA sprite id. 311 is the dumbbell.</div>
+								</div>
+								<div class="gym-row-right"><div class="gym-input"><input id="gymc-blip-sprite" type="number" min="1" max="826" step="1"/></div></div>
+							</div>
+							<div class="gym-row gymc-blip-field">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.blipColor">Colour</div>
+									<div class="gym-row-sub" data-i18n="creator.blipColorSub">Click a colour or type the GTA colour id.</div>
+								</div>
+								<div class="gym-row-right"><div class="gym-input"><input id="gymc-blip-color" type="number" min="0" max="85" step="1"/></div></div>
+							</div>
+							<div class="gymc-swatches gymc-blip-field" id="gymc-colors"></div>
+							<div class="gym-row gymc-blip-field">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.blipScale">Scale</div>
+									<div class="gym-row-sub" data-i18n="creator.blipScaleSub">How big the icon is drawn on the map.</div>
+								</div>
+								<div class="gym-row-right"><div class="gym-input"><input id="gymc-blip-scale" type="number" min="0.1" max="2" step="0.05"/></div></div>
+							</div>
+							<div class="gym-row gymc-blip-field">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.blipDisplay">Display</div>
+									<div class="gym-row-sub" data-i18n="creator.blipDisplaySub">Where the blip is allowed to show up.</div>
+								</div>
+								<div class="gym-row-right">
+									<div class="gym-select"><select id="gymc-blip-display"></select><i class="fa-solid fa-chevron-down"></i></div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section class="gymc-section" data-section="pricing">
+					<div class="gym-block">
+						<div class="gym-block-head"><div class="gym-kicker" data-i18n="creator.kickerEntry">One time entry</div></div>
+						<div class="gym-list">
+							<div class="gym-row">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.entryMinutes">Entry length</div>
+									<div class="gym-row-sub" data-i18n="creator.entryMinutesSub">Minutes of training one entry buys.</div>
+								</div>
+								<div class="gym-row-right"><div class="gym-input"><input id="gymc-entry-minutes" type="number" min="5" max="600" step="5"/></div></div>
+							</div>
+							<div class="gym-row">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.entryPrice">Entry price</div>
+									<div class="gym-row-sub" id="gymc-entry-note"></div>
+								</div>
+								<div class="gym-row-right"><div class="gym-input"><span class="gym-input-prefix">$</span><input id="gymc-entry-price" type="number" min="0" step="50"/></div></div>
+							</div>
+						</div>
+					</div>
+
+					<div class="gym-block">
+						<div class="gym-block-head"><div class="gym-kicker" data-i18n="creator.kickerPasses">Memberships</div></div>
+						<div class="gym-list" id="gymc-pass-list"></div>
+					</div>
+				</section>
+
+				<section class="gymc-section" data-section="supplements">
+					<div class="gym-block">
+						<div class="gym-block-head">
+							<div class="gym-kicker" data-i18n="creator.navSupplements">Supplements</div>
+							<div class="gym-segment gymc-toggle" id="gymc-store-on">
+								<button class="gym-segment-item active" data-on="1" data-i18n="ui.on">On</button>
+								<button class="gym-segment-item" data-on="0" data-i18n="ui.off">Off</button>
+							</div>
+						</div>
+						<div class="gym-list gymc-store-off">
+							<div class="gym-row">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.storeOff">No supplement store</div>
+									<div class="gym-row-sub" data-i18n="creator.storeOffSub">The gym sells entries and passes only.</div>
+								</div>
+							</div>
+						</div>
+						<div class="gym-list gymc-store-field">
+							<div class="gym-row">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.storeWhere">Sold from</div>
+									<div class="gym-row-sub" data-i18n="creator.storeWhereSub">The entry menu, or a counter of its own that people walk up to.</div>
+								</div>
+								<div class="gym-row-right">
+									<div class="gym-segment gymc-toggle" id="gymc-store-separate">
+										<button class="gym-segment-item active" data-on="0" data-i18n="creator.storeAtEntry">Entry menu</button>
+										<button class="gym-segment-item" data-on="1" data-i18n="creator.storeOwnPoint">Own counter</button>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="gym-list gymc-store-point">
+							<div class="gym-row">
+								<div class="gym-row-text">
+									<div class="gym-row-title" data-i18n="creator.storePoint">Position</div>
+									<div class="gym-row-sub" data-i18n="creator.storePointSub">Where the store opens. Players walk up to it.</div>
+								</div>
+								<div class="gym-row-right">
+									<div class="gymc-point gymc-empty" id="gymc-point-store" data-i18n="creator.notPlaced">Not placed yet</div>
+									<button class="gym-button gymc-place" data-point="store"><i class="fa-solid fa-location-crosshairs"></i> <span data-i18n="creator.place">Place</span></button>
+								</div>
+							</div>
+						</div>
+						<div class="gym-block-head gymc-store-field gymc-subhead"><div class="gym-kicker" data-i18n="shop.kickerShelf">On the shelf</div></div>
+						<div class="gym-list gymc-store-field" id="gymc-shop-list"></div>
+					</div>
+				</section>
+
+				<section class="gymc-section" data-section="machines">
+					<div class="gym-block">
+						<div class="gym-block-head">
+							<div class="gym-kicker" data-i18n="creator.navMachines">Machines</div>
+							<button class="gym-button gym-button-primary" id="gymc-add-machine"><i class="fa-solid fa-plus"></i> <span data-i18n="creator.addMachine">Add a machine</span></button>
+						</div>
+						<div class="gym-list" id="gymc-machines-list"></div>
+					</div>
+				</section>
+
+			</div>
+		</div>
+
+		<div class="gymc-foot">
+			<div class="gymc-hint" id="gymc-hint"></div>
+			<div class="gymc-foot-actions">
+				<button class="gym-button" id="gymc-cancel" data-i18n="creator.cancel">Cancel</button>
+				<button class="gym-button" id="gymc-test"><i class="fa-solid fa-eye"></i> <span data-i18n="creator.preview">Preview</span></button>
+				<button class="gym-button gym-button-primary" id="gymc-save"><i class="fa-solid fa-floppy-disk"></i> <span id="gymc-save-label" data-i18n="creator.save">Save</span></button>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="gym-panel" id="gym-confirm">
+	<div class="gym-head">
+		<div class="gym-badge gym-badge-lg gym-badge-warn"><i id="gymk-icon" class="fa-solid fa-triangle-exclamation"></i></div>
+		<div class="gym-head-text">
+			<div class="gym-head-title" id="gymk-title"></div>
+			<div class="gym-head-sub" id="gymk-sub"></div>
+		</div>
+		<button class="gym-close" id="gymk-close" data-i18n-title="ui.close"><i class="fa-solid fa-xmark"></i></button>
+	</div>
+	<div class="gym-body">
+		<div class="gymk-body" id="gymk-body"></div>
+		<div class="gymk-actions">
+			<button class="gym-button" id="gymk-cancel"><i class="fa-solid fa-xmark"></i> <span data-i18n="ui.cancel">Cancel</span></button>
+			<button class="gym-button gym-button-danger" id="gymk-ok"><i class="fa-solid fa-check"></i> <span id="gymk-ok-label"></span></button>
+		</div>
+	</div>
+</div>
+
+<div class="gym-panel" id="gym-machinepicker">
+	<div class="gym-head">
+		<div class="gym-badge gym-badge-lg"><i class="fa-solid fa-dumbbell"></i></div>
+		<div class="gym-head-text">
+			<div class="gym-head-title" data-i18n="creator.pickMachine">Pick a machine</div>
+			<div class="gym-head-sub" data-i18n="creator.pickMachineSub">Choose the exercise, then move it into place.</div>
+		</div>
+		<button class="gym-close" id="gymc-picker-close" data-i18n-title="ui.close"><i class="fa-solid fa-xmark"></i></button>
+	</div>
+	<div class="gym-body">
+		<div class="gymc-typegrid" id="gymc-typegrid"></div>
+	</div>
+</div>
+
+<div class="gymc-cp-pop gym-hidden" id="gymc-cp-pop">
+	<div class="gymc-cp">
+		<div class="gymc-cp-area" id="gymc-cp-area"><div class="gymc-cp-dot" id="gymc-cp-dot"></div></div>
+		<div class="gymc-cp-hue" id="gymc-cp-hue"><div class="gymc-cp-huedot" id="gymc-cp-huedot"></div></div>
+	</div>
+	<div class="gymc-cp-out">
+		<div class="gym-input gymc-cp-hexwrap"><input id="gymc-cp-hex" type="text" maxlength="7"/></div>
+		<button class="gym-button gym-button-primary" id="gymc-cp-done" data-i18n="ui.done">Done</button>
+	</div>
+</div>
+
+<!-- PICK AN EXERCISE.
+     Shown on a machine that offers more than one -- the mat. Same grid the creator uses to pick a
+     machine, because it is the same question asked of the same list, and a second look for it
+     would only be a second thing to keep in step. -->
+<div class="gymx-root" id="gymp-root">
+	<div class="gymx-card">
+		<div class="gymx-main">
+			<div class="gymx-info">
+				<div class="gymx-title" data-i18n="exercise.pickTitle">What are you doing?</div>
+				<div class="gymx-meta">
+					<span class="gymx-meta-label" data-i18n="exercise.pickSub">Pick one to get started</span>
+				</div>
+			</div>
+			<button class="gymx-x" id="gymp-close"><i class="fa-solid fa-xmark"></i></button>
+		</div>
+		<div class="gymp-list" id="gymp-grid"></div>
+	</div>
+</div>
+
+<div class="gymx-root" id="gymx-root">
+	<div class="gymx-card">
+		<div class="gymx-main">
+			<div class="gymx-art" id="gymx-art"></div>
+			<div class="gymx-info">
+				<div class="gymx-title" id="gymx-title">Machine</div>
+				<div class="gymx-meta">
+					<span class="gymx-meta-label" id="gymx-meta-label"></span>
+					<span class="gymx-meta-value" id="gymx-meta-value"></span>
+				</div>
+			</div>
+			<button class="gymx-x" id="gymx-close"><i class="fa-solid fa-xmark"></i></button>
+		</div>
+		<div class="gymx-tune" id="gymx-tune"></div>
+		<div class="gymx-actions">
+			<button class="gymx-action gymx-action-primary" id="gymx-start"><i class="fa-solid fa-play"></i><span data-i18n="exercise.start">Start</span></button>
+		</div>
+	</div>
+</div>
+
+<!-- What the player is on. Its own strip rather than a row inside the exercise HUD, because a
+     supplement keeps working after he has walked out of the gym and the HUD only exists on a
+     machine. -->
+<div class="gymb-strip" id="gym-boosts"></div>
+
+<!-- What running, swimming and diving just paid. Its own strip rather than a row inside the
+     exercise HUD, because there is no HUD when he is sprinting down the beach -- that is the whole
+     point of it. Sits above the supplement chips, in the same corner and the same shape. -->
+<div class="gyma-strip" id="gym-activity"></div>
+
+<div class="gymx-hud" id="gymx-hud">
+	<div class="gymx-hud-top">
+		<div class="gymx-art" id="gymx-hud-art"></div>
+		<div class="gymx-hud-info">
+			<div class="gymx-hud-title" id="gymx-hud-title"></div>
+			<div class="gymx-hud-sub" id="gymx-hud-sub"></div>
+		</div>
+		<div class="gymx-hud-counts">
+			<div class="gymx-hud-count" id="gymx-count-value"></div>
+			<div class="gymx-hud-kicker" id="gymx-count-label"></div>
+		</div>
+		<!-- No cross here. The interface holds the keyboard but not the mouse while a set runs,
+		     so a cross could not be clicked -- and it was the only way out the screen offered.
+		     The key that actually works says so instead. -->
+		<div class="gymx-hud-stop"><kbd id="gymx-stopkey"></kbd><span id="gymx-stoplabel"></span></div>
+	</div>
+
+	<div class="gym-meter gymx-hud-stamina" id="gymx-hud-stamina"><span id="gymx-stamina"></span></div>
+
+	<div class="gymx-energy-wrap gym-hidden" id="gymx-energy-wrap">
+		<i class="fa-solid fa-battery-half"></i>
+		<div class="gym-meter gymx-energy-meter"><span id="gymx-energy"></span></div>
+		<span class="gymx-energy-value" id="gymx-energy-value"></span>
+	</div>
+
+	<!-- Gains float up beside the card, outside it, and are gone. They used to be chips sitting in
+	     this spot: the fourth stat wrapped them onto a second line and the HUD grew a row taller
+	     mid-set, under the hands of somebody playing a rhythm game. The totals are on the card at
+	     the end, which is when anybody actually reads them. -->
+	<div class="gymx-pops" id="gymx-pops"></div>
+
+	<div class="gymx-game" id="gymx-game"></div>
+	<div class="gymx-hint" id="gymx-hint"></div>
+
+	<div class="gymx-rest gym-hidden" id="gymx-rest">
+		<div class="gymx-rest-head">
+			<i id="gymx-rest-icon" class="fa-solid fa-flag-checkered"></i>
+			<span class="gymx-rest-text" id="gymx-rest-text"></span>
+		</div>
+		<div class="gymx-rest-sub" id="gymx-rest-sub"></div>
+		<div class="gymx-rest-earned" id="gymx-rest-earned"></div>
+		<div class="gymx-rest-meter gym-hidden" id="gymx-rest-meter"><span id="gymx-rest-fill"></span></div>
+		<div class="gymx-rest-energy gym-hidden" id="gymx-rest-energy">
+			<div class="gymx-rest-energy-head">
+				<div class="gym-kicker" data-i18n="exercise.energyKicker">Énergie</div>
+				<div class="gymx-rest-energy-read" id="gymx-rest-energy-read"></div>
+			</div>
+			<div class="gym-meter gymx-rest-energy-meter"><span id="gymx-rest-energy-fill"></span></div>
+			<div class="gymx-rest-energy-note gym-hidden" id="gymx-rest-energy-note" data-i18n="exercise.energyGone">Not enough left for another set.</div>
+		</div>
+		<div class="gymx-rest-actions">
+			<button class="gymx-action" id="gymx-finish"><i class="fa-solid fa-flag-checkered"></i><span data-i18n="exercise.finish">Finish</span></button>
+			<button class="gymx-action gymx-action-primary" id="gymx-next"><i class="fa-solid fa-play"></i><span id="gymx-next-label" data-i18n="exercise.goAgain">Go again</span></button>
+		</div>
+	</div>
+
+	<div class="gymx-flash" id="gymx-flash"></div>
+</div>
+
+<div id="rtx-progress-overlay" class="rtx-progress-backdrop">
+	<div class="rtx-progress-card">
+		<div class="rtx-progress-header">
+			<div class="rtx-progress-title">
+				<i id="rtx-progress-icon" class="fa-solid fa-spinner"></i>
+				<span id="rtx-progress-title" data-i18n="ui.progress">Progress</span>
+			</div>
+		</div>
+		<div class="rtx-progress-label" id="rtx-progress-label"></div>
+		<div class="rtx-progress-bar">
+			<div id="rtx-progress-inner" class="rtx-progress-bar-inner"></div>
+		</div>
+		<div class="rtx-progress-footer">
+			<span id="rtx-progress-percent" class="rtx-progress-percent">0%</span>
+			<button id="rtx-progress-cancel" class="rtx-progress-cancel gym-hidden" data-i18n="ui.cancel">Cancel</button>
+		</div>
+	</div>
+</div>
+
+<div id="gymc-place" class="gymc-placer">
+	<div class="gymc-place-card">
+		<div class="gymc-place-head">
+			<div class="gymc-place-badge"><i class="fa-solid fa-arrows-up-down-left-right"></i></div>
+			<div>
+				<div class="gymc-place-title" id="gymc-place-title" data-i18n="creator.placeTitle">Place the machine</div>
+				<div class="gymc-place-sub" id="gymc-place-sub" data-i18n="creator.placeSub">F switches between the gizmo and pointing at it. Numbers can always be typed.</div>
+			</div>
+		</div>
+
+		<div class="gymc-place-group">
+			<div class="gymc-place-label">
+				<span data-i18n="creator.placePosition">Position</span>
+				<span class="gymc-place-copy">
+					<button class="gymc-place-mini" id="gymc-copy-pos" title="Copy"><i class="fa-solid fa-copy"></i></button>
+					<button class="gymc-place-mini" id="gymc-paste-pos" title="Paste" disabled><i class="fa-solid fa-paste"></i></button>
+				</span>
+			</div>
+			<div class="gymc-place-rows">
+				<div class="gymc-place-row">
+					<span class="gymc-place-axis">X</span>
+					<input class="gymc-place-input" id="gymc-pos-x" type="text" value="0.000">
+					<button class="gymc-step-btn" data-type="pos" data-axis="x" data-dir="-" data-step="0.05">-</button>
+					<button class="gymc-step-btn" data-type="pos" data-axis="x" data-dir="+" data-step="0.05">+</button>
+				</div>
+				<div class="gymc-place-row">
+					<span class="gymc-place-axis">Y</span>
+					<input class="gymc-place-input" id="gymc-pos-y" type="text" value="0.000">
+					<button class="gymc-step-btn" data-type="pos" data-axis="y" data-dir="-" data-step="0.05">-</button>
+					<button class="gymc-step-btn" data-type="pos" data-axis="y" data-dir="+" data-step="0.05">+</button>
+				</div>
+				<div class="gymc-place-row">
+					<span class="gymc-place-axis">Z</span>
+					<input class="gymc-place-input" id="gymc-pos-z" type="text" value="0.000">
+					<button class="gymc-step-btn" data-type="pos" data-axis="z" data-dir="-" data-step="0.05">-</button>
+					<button class="gymc-step-btn" data-type="pos" data-axis="z" data-dir="+" data-step="0.05">+</button>
+				</div>
+			</div>
+		</div>
+
+		<div class="gymc-place-group">
+			<div class="gymc-place-label">
+				<span data-i18n="creator.placeRotation">Rotation</span>
+				<span class="gymc-place-copy">
+					<button class="gymc-place-mini" id="gymc-copy-rot" title="Copy"><i class="fa-solid fa-copy"></i></button>
+					<button class="gymc-place-mini" id="gymc-paste-rot" title="Paste" disabled><i class="fa-solid fa-paste"></i></button>
+				</span>
+			</div>
+			<div class="gymc-place-rows">
+				<div class="gymc-place-row">
+					<span class="gymc-place-axis">X</span>
+					<input class="gymc-place-input" id="gymc-rot-x" type="text" value="0.000">
+					<button class="gymc-step-btn" data-type="rot" data-axis="x" data-dir="-" data-step="1">-</button>
+					<button class="gymc-step-btn" data-type="rot" data-axis="x" data-dir="+" data-step="1">+</button>
+				</div>
+				<div class="gymc-place-row">
+					<span class="gymc-place-axis">Y</span>
+					<input class="gymc-place-input" id="gymc-rot-y" type="text" value="0.000">
+					<button class="gymc-step-btn" data-type="rot" data-axis="y" data-dir="-" data-step="1">-</button>
+					<button class="gymc-step-btn" data-type="rot" data-axis="y" data-dir="+" data-step="1">+</button>
+				</div>
+				<div class="gymc-place-row">
+					<span class="gymc-place-axis">Z</span>
+					<input class="gymc-place-input" id="gymc-rot-z" type="text" value="0.000">
+					<button class="gymc-step-btn" data-type="rot" data-axis="z" data-dir="-" data-step="5">-</button>
+					<button class="gymc-step-btn" data-type="rot" data-axis="z" data-dir="+" data-step="5">+</button>
+				</div>
+			</div>
+		</div>
+
+		<div class="gymc-place-tools">
+			<button class="gymc-place-tool" id="gymc-place-snap"><i class="fa-solid fa-angles-down"></i><span data-i18n="creator.placeSnap">On the ground</span></button>
+			<button class="gymc-place-tool" id="gymc-place-bring"><i class="fa-solid fa-person-walking"></i><span data-i18n="creator.placeBring">Bring to me</span></button>
+			<button class="gymc-place-tool is-on" id="gymc-place-gizmo"><i id="gymc-place-gizmo-icon" class="fa-solid fa-up-down-left-right"></i><span id="gymc-place-gizmo-label" data-i18n="creator.placeGizmo">Gizmo</span></button>
+			<button class="gymc-place-tool" id="gymc-place-mode"><i id="gymc-place-mode-icon" class="fa-solid fa-arrows-up-down-left-right"></i><span id="gymc-place-mode-label" data-i18n="creator.placeModeMove">Moving</span></button>
+			<button class="gymc-place-tool is-on" id="gymc-place-space"><i id="gymc-place-space-icon" class="fa-solid fa-cube"></i><span id="gymc-place-space-label" data-i18n="creator.placeSpaceLocal">Local</span></button>
+		</div>
+
+		<div class="gymc-place-foot">
+			<button class="gymc-place-btn" id="gymc-place-cancel"><i class="fa-solid fa-xmark"></i><span data-i18n="creator.cancel">Cancel</span></button>
+			<button class="gymc-place-btn is-primary" id="gymc-place-confirm"><i class="fa-solid fa-check"></i><span data-i18n="creator.placeConfirm">Place it</span></button>
+		</div>
+
+		<div class="gymc-place-hint" id="gymc-place-hint" data-i18n="creator.placeControlsGizmo">Enter places it, Backspace cancels, F points it where you look, R switches moving and turning, G switches the arrows between the object and the world.</div>
+	</div>
+</div>
+
+<div id="gizmoshow" class="gizmoshow-container">
+	<div id="root"></div>
+</div>
+
+<div id="pcui-keymap" class="pcui-keymap">
+	<div class="pcui-keymap-card">
+		<div class="pcui-keymap-header">
+			<i id="mapicon" class="fa-solid fa-location-dot pcui-keymap-icon"></i>
+			<span id="pcui-keymap-action" class="pcui-keymap-title"></span>
+		</div>
+		<ul id="pcui-keymap-list" class="pcui-keymap-list"></ul>
+	</div>
+</div>
+
+<div id="help-root">
+	<div class="help-card">
+		<div class="help-badge"><i id="help-icon" class="fa-solid fa-circle-info"></i></div>
+		<div class="help-body">
+			<div class="help-title" id="help-title"></div>
+			<div class="help-text" id="help-text"></div>
+			<div class="help-tagline" id="help-tagline"></div>
+			<div class="help-keys-row" id="help-keys-row"></div>
+		</div>
+	</div>
+</div>
+
+<div id="notify-root">
+	<div id="notify-stack" class="notify-stack"></div>
+</div>
+
+<!-- Interaction style 5: the RTX prompt. The key leads, the icon is optional. -->
+<div class="gymp" id="gymp">
+	<kbd class="gymp-key" id="gymp-key">E</kbd>
+	<i class="fa-solid fa-dumbbell gymp-icon" id="gymp-icon"></i>
+	<div class="gymp-text" id="gymp-text">Use the machine</div>
+</div>
+
+<div class="infonotify-container" id="infonotifyshow">
+	<div class="infonotifytext">Text</div>
+</div>
+
+<script src="language.js"></script>
+<script src="scripts.js"></script>
+<script src="progress.js"></script>
+<script src="notify.js"></script>
+<script src="entry.js"></script>
+<script src="shop.js"></script>
+<script src="managment.js"></script>
+<script src="creator.js"></script>
+<script src="keymap.js"></script>
+<script src="place.js"></script>
+<script src="stats.js"></script>
+<script src="exercise.js"></script>
+<script src="karma.js"></script>
+</body>
+</html>

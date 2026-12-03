@@ -1,0 +1,33 @@
+@font-face{font-family:"Karma Condensed";src:url('../assets/fonts/BarlowCondensed-Bold.ttf')}
+@font-face{font-family:"Karma Display";src:url('../assets/fonts/BarlowCondensed-ExtraBoldItalic.ttf')}
+:root{--font:"Karma Condensed",sans-serif!important;--font-display:"Karma Display",sans-serif!important;--radius:0px!important;--shadow:none!important;--accent:#42e1e7;--glass-highlight:transparent}
+body{font-family:var(--font);background:#080b0d}
+.glass,.glass-sheet,body.no-blur .glass,body.no-blur .glass-sheet{background:#101516;border:1px solid #30393b;border-radius:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+button,input,select,.pill,.staff-card,.staff-photo,.update-card,.rule-card{border-radius:0!important;box-shadow:none!important}
+button{font-family:var(--font);text-transform:uppercase}
+button:hover,button:focus-visible{outline:1px solid #42e1e7;outline-offset:2px}
+#hero{align-items:flex-start;padding-left:7vw}
+#hero-core{text-align:left}
+#hero-title{font-family:"Karma Display",sans-serif;font-size:clamp(56px,7vw,120px);letter-spacing:-.025em;text-shadow:none}
+#hero-accent{background:none;color:#42e1e7;-webkit-text-fill-color:#42e1e7}
+#hero-core::before,#hero-core::after,#hero-tagline::before,#hero-tagline::after,#progress-shine{display:none}
+#hero-tagline{justify-content:flex-start;letter-spacing:.16em;text-transform:uppercase;color:#b7c2c4}
+#hero-status{justify-content:flex-start;margin-top:30px}
+#hero-title .ltr{filter:none!important;text-shadow:none!important}
+#status-loading{border-left:3px solid #42e1e7;letter-spacing:.12em;text-transform:uppercase}
+#modal-head{background:#080b0d;border-bottom:1px solid #30393b}
+#modal-title,.staff-role{font-family:"Karma Display",sans-serif;text-transform:uppercase}
+.staff-card{background:#1c2223;border:1px solid #30393b}
+.staff-photo{background:#101516;background-image:none;height:140px}
+.staff-initials{color:#647275;font-family:"Karma Display",sans-serif}
+.staff-description{padding:14px 18px;color:#aebabc;font-size:16px}
+#modal-close{background:#f5f5f5;color:#080b0d}
+#progress-bar{border-radius:0;height:4px;background:#30393b}
+#progress-fill{border-radius:0;background:#42e1e7;box-shadow:none}
+#dock{border-radius:0;background:#080b0d;border:1px solid #30393b;box-shadow:none}
+#dock button{border-radius:0}
+#enter-btn{background:#f5f5f5;color:#080b0d;border:0}
+#enter-btn:hover{background:#42e1e7}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+#hero-core{align-items:flex-start}

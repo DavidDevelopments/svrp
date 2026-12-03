@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apex Shops</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<div class="tablet-container" id="app">
+    <div class="overlay-blur"></div>
+
+    <!-- Header (visible on landing + grid) -->
+    <header class="header glass-panel" id="main-header">
+        <div class="shop-brand">
+            <h1 id="shop-title">24/7 MARKET</h1>
+            <p>PREMIUM STOREFRONT</p>
+        </div>
+        <button class="btn-close" id="btn-close">
+            <span class="material-symbols-outlined">close</span>
+        </button>
+    </header>
+
+    <!-- Main -->
+    <main class="main-area">
+
+        <!-- Category View (landing) -->
+        <div class="category-view" id="category-view">
+            <div class="category-header">
+                <h2>Select Your Destination</h2>
+            </div>
+            <div class="scroll-container" id="categories-container"></div>
+        </div>
+
+        <!-- Category Grid (page 2) -->
+        <div class="cat-grid-view hidden" id="cat-grid-view">
+            <div class="cat-grid-header">
+                <button class="btn-back glass-card" id="btn-grid-back">
+                    <span class="material-symbols-outlined">arrow_back</span>
+                </button>
+                <h2 class="cat-grid-heading">Select Category</h2>
+            </div>
+            <div class="cat-grid" id="cat-grid"></div>
+        </div>
+
+        <!-- Product View (full layout) -->
+        <div class="product-view hidden" id="product-view">
+
+            <!-- Top Bar -->
+            <div class="prod-topbar">
+                <div class="prod-brand">
+                    <div class="prod-logo">
+                        <span class="material-symbols-outlined">storefront</span>
+                    </div>
+                    <span class="prod-brand-text" id="product-view-title">24/7 <em>MARKET</em></span>
+                </div>
+                <div class="prod-tabs" id="prod-tabs"></div>
+                <div class="prod-right">
+                    <div class="balance-box balance-cash">
+                        <span class="bal-label">AVAILABLE CASH</span>
+                        <span class="bal-value" id="bal-cash">$0</span>
+                    </div>
+                    <div class="balance-box balance-bank">
+                        <span class="bal-label">BANK BALANCE</span>
+                        <span class="bal-value" id="bal-bank">$0</span>
+                    </div>
+                    <button class="btn-profile" id="btn-profile">
+                        <span class="material-symbols-outlined">person</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Content: Items + Cart Sidebar -->
+            <div class="prod-content">
+                <!-- Left: Items -->
+                <div class="prod-main">
+                    <div class="prod-toolbar">
+                        <button class="btn-prod-back" id="btn-prod-back">
+                            <span class="material-symbols-outlined">arrow_back</span>
+                        </button>
+                        <div class="prod-search">
+                            <span class="material-symbols-outlined">search</span>
+                            <input id="prod-search-input" type="text" placeholder="Search for items, tools, snacks..." />
+                        </div>
+                        <div class="prod-sort-wrap" id="prod-sort-wrap">
+                            <button class="prod-sort" id="prod-sort">
+                                <span class="material-symbols-outlined">filter_list</span>
+                                <span id="sort-label">Sort: Default</span>
+                            </button>
+                            <div class="sort-dropdown hidden" id="sort-dropdown">
+                                <button class="sort-option active" data-sort="default">Default</button>
+                                <button class="sort-option" data-sort="price-asc">Price: Low to High</button>
+                                <button class="sort-option" data-sort="price-desc">Price: High to Low</button>
+                                <button class="sort-option" data-sort="name-asc">Name: A to Z</button>
+                                <button class="sort-option" data-sort="name-desc">Name: Z to A</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="prod-grid" id="items-grid"></div>
+                </div>
+
+                <!-- Right: Cart Sidebar -->
+                <div class="prod-cart" id="prod-cart">
+                    <div class="pcart-header">
+                        <span class="material-symbols-outlined">shopping_basket</span>
+                        <h3>Current Basket</h3>
+                        <span class="pcart-count" id="pcart-count">0 items</span>
+                    </div>
+                    <div class="pcart-items" id="cart-items"></div>
+                    <div class="pcart-footer">
+                        <div class="pcart-row">
+                            <span>Subtotal</span>
+                            <span id="cart-subtotal">$0.00</span>
+                        </div>
+                        <div class="pcart-row">
+                            <span>Market Tax (2%)</span>
+                            <span id="cart-tax">$0.00</span>
+                        </div>
+                        <div class="pcart-total">
+                            <span>Total Amount</span>
+                            <span class="pcart-total-value" id="cart-total">$0.00</span>
+                        </div>
+                        <div class="payment-toggle" id="payment-toggle">
+                            <button class="payment-btn active" data-type="cash">Cash</button>
+                            <button class="payment-btn" data-type="bank">Bank</button>
+                        </div>
+                        <button class="btn-purchase" id="btn-checkout" disabled>
+                            <span class="material-symbols-outlined">shopping_cart_checkout</span>
+                            PURCHASE ITEMS
+                        </button>
+                        <button class="btn-clear-cart" id="btn-clear-cart">CLEAR SHOPPING CART</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom hints -->
+            <div class="prod-footer">
+                <div class="prod-hint">
+                    <span class="material-symbols-outlined">keyboard</span>
+                    <span>SELECT</span>
+                </div>
+                <div class="prod-hint">
+                    <span class="material-symbols-outlined">add_shopping_cart</span>
+                    <span>ADD ITEM</span>
+                </div>
+                <div class="prod-hint">
+                    <span class="material-symbols-outlined">keyboard_return</span>
+                    <span>CHECKOUT</span>
+                </div>
+                <div class="prod-footer-spacer"></div>
+                <button class="btn-exit-shop" id="btn-exit-shop">
+                    <span class="material-symbols-outlined">logout</span>
+                    <span>EXIT</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Page indicator dots -->
+        <div class="pagination-dots" id="pagination-dots"></div>
+    </main>
+
+    <!-- Payment Success Overlay -->
+    <div class="success-overlay hidden" id="success-overlay">
+        <div class="success-modal">
+            <div class="success-icon-wrap">
+                <span class="material-symbols-outlined success-check">check_circle</span>
+            </div>
+            <p class="success-shop-name" id="success-shop-name">FIVEM 24/7 MARKET</p>
+            <h2 class="success-title">Payment Successful</h2>
+            <p class="success-desc">Your order has been processed. Thank you for shopping! Your items will be available in-game shortly.</p>
+            <div class="success-receipt">
+                <div class="receipt-row">
+                    <span>Transaction ID</span>
+                    <span class="receipt-val" id="success-txid">#00000</span>
+                </div>
+                <div class="receipt-row">
+                    <span>Payment Method</span>
+                    <span class="receipt-val" id="success-method">Cash</span>
+                </div>
+                <div class="receipt-row receipt-row-total">
+                    <span>Amount Paid</span>
+                    <span class="receipt-val receipt-amount" id="success-amount">$0.00</span>
+                </div>
+            </div>
+            <button class="btn-success-back" id="btn-success-back">
+                Back to Store
+                <span class="material-symbols-outlined">arrow_forward</span>
+            </button>
+            <button class="btn-success-close" id="btn-success-close">Close Store</button>
+            <p class="success-secure">Verified Secure Transaction</p>
+        </div>
+    </div>
+
+    <!-- History Modal -->
+    <div class="history-overlay hidden" id="history-overlay">
+        <div class="history-modal glass-panel">
+            <div class="history-header">
+                <h3>Purchase History</h3>
+                <button class="btn-history-close" id="btn-history-close">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+            </div>
+            <div class="history-list" id="history-list"></div>
+        </div>
+    </div>
+
+    <!-- Footer (visible on landing + grid) -->
+    <footer class="shop-footer glass-panel" id="main-footer">
+        <div class="footer-hint">
+            <div class="footer-hint-icon">
+                <span class="material-symbols-outlined">touch_app</span>
+            </div>
+            <span>Tap to Browse Shop</span>
+        </div>
+        <div class="footer-brand">
+            <span>Market OS System Pro</span>
+            <div class="footer-bar"><div class="footer-bar-fill"></div></div>
+        </div>
+    </footer>
+</div>
+
+<!-- Invoice Overlay (standalone, outside tablet) -->
+<div class="invoice-overlay hidden" id="invoice-overlay">
+    <div class="invoice-modal">
+        <div class="invoice-header">
+            <div>
+                <h3 class="invoice-title">Store Receipt</h3>
+                <p class="invoice-shop" id="invoice-shop">24/7 Market</p>
+            </div>
+            <button class="btn-invoice-close" id="btn-invoice-close">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <div class="invoice-info">
+            <div class="invoice-info-row">
+                <span>Customer</span>
+                <span id="invoice-player">Player</span>
+            </div>
+            <div class="invoice-info-row">
+                <span>Date</span>
+                <span id="invoice-date">-</span>
+            </div>
+            <div class="invoice-info-row">
+                <span>Transaction</span>
+                <span id="invoice-txid">#00000</span>
+            </div>
+        </div>
+        <div class="invoice-items" id="invoice-items"></div>
+        <div class="invoice-total-row">
+            <span>Total Paid</span>
+            <span class="invoice-total-val" id="invoice-total">$0.00</span>
+        </div>
+    </div>
+</div>
+
+<!-- Boss Menu (separate from shop tablet, same level) -->
+<div class="boss-container hidden" id="boss-app">
+    <div class="overlay-blur"></div>
+
+    <!-- Gate Screen -->
+    <div class="boss-gate" id="boss-gate">
+        <div class="boss-gate-inner">
+            <button class="boss-gate-close" id="boss-gate-close">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+            <div class="boss-gate-icon">
+                <span class="material-symbols-outlined">store</span>
+            </div>
+            <h2 class="boss-gate-title">Store Ownership</h2>
+            <p class="boss-gate-desc">Purchase or rent this location to access the management dashboard.</p>
+            <div class="boss-gate-options">
+                <div class="boss-gate-card" id="boss-gate-lifetime">
+                    <span class="material-symbols-outlined">diamond</span>
+                    <h3>Lifetime Access</h3>
+                    <p>One-time payment. Own forever.</p>
+                    <span class="boss-gate-price" id="boss-gate-lifetime-price">$50,000</span>
+                </div>
+                <div class="boss-gate-card" id="boss-gate-rental">
+                    <span class="material-symbols-outlined">calendar_month</span>
+                    <h3>Monthly Rental</h3>
+                    <p>30-day access. Renew anytime.</p>
+                    <span class="boss-gate-price" id="boss-gate-rental-price">$10,000</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Boss Layout -->
+    <div class="boss-layout hidden" id="boss-layout">
+        <nav class="boss-sidebar">
+            <div class="boss-sidebar-brand">
+                <div class="boss-sidebar-logo">
+                    <span class="material-symbols-outlined">storefront</span>
+                </div>
+                <div>
+                    <h3>QL</h3>
+                    <p>STORE MANAGER</p>
+                </div>
+            </div>
+            <div class="boss-sidebar-nav" id="boss-sidebar-nav"></div>
+        </nav>
+        <div class="boss-main">
+            <div class="boss-topbar">
+                <div class="boss-topbar-left">
+                    <h2 id="boss-topbar-title">Dashboard</h2>
+                    <p id="boss-topbar-subtitle">Real-time performance metrics</p>
+                </div>
+                <button class="boss-topbar-exit" id="boss-btn-exit">
+                    <span class="material-symbols-outlined">logout</span>
+                    <span>Exit</span>
+                </button>
+            </div>
+            <div class="boss-content" id="boss-content"></div>
+        </div>
+    </div>
+</div>
+
+<!-- Custom Progress Circle (HUD overlay, outside tablet) -->
+<div class="apex-progress-overlay" id="apex-progress-overlay">
+    <div class="apex-progress-circle">
+        <div class="apex-progress-ring">
+            <div class="apex-progress-fill" id="apex-progress-fill"></div>
+            <div class="apex-progress-glow" id="apex-progress-glow"></div>
+            <div class="apex-progress-bubbles">
+                <span></span><span></span><span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="apex-progress-number" id="apex-progress-number">0</div>
+    </div>
+    <div class="apex-progress-label" id="apex-progress-label"></div>
+</div>
+
+<!-- Custom DrawText (premium centered prompt) -->
+<div class="ql-drawtext" id="ql-drawtext">
+    <div class="ql-drawtext-inner">
+        <div class="ql-drawtext-glow"></div>
+        <div class="ql-drawtext-key">E</div>
+        <div class="ql-drawtext-divider"></div>
+        <span class="material-symbols-outlined ql-drawtext-icon" id="ql-drawtext-icon">circle</span>
+        <span class="ql-drawtext-label" id="ql-drawtext-label">Interact</span>
+    </div>
+</div>
+
+<!-- Toast (outside tablet) -->
+<div class="toast-container" id="toast-container"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

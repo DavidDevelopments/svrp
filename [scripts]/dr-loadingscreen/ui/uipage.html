@@ -1,0 +1,82 @@
+<!doctype html>
+<!--
+  oxlyn-loadingscreen — ui_page shell. DO NOT DELETE THIS FILE.
+
+  1) Its mere existence as `ui_page` is what allows the loading screen
+     to reach client.lua via NUI callbacks (https://<resource>/...).
+  2) It hosts the /loadingtest preview and the /loadingeditor editor:
+     on 'oxlyn:openTest' it mounts ui/index.html?test=1 (or &editor=1)
+     inside a fullscreen iframe and forwards layout updates into it.
+-->
+<html>
+<head>
+<!-- Dracula quiet console -->
+<script>// Dracula quiet startup: keep diagnostics, suppress routine script/browser logging.
+(() => {
+    if (globalThis.__drQuietConsole) return;
+    globalThis.__drQuietConsole = true;
+    const diagnostic = /error|fail|exception|invalid|traceback|not found|missing|unable|cannot|could not|timed out|timeout|denied|refused|fatal|corrupt|does not exist|not started/i;
+    for (const method of ['log', 'info', 'debug']) {
+        const original = console[method].bind(console);
+        console[method] = (...args) => {
+            if (args.some(value => value instanceof Error || (typeof value === 'string' && diagnostic.test(value)))) original(...args);
+        };
+    }
+    // console.error, console.warn, uncaught exceptions and promise rejections stay available.
+})();
+</script>
+
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+  #test-frame {
+    position: fixed; inset: 0; width: 100vw; height: 100vh;
+    border: 0; display: none; background: #000;
+  }
+  #test-frame.open { display: block; }
+</style>
+<script src="../adminconfig-bridge.js"></script>
+</head>
+<body>
+<iframe id="test-frame" title="loadingscreen preview"></iframe>
+<script>
+  var frame = document.getElementById('test-frame');
+  var open = false;
+  var RESN = (location.hostname || '').replace(/^cfx-nui-/, '');
+
+  function toFrame(msg) {
+    try { frame.contentWindow.postMessage(msg, '*'); } catch (err) {}
+  }
+
+  window.addEventListener('message', function (e) {
+    var data = e.data || {};
+    if (data.action === 'oxlyn:openTest') {
+      open = true;
+      var url = 'index.html?test=1' + (data.mode === 'editor' ? '&editor=1' : '');
+      frame.onload = function () {
+        try { frame.focus(); frame.contentWindow.focus(); } catch (err) {}
+        toFrame({ action: 'oxlyn:init', known: !!data.known, layout: data.layout || null });
+      };
+      frame.src = url;
+      frame.classList.add('open');
+      // belt & braces: focus again shortly after in case onload raced
+      setTimeout(function () { try { frame.focus(); frame.contentWindow.focus(); } catch (err) {} }, 400);
+    } else if (data.action === 'oxlyn:closeTest') {
+      open = false;
+      frame.classList.remove('open');
+      frame.src = 'about:blank'; // kills video/music instantly
+    } else if (data.action === 'oxlyn:layout') {
+      // saved layout arrived / was saved by an editor → live update the preview
+      if (open) toFrame({ action: 'oxlyn:init', known: !!data.known, layout: data.layout || null });
+    }
+  });
+
+  // Fallback: if focus stayed on this shell, ESC must still exit the preview.
+  window.addEventListener('keydown', function (e) {
+    if (open && (e.key === 'Escape' || e.code === 'Escape')) {
+      fetch('https://' + RESN + '/testClose', { method: 'POST', body: '{}' }).catch(function () {});
+    }
+  });
+</script>
+</body>
+</html>

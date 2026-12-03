@@ -1,0 +1,39 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_i_2019_8)">
+<rect width="40" height="40" rx="4" fill="url(#paint0_radial_2019_8)"/>
+</g>
+<rect x="0.5" y="0.5" width="39" height="39" rx="3.5" stroke="url(#paint1_radial_2019_8)"/>
+<g filter="url(#filter1_d_2019_8)">
+<path d="M19.25 23.75H20.75V19.25H19.25V23.75ZM20 17.75C20.2125 17.75 20.3908 17.678 20.5348 17.534C20.6788 17.39 20.7505 17.212 20.75 17C20.7495 16.788 20.6775 16.61 20.534 16.466C20.3905 16.322 20.2125 16.25 20 16.25C19.7875 16.25 19.6095 16.322 19.466 16.466C19.3225 16.61 19.2505 16.788 19.25 17C19.2495 17.212 19.3215 17.3903 19.466 17.5348C19.6105 17.6793 19.7885 17.751 20 17.75ZM20 27.5C18.9625 27.5 17.9875 27.303 17.075 26.909C16.1625 26.515 15.3688 25.9808 14.6938 25.3063C14.0188 24.6318 13.4845 23.838 13.091 22.925C12.6975 22.012 12.5005 21.037 12.5 20C12.4995 18.963 12.6965 17.988 13.091 17.075C13.4855 16.162 14.0198 15.3683 14.6938 14.6938C15.3678 14.0193 16.1615 13.485 17.075 13.091C17.9885 12.697 18.9635 12.5 20 12.5C21.0365 12.5 22.0115 12.697 22.925 13.091C23.8385 13.485 24.6323 14.0193 25.3063 14.6938C25.9803 15.3683 26.5148 16.162 26.9098 17.075C27.3048 17.988 27.5015 18.963 27.5 20C27.4985 21.037 27.3015 22.012 26.909 22.925C26.5165 23.838 25.9823 24.6318 25.3063 25.3063C24.6303 25.9808 23.8365 26.5152 22.925 26.9097C22.0135 27.3042 21.0385 27.501 20 27.5Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_i_2019_8" x="0" y="-8" width="40" height="48" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="-8"/>
+<feGaussianBlur stdDeviation="5.45"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.18 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_2019_8"/>
+</filter>
+<filter id="filter1_d_2019_8" x="3.9" y="7.9" width="32.2" height="32.2" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="3.55"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.29 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2019_8"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2019_8" result="shape"/>
+</filter>
+<radialGradient id="paint0_radial_2019_8" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(20 20) rotate(90) scale(29)">
+<stop stop-color="white" stop-opacity="0.26"/>
+<stop offset="1" stop-color="#999999" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint1_radial_2019_8" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(20 20) rotate(90) scale(44)">
+<stop offset="0.475962" stop-color="white" stop-opacity="0"/>
+<stop offset="0.620192" stop-color="white"/>
+</radialGradient>
+</defs>
+</svg>

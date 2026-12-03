@@ -1,0 +1,63 @@
+{
+  "model": "prop_trailer_monitor_01",
+  "source": "https://assets-gta.plebmasters.de/objects/g/models/prop_trailer_monitor_01.glb",
+  "sourceSha256": "4200545f6d7899d5b9baa148175e8bc24bca0c866c62d82216a2d08d729f08a8",
+  "screenMesh": 2,
+  "screenTexture": 2,
+  "corners": {
+    "tl": [
+      -0.29638671875,
+      0.0029296875,
+      0.43310546875
+    ],
+    "bl": [
+      -0.29638671875,
+      -0.05517578125,
+      0.1044921875
+    ],
+    "br": [
+      0.29736328125,
+      -0.05517578125,
+      0.1044921875
+    ],
+    "tr": [
+      0.29736328125,
+      0.0029296875,
+      0.43310546875
+    ]
+  },
+  "uvs": [
+    [
+      0.0005035400390625,
+      0.0005035400390625
+    ],
+    [
+      0.0005035400390625,
+      0.9994964599609375
+    ],
+    [
+      0.9994964599609375,
+      0.9994964599609375
+    ],
+    [
+      0.9994964599609375,
+      0.0005035400390625
+    ]
+  ],
+  "normal": [
+    0.0,
+    -0.9847245819524785,
+    0.17411920542696127
+  ],
+  "width": 0.59375,
+  "height": 0.33371085405264966,
+  "glassMesh": 3,
+  "glassPlaneDepths": [
+    0.0065057505769839374,
+    0.0061278083350308835,
+    0.0061278083350308835,
+    0.0065057505769839374
+  ],
+  "depthOffset": 0.007005750576983938,
+  "note": "Raw GLB positions are original GTA Z-up local coordinates; the glTF node applies the viewer axis conversion. Offset puts the DUI 0.5mm ahead of the original glass while preserving the exact display footprint."
+}

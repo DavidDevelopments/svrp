@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>vision-rental</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+    <!-- ================= CREATOR ================= -->
+    <div id="creator" class="screen hidden">
+        <div class="panel">
+            <header class="head">
+                <div class="brand">
+                    <div class="logo admin">
+                        <svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="7"/><path d="M5 12h14M9 7h6"/></svg>
+                    </div>
+                    <div>
+                        <div class="eyebrow">Admin</div>
+                        <div class="title">Capsule Rental Creator</div>
+                    </div>
+                </div>
+                <div class="head-right">
+                    <div class="chip"><span class="chip-label">Stations</span><span id="c-count-loc">0</span></div>
+                    <div class="chip"><span class="chip-label">Vehicles</span><span id="c-count-veh">0</span></div>
+                    <button class="icon-btn" data-close title="Close">✕</button>
+                </div>
+            </header>
+
+            <div class="creator-body">
+                <aside class="loc-list">
+                    <button class="btn primary block" id="c-new-loc">+ New Station</button>
+                    <button class="btn block" id="c-nearest">Edit Nearest Station</button>
+                    <div id="c-locs"></div>
+                </aside>
+                <section class="editor" id="c-editor"></section>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= HUD ================= -->
+    <div id="prompt" class="prompt hidden"><span class="key">E</span><span class="text"></span></div>
+
+    <div id="timer" class="timer hidden">
+        <div class="timer-dot"></div>
+        <div>
+            <div class="timer-label" id="t-label">Rental</div>
+            <div class="timer-plate" id="t-plate">RENT0000</div>
+        </div>
+        <div class="timer-time" id="t-time">00:00</div>
+    </div>
+
+    <div id="toasts"></div>
+
+    <div id="modal" class="modal hidden">
+        <div class="modal-card">
+            <div class="modal-title" id="m-title">Are you sure?</div>
+            <div class="modal-text" id="m-text"></div>
+            <div class="modal-actions">
+                <button class="btn ghost" id="m-cancel">Cancel</button>
+                <button class="btn danger" id="m-ok">Delete</button>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
