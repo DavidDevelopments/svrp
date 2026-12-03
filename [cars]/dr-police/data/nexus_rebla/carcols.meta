@@ -1,0 +1,2172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CVehicleModelInfoVarGlobal>
+  <Kits>
+    <Item>
+      <kitName>3225_Rebla_killer_modkit</kitName>
+      <id value="3225"/>
+      <kitType>MKT_SPECIAL</kitType>
+      <visibleMods>
+        <Item>
+            <modelName>BNG_police5_call_a0</modelName>
+            <modShopLabel>BNG_police5_call_a0</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS2</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_b0</modelName>
+            <modShopLabel>BNG_police5_call_b0</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS3</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_c0</modelName>
+            <modShopLabel>BNG_police5_call_c0</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS4</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_a1</modelName>
+            <modShopLabel>BNG_police5_call_a1</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS2</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_b1</modelName>
+            <modShopLabel>BNG_police5_call_b1</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS3</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_c1</modelName>
+            <modShopLabel>BNG_police5_call_c1</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS4</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_a2</modelName>
+            <modShopLabel>BNG_police5_call_a2</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS2</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_b2</modelName>
+            <modShopLabel>BNG_police5_call_b2</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS3</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_c2</modelName>
+            <modShopLabel>BNG_police5_call_c2</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS4</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_a3</modelName>
+            <modShopLabel>BNG_police5_call_a3</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS2</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_b3</modelName>
+            <modShopLabel>BNG_police5_call_b3</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS3</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_c3</modelName>
+            <modShopLabel>BNG_police5_call_c3</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS4</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_a4</modelName>
+            <modShopLabel>BNG_police5_call_a4</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS2</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_b4</modelName>
+            <modShopLabel>BNG_police5_call_b4</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS3</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_c4</modelName>
+            <modShopLabel>BNG_police5_call_c4</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS4</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_a5</modelName>
+            <modShopLabel>BNG_police5_call_a5</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS2</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_b5</modelName>
+            <modShopLabel>BNG_police5_call_b5</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS3</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_c5</modelName>
+            <modShopLabel>BNG_police5_call_c5</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS4</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_a6</modelName>
+            <modShopLabel>BNG_police5_call_a6</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS2</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_b6</modelName>
+            <modShopLabel>BNG_police5_call_b6</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS3</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_c6</modelName>
+            <modShopLabel>BNG_police5_call_c6</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS4</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_a7</modelName>
+            <modShopLabel>BNG_police5_call_a7</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS2</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_b7</modelName>
+            <modShopLabel>BNG_police5_call_b7</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS3</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_c7</modelName>
+            <modShopLabel>BNG_police5_call_c7</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS4</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_a8</modelName>
+            <modShopLabel>BNG_police5_call_a8</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS2</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_b8</modelName>
+            <modShopLabel>BNG_police5_call_b8</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS3</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_c8</modelName>
+            <modShopLabel>BNG_police5_call_c8</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS4</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_a9</modelName>
+            <modShopLabel>BNG_police5_call_a9</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS2</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_b9</modelName>
+            <modShopLabel>BNG_police5_call_b9</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS3</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+        <Item>
+            <modelName>BNG_police5_call_c9</modelName>
+            <modShopLabel>BNG_police5_call_c9</modShopLabel>
+            <linkedModels />
+            <turnOffBones />
+            <type>VMT_CHASSIS4</type>
+            <bone>chassis</bone>
+            <collisionBone>chassis</collisionBone>
+            <cameraPos>VMCP_DEFAULT</cameraPos>
+            <audioApply value="1.000000" />
+            <weight value="20" />
+            <turnOffExtra value="false" />
+            <disableBonnetCamera value="false" />
+            <allowBonnetSlide value="true" />
+        </Item>
+      </visibleMods>
+      <linkMods>
+      </linkMods>
+      <statMods>
+        <Item>
+          <identifier/>
+          <modifier value="25"/>
+          <audioApply value="1.000000"/>
+          <weight value="20"/>
+          <type>VMT_ENGINE</type>
+        </Item>
+        <Item>
+          <identifier/>
+          <modifier value="50"/>
+          <audioApply value="1.000000"/>
+          <weight value="20"/>
+          <type>VMT_ENGINE</type>
+        </Item>
+        <Item>
+          <identifier/>
+          <modifier value="75"/>
+          <audioApply value="1.000000"/>
+          <weight value="20"/>
+          <type>VMT_ENGINE</type>
+        </Item>
+        <Item>
+          <identifier/>
+          <modifier value="100"/>
+          <audioApply value="1.000000"/>
+          <weight value="20"/>
+          <type>VMT_ENGINE</type>
+        </Item>
+        <Item>
+          <identifier/>
+          <modifier value="25"/>
+          <audioApply value="1.000000"/>
+          <weight value="5"/>
+          <type>VMT_BRAKES</type>
+        </Item>
+        <Item>
+          <identifier/>
+          <modifier value="65"/>
+          <audioApply value="1.000000"/>
+          <weight value="5"/>
+          <type>VMT_BRAKES</type>
+        </Item>
+        <Item>
+          <identifier/>
+          <modifier value="100"/>
+          <audioApply value="1.000000"/>
+          <weight value="5"/>
+          <type>VMT_BRAKES</type>
+        </Item>
+        <Item>
+          <identifier/>
+          <modifier value="25"/>
+          <audioApply value="1.000000"/>
+          <weight value="5"/>
+          <type>VMT_GEARBOX</type>
+        </Item>
+        <Item>
+          <identifier/>
+          <modifier value="50"/>
+          <audioApply value="1.000000"/>
+          <weight value="5"/>
+          <type>VMT_GEARBOX</type>
+        </Item>
+        <Item>
+          <identifier/>
+          <modifier value="100"/>
+          <audioApply value="1.000000"/>
+          <weight value="5"/>
+          <type>VMT_GEARBOX</type>
+        </Item>
+        <Item>
+          <identifier/>
+          <modifier value="20"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_ARMOUR</type>
+        </Item>
+        <Item>
+          <identifier/>
+          <modifier value="40"/>
+          <audioApply value="1.000000"/>
+          <weight value="10"/>
+          <type>VMT_ARMOUR</type>
+        </Item>
+        <Item>
+          <identifier/>
+          <modifier value="60"/>
+          <audioApply value="1.000000"/>
+          <weight value="20"/>
+          <type>VMT_ARMOUR</type>
+        </Item>
+        <Item>
+          <identifier/>
+          <modifier value="80"/>
+          <audioApply value="1.000000"/>
+          <weight value="30"/>
+          <type>VMT_ARMOUR</type>
+        </Item>
+        <Item>
+          <identifier/>
+          <modifier value="100"/>
+          <audioApply value="1.000000"/>
+          <weight value="40"/>
+          <type>VMT_ARMOUR</type>
+        </Item>
+        <Item>
+          <identifier>HORN_TRUCK</identifier>
+          <modifier value="1766676233"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>HORN_COP</identifier>
+          <modifier value="2904189469"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>HORN_CLOWN</identifier>
+          <modifier value="2543206147"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>HORN_MUSICAL_1</identifier>
+          <modifier value="1732399718"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>HORN_MUSICAL_2</identifier>
+          <modifier value="2046162893"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>HORN_MUSICAL_3</identifier>
+          <modifier value="2194999691"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>HORN_MUSICAL_4</identifier>
+          <modifier value="2508304100"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>HORN_MUSICAL_5</identifier>
+          <modifier value="3707223535"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>HORN_SAD_TROMBONE</identifier>
+          <modifier value="632950117"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>MUSICAL_HORN_BUSINESS_1</identifier>
+          <modifier value="3628534289"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>MUSICAL_HORN_BUSINESS_2</identifier>
+          <modifier value="3892554122"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>MUSICAL_HORN_BUSINESS_3</identifier>
+          <modifier value="4112892878"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>MUSICAL_HORN_BUSINESS_4</identifier>
+          <modifier value="116877169"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>MUSICAL_HORN_BUSINESS_5</identifier>
+          <modifier value="2684983719"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>MUSICAL_HORN_BUSINESS_6</identifier>
+          <modifier value="2982690084"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>MUSICAL_HORN_BUSINESS_7</identifier>
+          <modifier value="3203290992"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>DLC_BUSI2_C_MAJOR_NOTES_C0</identifier>
+          <modifier value="771284519"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>DLC_BUSI2_C_MAJOR_NOTES_D0</identifier>
+          <modifier value="2586621229"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>DLC_BUSI2_C_MAJOR_NOTES_E0</identifier>
+          <modifier value="283386134"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>DLC_BUSI2_C_MAJOR_NOTES_F0</identifier>
+          <modifier value="3884502400"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>DLC_BUSI2_C_MAJOR_NOTES_G0</identifier>
+          <modifier value="265723083"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>DLC_BUSI2_C_MAJOR_NOTES_A0</identifier>
+          <modifier value="1746883687"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>DLC_BUSI2_C_MAJOR_NOTES_B0</identifier>
+          <modifier value="1919870950"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>DLC_BUSI2_C_MAJOR_NOTES_C1</identifier>
+          <modifier value="1085277077"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>HIPSTER_HORN_1</identifier>
+          <modifier value="444549672"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>HIPSTER_HORN_2</identifier>
+          <modifier value="1603064898"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>HIPSTER_HORN_3</identifier>
+          <modifier value="240366033"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>HIPSTER_HORN_4</identifier>
+          <modifier value="960137118"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>INDEP_HORN_1</identifier>
+          <modifier value="3572144790"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>INDEP_HORN_2</identifier>
+          <modifier value="3801396714"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>INDEP_HORN_3</identifier>
+          <modifier value="2843657151"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+        <Item>
+          <identifier>INDEP_HORN_4</identifier>
+          <modifier value="3341811489"/>
+          <audioApply value="1.000000"/>
+          <weight value="0"/>
+          <type>VMT_HORN</type>
+        </Item>
+      </statMods>
+      <slotNames/>
+      <liveryNames/>
+    </Item>
+  </Kits>
+  <Lights>
+    <Item>
+      <id value="733"/>
+      <indicator>
+        <intensity value="0.575000"/>
+        <falloffMax value="2.500000"/>
+        <falloffExponent value="8.000000"/>
+        <innerConeAngle value="30.000000"/>
+        <outerConeAngle value="80.000000"/>
+        <emmissiveBoost value="false"/>
+        <color value="0xFFFF8000"/>
+      </indicator>
+      <rearIndicatorCorona>
+        <size value="0.000000"/>
+        <size_far value="0.000000"/>
+        <intensity value="0.000000"/>
+        <intensity_far value="0.000000"/>
+        <color value="0x00000000"/>
+        <numCoronas value="1"/>
+        <distBetweenCoronas value="128"/>
+        <distBetweenCoronas_far value="255"/>
+        <xRotation value="0.000000"/>
+        <yRotation value="0.000000"/>
+        <zRotation value="0.000000"/>
+        <zBias value="0.250000"/>
+        <pullCoronaIn value="false"/>
+      </rearIndicatorCorona>
+      <frontIndicatorCorona>
+        <size value="0.000000"/>
+        <size_far value="0.000000"/>
+        <intensity value="0.000000"/>
+        <intensity_far value="0.000000"/>
+        <color value="0x00000000"/>
+        <numCoronas value="1"/>
+        <distBetweenCoronas value="128"/>
+        <distBetweenCoronas_far value="255"/>
+        <xRotation value="0.000000"/>
+        <yRotation value="0.000000"/>
+        <zRotation value="0.000000"/>
+        <zBias value="0.250000"/>
+        <pullCoronaIn value="false"/>
+      </frontIndicatorCorona>
+      <tailLight>
+        <intensity value="0.150000"/>
+        <falloffMax value="4.000000"/>
+        <falloffExponent value="16.000000"/>
+        <innerConeAngle value="45.000000"/>
+        <outerConeAngle value="90.000000"/>
+        <emmissiveBoost value="false"/>
+        <color value="0xFFFF0000"/>
+      </tailLight>
+      <tailLightCorona>
+        <size value="0.900000"/>
+        <size_far value="5.300000"/>
+        <intensity value="4.000000"/>
+        <intensity_far value="1.000000"/>
+        <color value="0xFFFF1E05"/>
+        <numCoronas value="0"/>
+        <distBetweenCoronas value="0.1"/>
+        <distBetweenCoronas_far value="20.5"/>
+        <xRotation value="0.000000"/>
+        <yRotation value="0.000000"/>
+        <zRotation value="5.667000"/>
+        <zBias value="0.000000"/>
+        <pullCoronaIn value="false"/>
+      </tailLightCorona>
+      <tailLightMiddleCorona>
+        <size value="0.000000"/>
+        <size_far value="0.000000"/>
+        <intensity value="0.000000"/>
+        <intensity_far value="0.000000"/>
+        <color value="0x00000000"/>
+        <numCoronas value="0"/>
+        <distBetweenCoronas value="25"/>
+        <distBetweenCoronas_far value="25"/>
+        <xRotation value="0.000000"/>
+        <yRotation value="0.000000"/>
+        <zRotation value="0.000000"/>
+        <zBias value="0.000000"/>
+        <pullCoronaIn value="false"/>
+      </tailLightMiddleCorona>
+      <headLight>
+        <intensity value="1.000000"/>
+        <falloffMax value="35.000000"/>
+        <falloffExponent value="16.000000"/>
+        <innerConeAngle value="0.000000"/>
+        <outerConeAngle value="60.209999"/>
+        <emmissiveBoost value="false"/>
+        <color value="0xFFFFFFCC"/>
+        <textureName>VehicleLight_car_oldsquare</textureName>
+        <mirrorTexture value="true"/>
+      </headLight>
+      <headLightCorona>
+        <size value="0.100000"/>
+        <size_far value="10.000000"/>
+        <intensity value="5.000000"/>
+        <intensity_far value="1.000000"/>
+        <color value="0xFFFFFFFF"/>
+        <numCoronas value="1"/>
+        <distBetweenCoronas value="128"/>
+        <distBetweenCoronas_far value="255"/>
+        <xRotation value="0.000000"/>
+        <yRotation value="0.000000"/>
+        <zRotation value="0.000000"/>
+        <zBias value="0.250000"/>
+        <pullCoronaIn value="false"/>
+      </headLightCorona>
+      <reversingLight>
+        <intensity value="0.500000"/>
+        <falloffMax value="4.000000"/>
+        <falloffExponent value="32.000000"/>
+        <innerConeAngle value="45.000000"/>
+        <outerConeAngle value="90.000000"/>
+        <emmissiveBoost value="false"/>
+        <color value="0xFFFFFFFF"/>
+      </reversingLight>
+      <reversingLightCorona>
+        <size value="0.800000"/>
+        <size_far value="2.000000"/>
+        <intensity value="1.500000"/>
+        <intensity_far value="1.000000"/>
+        <color value="0x00F7F7F7"/>
+        <numCoronas value="1"/>
+        <distBetweenCoronas value="128"/>
+        <distBetweenCoronas_far value="255"/>
+        <xRotation value="0.000000"/>
+        <yRotation value="0.000000"/>
+        <zRotation value="0.000000"/>
+        <zBias value="0.250000"/>
+        <pullCoronaIn value="false"/>
+      </reversingLightCorona>
+      <name>policegsta1</name>
+    </Item>
+  </Lights>
+  <Sirens>
+    <Item>
+      <id value="7581"/>
+      <name>police dual lightbar</name>
+      <timeMultiplier value="1.00000000"/>
+      <lightFalloffMax value="100.00000000"/>
+      <lightFalloffExponent value="100.00000000"/>
+      <lightInnerConeAngle value="2.29061000"/>
+      <lightOuterConeAngle value="70.00000000"/>
+      <lightOffset value="0.00000000"/>
+      <textureName>VehicleLight_sirenlight</textureName>
+      <sequencerBpm value="780"/>
+      <leftHeadLight>
+        <sequencer value="0"/>
+      </leftHeadLight>
+      <rightHeadLight>
+        <sequencer value="0"/>
+      </rightHeadLight>
+      <leftTailLight>
+        <sequencer value="8726282760"/>
+      </leftTailLight>
+      <rightTailLight>
+        <sequencer value="1090785345"/>
+      </rightTailLight>
+      <leftHeadLightMultiples value="1"/>
+      <rightHeadLightMultiples value="1"/>
+      <leftTailLightMultiples value="1"/>
+      <rightTailLightMultiples value="1"/>
+      <useRealLights value="true"/>
+      <sirens>
+        <!--siren1-->
+        <!--siren2-->
+        <!--siren3-->
+        <!--siren4-->
+        <!--siren5-->
+        <!--siren6-->
+        <!--siren7-->
+        <!--siren8-->
+        <!--siren9-->
+        <!--siren10-->
+        <!--siren11-->
+        <!--siren12-->
+        <!--siren13-->
+        <!--siren14-->
+        <!--siren15-->
+        <!--siren16-->
+        <!--siren17-->
+        <!--siren18-->
+        <!--siren19-->
+        <!--siren20-->
+        <!--siren21-->
+        <!--siren22-->
+        <!--siren23-->
+        <!--siren24-->
+        <Item>
+          <!-- Siren 1 -->
+          <rotation>
+            <delta value="-0.01000000"/>
+            <start value="0.00000000"/>
+            <speed value="3.00000000"/>
+            <sequencer value="1228032682"/>
+            <multiples value="1"/>
+            <direction value="false"/>
+            <syncToBpm value="true"/>
+          </rotation>
+          <flashiness>
+            <delta value="0"/>
+            <start value="0.00000000"/>
+            <speed value="0.00000000"/>
+            <sequencer value="2155906384"/>
+            <multiples value="3"/>
+            <direction value="false"/>
+            <syncToBpm value="true"/>
+          </flashiness>
+          <corona>
+            <intensity value="50.00000000"/>
+            <size value="1.10000000"/>
+            <pull value="0.00000000"/>
+            <faceCamera value="false"/>
+          </corona>
+          <color value="0xFFFF0000"/>
+          <intensity value="1"/>
+          <lightGroup value="1"/>
+          <rotate value="false"/>
+          <scale value="true"/>
+          <scaleFactor value="4"/>
+          <flash value="true"/>
+          <light value="true"/>
+          <spotLight value="true"/>
+          <castShadows value="false"/>
+        </Item>
+        <Item>
+          <!-- Siren 2 -->
+          <rotation>
+            <delta value="-0.01000000"/>
+            <start value="0.00000000"/>
+            <speed value="3.00000000"/>
+            <sequencer value="1228032341"/>
+            <multiples value="1"/>
+            <direction value="false"/>
+            <syncToBpm value="true"/>
+          </rotation>
+          <flashiness>
+            <delta value="0"/>
+            <start value="0.00000000"/>
+            <speed value="0.00000000"/>
+            <sequencer value="2829617704"/>
+            <multiples value="3"/>
+            <direction value="false"/>
+            <syncToBpm value="true"/>
+          </flashiness>
+          <corona>
+            <intensity value="50.00000000"/>
+            <size value="1.10000000"/>
+            <pull value="0.00000000"/>
+            <faceCamera value="false"/>
+          </corona>
+          <color value="0xFF0000FF"/>
+          <intensity value="1"/>
+          <lightGroup value="1"/>
+          <rotate value="false"/>
+          <scale value="true"/>
+          <scaleFactor value="4"/>
+          <flash value="true"/>
+          <light value="true"/>
+          <spotLight value="true"/>
+          <castShadows value="false"/>
+        </Item>
+        <Item>
+          <!-- Siren 3 -->
+          <rotation>
+            <delta value="-0.01000000"/>
+            <start value="0.00000000"/>
+            <speed value="3.00000000"/>
+            <sequencer value="919450282"/>
+            <multiples value="1"/>
+            <direction value="false"/>
+            <syncToBpm value="true"/>
+          </rotation>
+          <flashiness>
+            <delta value="0"/>
+            <start value="0.00000000"/>
+            <speed value="0.00000000"/>
+            <sequencer value="33690644"/>
+            <multiples value="3"/>
+            <direction value="false"/>
+            <syncToBpm value="true"/>
+          </flashiness>
+          <corona>
+            <intensity value="50.00000000"/>
+            <size value="1.10000000"/>
+            <pull value="0.00000000"/>
+            <faceCamera value="false"/>
+          </corona>
+          <color value="0xFFFF0000"/>
+          <intensity value="1"/>
+          <lightGroup value="1"/>
+          <rotate value="false"/>
+          <scale value="true"/>
+          <scaleFactor value="4"/>
+          <flash value="true"/>
+          <light value="true"/>
+          <spotLight value="true"/>
+          <castShadows value="false"/>
+        </Item>
+        <Item>
+          <!-- Siren 4 -->
+          <rotation>
+            <delta value="-0.01000000"/>
+            <start value="0.00000000"/>
+            <speed value="3.00000000"/>
+            <sequencer value="919449941"/>
+            <multiples value="1"/>
+            <direction value="false"/>
+            <syncToBpm value="true"/>
+          </rotation>
+          <flashiness>
+            <delta value="0"/>
+            <start value="0.00000000"/>
+            <speed value="0.00000000"/>
+            <sequencer value="707405834"/>
+            <multiples value="3"/>
+            <direction value="false"/>
+            <syncToBpm value="true"/>
+          </flashiness>
+          <corona>
+            <intensity value="50.00000000"/>
+            <size value="1.10000000"/>
+            <pull value="0.00000000"/>
+            <faceCamera value="false"/>
+          </corona>
+          <color value="0xFF0000FF"/>
+          <intensity value="1"/>
+          <lightGroup value="1"/>
+          <rotate value="false"/>
+          <scale value="true"/>
+          <scaleFactor value="4"/>
+          <flash value="true"/>
+          <light value="true"/>
+          <spotLight value="true"/>
+          <castShadows value="false"/>
+        </Item>
+        <!-- Siren 5 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="4294967295" />
+            <multiples value="2" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </rotation>
+          <flashiness>
+            <delta value="3.14159274" />
+            <start value="0" />
+            <speed value="850" />
+            <sequencer value="11141290" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFF000AFF" />
+          <intensity value="1" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 6 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="4294967295" />
+            <multiples value="2" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </rotation>
+          <flashiness>
+            <delta value="3.14159274" />
+            <start value="0" />
+            <speed value="850" />
+            <sequencer value="2852170240" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFF000AFF" />
+          <intensity value="1" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 7 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="4294967295" />
+            <multiples value="2" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </rotation>
+          <flashiness>
+            <delta value="3.14159274" />
+            <start value="0" />
+            <speed value="850" />
+            <sequencer value="2852170240" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFFFF0300" />
+          <intensity value="1" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 8 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="4294967295" />
+            <multiples value="2" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </rotation>
+          <flashiness>
+            <delta value="3.14159274" />
+            <start value="0" />
+            <speed value="850" />
+            <sequencer value="11141290" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFFFF0300" />
+          <intensity value="1" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 9 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="4294967295" />
+            <multiples value="2" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </rotation>
+          <flashiness>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="850" />
+            <sequencer value="235802197" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFFFF0300" />
+          <intensity value="1" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 10 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="4294967295" />
+            <multiples value="2" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </rotation>
+          <flashiness>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="850" />
+            <sequencer value="3772833962" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFF000AFF" />
+          <intensity value="1" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 11 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="4294967295" />
+            <multiples value="2" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </rotation>
+          <flashiness>
+            <delta value="0.00000000" />
+            <start value="0" />
+            <speed value="850" />
+            <sequencer value="2852170240" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFFFF0300" />
+          <intensity value="1" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 12 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="4294967295" />
+            <multiples value="2" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </rotation>
+          <flashiness>
+            <delta value="0.00000000" />
+            <start value="0" />
+            <speed value="850" />
+            <sequencer value="11141290" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFFFF0300" />
+          <intensity value="1" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 13 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="4294967295" />
+            <multiples value="2" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </rotation>
+          <flashiness>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="850" />
+            <sequencer value="11141290" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFFFF0300" />
+          <intensity value="1" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 14 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="4294967295" />
+            <multiples value="2" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </rotation>
+          <flashiness>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="850" />
+            <sequencer value="2852170240" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFF000AFF" />
+          <intensity value="1" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 15 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="4294967295" />
+            <multiples value="2" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </rotation>
+          <flashiness>
+            <delta value="3.14159274" />
+            <start value="0" />
+            <speed value="850" />
+            <sequencer value="11141290" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFFFF0300" />
+          <intensity value="1" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 16 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="4294967295" />
+            <multiples value="2" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </rotation>
+          <flashiness>
+            <delta value="3.14159274" />
+            <start value="0" />
+            <speed value="850" />
+            <sequencer value="2852170240" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFF000AFF" />
+          <intensity value="1" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 17 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="4294967295" />
+            <multiples value="2" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </rotation>
+          <flashiness>
+            <delta value="0.2443461" />
+            <start value="0" />
+            <speed value="850" />
+            <sequencer value="11141290" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFF000AFF" />
+          <intensity value="1" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="103" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 18 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="4294967295" />
+            <multiples value="2" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </rotation>
+          <flashiness>
+            <delta value="-0.2268928" />
+            <start value="0" />
+            <speed value="850" />
+            <sequencer value="2852170240" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFFFF0300" />
+          <intensity value="1" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="103" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 19 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="4294967295" />
+            <multiples value="2" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </rotation>
+          <flashiness>
+            <delta value="0.00000000" />
+            <start value="0" />
+            <speed value="850" />
+            <sequencer value="2852170240" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFF000AFF" />
+          <intensity value="1" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 20 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="4294967295" />
+            <multiples value="2" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </rotation>
+          <flashiness>
+            <delta value="0.00000000" />
+            <start value="0" />
+            <speed value="850" />
+            <sequencer value="11141290" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFF000AFF" />
+          <intensity value="1" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 21 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="0" />
+            <multiples value="0" />
+            <direction value="false" />
+            <syncToBpm value="false" />
+          </rotation>
+          <flashiness>
+            <delta value="3.92699075" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="2852170240" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFFFF0300" />
+          <intensity value="2" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 22 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="0" />
+            <multiples value="0" />
+            <direction value="false" />
+            <syncToBpm value="false" />
+          </rotation>
+          <flashiness>
+            <delta value="5.497787" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="11141290" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFFFF0300" />
+          <intensity value="2" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 23 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="0" />
+            <multiples value="0" />
+            <direction value="false" />
+            <syncToBpm value="false" />
+          </rotation>
+          <flashiness>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="2852170240" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFFFF0300" />
+          <intensity value="2" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 24 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="0" />
+            <multiples value="0" />
+            <direction value="false" />
+            <syncToBpm value="false" />
+          </rotation>
+          <flashiness>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="2852170240" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFF000AFF" />
+          <intensity value="2" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 25 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="0" />
+            <multiples value="0" />
+            <direction value="false" />
+            <syncToBpm value="false" />
+          </rotation>
+          <flashiness>
+            <delta value="0.7853982" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="11141290" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFF000AFF" />
+          <intensity value="2" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 26 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="0" />
+            <multiples value="0" />
+            <direction value="false" />
+            <syncToBpm value="false" />
+          </rotation>
+          <flashiness>
+            <delta value="2.3561945" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="2852170240" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFF000AFF" />
+          <intensity value="2" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 27 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="0" />
+            <multiples value="0" />
+            <direction value="false" />
+            <syncToBpm value="false" />
+          </rotation>
+          <flashiness>
+            <delta value="3.14159274" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="4162782176" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFFFF4800" />
+          <intensity value="2" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 28 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="0" />
+            <multiples value="0" />
+            <direction value="false" />
+            <syncToBpm value="false" />
+          </rotation>
+          <flashiness>
+            <delta value="3.14159274" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="132185119" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFFFF4800" />
+          <intensity value="2" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 29 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="0" />
+            <multiples value="0" />
+            <direction value="false" />
+            <syncToBpm value="false" />
+          </rotation>
+          <flashiness>
+            <delta value="3.14159274" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="4162782176" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFFFF4800" />
+          <intensity value="2" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 30 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="0" />
+            <multiples value="0" />
+            <direction value="false" />
+            <syncToBpm value="false" />
+          </rotation>
+          <flashiness>
+            <delta value="1.57079637" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="178260640" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFFFFFFFF" />
+          <intensity value="1" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 31 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="0" />
+            <multiples value="0" />
+            <direction value="false" />
+            <syncToBpm value="false" />
+          </rotation>
+          <flashiness>
+            <delta value="4.712389" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="178260640" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFFFFFFFF" />
+          <intensity value="1" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+        <!-- Siren 32 -->
+        <Item>
+          <rotation>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="0" />
+            <multiples value="0" />
+            <direction value="false" />
+            <syncToBpm value="false" />
+          </rotation>
+          <flashiness>
+            <delta value="0" />
+            <start value="0" />
+            <speed value="0" />
+            <sequencer value="11141290" />
+            <multiples value="1" />
+            <direction value="true" />
+            <syncToBpm value="true" />
+          </flashiness>
+          <corona>
+            <intensity value="0" />
+            <size value="0" />
+            <pull value="0" />
+            <faceCamera value="false" />
+          </corona>
+          <color value="0xFFFFFFFF" />
+          <intensity value="2" />
+          <lightGroup value="0" />
+          <rotate value="false" />
+          <scale value="true" />
+          <scaleFactor value="100" />
+          <flash value="true" />
+          <light value="true" />
+          <spotLight value="true" />
+          <castShadows value="true" />
+        </Item>
+      </sirens>
+    </Item>
+  </Sirens>
+</CVehicleModelInfoVarGlobal>
