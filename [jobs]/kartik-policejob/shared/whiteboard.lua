@@ -1,0 +1,16 @@
+Config.Whiteboard = {
+    Enabled = true,
+    Model = 'kpj_whiteboard',
+    ReplaceTxd = 'kpj_whiteboard',
+    ReplaceTxn = 'kpj_whiteboard_face',
+    MirrorFace = true,
+    FallbackModel = 'prop_tv_flat_01',
+    FallbackRenderTarget = 'tvscreen',
+    FallbackZOffset = 1.3,
+    DrawDistance = 25.0,
+    EditDistance = 4.0,
+    AllowPhotos = true,
+    MaxOps = 400,
+    Width = 1024,
+    Height = 512,
+}

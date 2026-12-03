@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>kaj imaging screen</title>
+    <script type="module" crossorigin src="../assets/scan-Dl_0KqnG.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="modulepreload" crossorigin href="../assets/filmdraw-D_X2G_yl.js">
+    <link rel="stylesheet" crossorigin href="../assets/scan-BAZZuwDE.css">
+  </head>
+  <body>
+    <div class="screen">
+      <div class="idle" id="idle">
+        <div class="mark"></div>
+        <div class="big" id="lTitle">Radiology</div>
+        <div class="sub" id="lReady">Ready for the next patient</div>
+        <div class="clock mono" id="clock">--:--</div>
+      </div>
+
+      <div class="exam" id="exam">
+        <div class="viewport" id="viewport">
+          <div class="film" id="film">
+            <canvas id="canvas"></canvas>
+            <div class="side" id="side"></div>
+            <div class="ring" id="ring"></div>
+            <div class="fx" id="fx">FX</div>
+          </div>
+          <div class="flash" id="flash"></div>
+          <div class="exposing" id="exposing"><span id="lExposing">Exposing</span><i></i></div>
+          <div class="waiting" id="waiting"><span id="lWaiting">Positioning patient</span></div>
+        </div>
+        <div class="corner tl mono">
+          <div id="station">EMS diagnostic imaging</div>
+          <div class="strong" id="patient">-</div>
+          <div id="date">-</div>
+        </div>
+        <div class="corner tr mono">
+          <div class="live" id="live"><span class="dot"></span><span id="liveText">Live</span></div>
+          <div id="modality">DX · AP</div>
+          <div class="strong" id="zone">-</div>
+        </div>
+        <div class="corner bl mono" id="window">WL 128 · WW 256</div>
+        <div class="findings" id="findings"></div>
+      </div>
+
+      <div class="surgery" id="surgery">
+        <div class="viewport">
+          <div class="procField" id="procField">
+            <div class="procLayers" id="procLayers"></div>
+            <svg class="procSvg" id="procSvg" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"></svg>
+            <img class="procTool" id="procTool" alt="" />
+          </div>
+        </div>
+        <div class="corner tl mono">
+          <div id="sTitle">Operating theatre</div>
+          <div class="strong" id="sPatient">-</div>
+          <div id="sProc">-</div>
+        </div>
+        <div class="corner tr mono">
+          <div class="live" id="sLive"><span class="dot"></span><span id="sLiveText">Live</span></div>
+          <div id="sCount">-</div>
+          <div class="strong" id="sStep">-</div>
+        </div>
+        <div class="corner bl mono" id="sMistakes">-</div>
+        <div class="procNote" id="sNote"></div>
+      </div>
+    </div>
+  </body>
+</html>

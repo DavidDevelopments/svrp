@@ -1,0 +1,16 @@
+Config.CallTrace = {
+    Enabled = true,
+    Item = 'trace_laptop',
+    Perm = 'detection',
+    Prop = 'prop_laptop_01a',
+    Anim = { dict = 'amb@medic@standing@kneel@base', clip = 'base' },
+    TimeLimitS = 45,
+    Towers = 3,
+    StartRadius = 600.0,
+    EndRadius = 25.0,
+    LockHoldMs = 1500,
+    Tolerance = 0.12,
+    ShareWithUnits = true,
+    AreaBlipMs = 90000,
+    CancelControl = 194,
+}

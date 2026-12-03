@@ -1,0 +1,666 @@
+/* ==========================================================================
+   NEXUS — futuristic violet theme layer for the inventory build.
+   Loaded after index.css. Only paint-level overrides: no layout sizes are
+   changed, so slot grids, drag & drop and the clothing panel keep working.
+   Animations use transform / opacity only (compositor friendly in CEF).
+   ========================================================================== */
+
+:root {
+    --nx-ink: 10, 6, 22;              /* deep violet-black */
+    --nx-glass: rgba(16, 9, 32, .74);
+    --nx-glass-strong: rgba(14, 8, 28, .94);
+    --nx-line: rgba(var(--primary-color), .22);
+    --nx-line-strong: rgba(var(--primary-color), .55);
+    --nx-hot: 232, 121, 249;          /* fuchsia highlight */
+    --nx-ice: 196, 181, 253;          /* lavender text accent */
+    --nx-text: #efeaff;
+    --nx-muted: #a99fc7;
+    --nx-display: "Orbitron", "Gilroy", sans-serif;
+    --nx-ease: cubic-bezier(.22, 1, .36, 1);
+}
+
+/* --------------------------------------------------------------------------
+   Full-screen holo backdrop (element injected by index.html, toggled by
+   html.nx-open while the inventory is mounted).
+   -------------------------------------------------------------------------- */
+#nx-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0;
+    overflow: hidden;
+    transition: opacity .28s ease;
+    contain: strict;
+}
+
+html.nx-open #nx-backdrop { opacity: 1; }
+
+#nx-backdrop .nx-vignette {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(60% 55% at 50% 45%, rgba(var(--nx-ink), 0) 0%, rgba(var(--nx-ink), .55) 70%, rgba(var(--nx-ink), .86) 100%),
+        radial-gradient(45% 60% at 0% 0%, rgba(var(--primary-color), .20) 0%, rgba(var(--primary-color), 0) 70%),
+        radial-gradient(50% 60% at 100% 100%, rgba(var(--nx-hot), .14) 0%, rgba(var(--nx-hot), 0) 70%),
+        linear-gradient(180deg, rgba(var(--nx-ink), .38), rgba(var(--nx-ink), .62));
+}
+
+/* perspective floor grid */
+#nx-backdrop .nx-grid {
+    position: absolute;
+    left: -50%;
+    right: -50%;
+    bottom: -8%;
+    height: 46%;
+    transform: perspective(520px) rotateX(62deg);
+    transform-origin: 50% 100%;
+    background-image:
+        linear-gradient(rgba(var(--primary-color), .22) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(var(--primary-color), .22) 1px, transparent 1px);
+    background-size: 64px 64px;
+    -webkit-mask-image: linear-gradient(0deg, rgba(0, 0, 0, .9) 0%, rgba(0, 0, 0, 0) 85%);
+    mask-image: linear-gradient(0deg, rgba(0, 0, 0, .9) 0%, rgba(0, 0, 0, 0) 85%);
+    opacity: .55;
+}
+
+/* fine scanlines */
+#nx-backdrop .nx-scan {
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(0deg, rgba(255, 255, 255, .018) 0 1px, transparent 1px 3px);
+}
+
+/* single slow sweep beam */
+#nx-backdrop .nx-beam {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    height: 22vh;
+    background: linear-gradient(180deg, rgba(var(--primary-color), 0) 0%, rgba(var(--primary-color), .07) 80%, rgba(var(--nx-ice), .14) 100%);
+    transform: translate3d(0, -30vh, 0);
+    animation: nx-beam 7.5s linear infinite;
+    will-change: transform;
+}
+
+@keyframes nx-beam {
+    0%   { transform: translate3d(0, -30vh, 0); }
+    100% { transform: translate3d(0, 115vh, 0); }
+}
+
+#root { position: relative; z-index: 1; }
+
+/* --------------------------------------------------------------------------
+   Panels (holo frame drawn behind each grid, outside its box so no layout
+   size changes)
+   -------------------------------------------------------------------------- */
+.inventory-wrapper--full .inventory-grid-body { isolation: isolate; }
+
+.inventory-wrapper--full .inventory-grid-body::before {
+    content: "";
+    position: absolute;
+    inset: -8px -12px -12px -12px;
+    z-index: -1;
+    border-radius: 14px;
+    pointer-events: none;
+    background:
+        /* corner brackets */
+        linear-gradient(rgb(var(--primary-color)), rgb(var(--primary-color))) top left / 18px 2px no-repeat,
+        linear-gradient(rgb(var(--primary-color)), rgb(var(--primary-color))) top left / 2px 18px no-repeat,
+        linear-gradient(rgb(var(--primary-color)), rgb(var(--primary-color))) top right / 18px 2px no-repeat,
+        linear-gradient(rgb(var(--primary-color)), rgb(var(--primary-color))) top right / 2px 18px no-repeat,
+        linear-gradient(rgb(var(--nx-hot)), rgb(var(--nx-hot))) bottom left / 18px 2px no-repeat,
+        linear-gradient(rgb(var(--nx-hot)), rgb(var(--nx-hot))) bottom left / 2px 18px no-repeat,
+        linear-gradient(rgb(var(--nx-hot)), rgb(var(--nx-hot))) bottom right / 18px 2px no-repeat,
+        linear-gradient(rgb(var(--nx-hot)), rgb(var(--nx-hot))) bottom right / 2px 18px no-repeat,
+        /* glass body */
+        radial-gradient(90% 60% at 50% 0%, rgba(var(--primary-color), .14), rgba(var(--primary-color), 0) 70%),
+        linear-gradient(180deg, rgba(22, 12, 44, .62), rgba(9, 5, 20, .52));
+    border: 1px solid var(--nx-line);
+    box-shadow:
+        0 24px 60px rgba(0, 0, 0, .45),
+        0 0 40px rgba(var(--primary-color), .10),
+        inset 0 1px 0 rgba(255, 255, 255, .05);
+}
+
+/* --------------------------------------------------------------------------
+   Headers
+   -------------------------------------------------------------------------- */
+.inventory-grid-header { animation: nx-rise .38s var(--nx-ease) both; }
+.inventory-grid-body   { animation: nx-fade .42s .05s var(--nx-ease) both; }
+
+@keyframes nx-rise {
+    from { opacity: 0; transform: translate3d(0, 8px, 0); }
+    to   { opacity: 1; transform: none; }
+}
+
+@keyframes nx-fade {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+.inventory-grid-title {
+    font-family: var(--nx-display);
+    font-size: clamp(13px, 1.62vh, 17px);
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--nx-text);
+    text-shadow: 0 0 18px rgba(var(--primary-color), .45);
+}
+
+.inventory-grid-subtitle {
+    margin-top: 5px;
+    color: var(--nx-muted);
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    font-size: clamp(7px, .92vh, 10px);
+}
+
+.inventory-grid-icon {
+    border-radius: 6px;
+    background:
+        radial-gradient(circle at 30% 25%, rgba(255, 255, 255, .45) 0%, rgba(255, 255, 255, 0) 32%),
+        linear-gradient(135deg, rgb(var(--nx-hot)) 0%, rgb(var(--primary-color)) 55%, rgba(var(--primary-color), .55) 100%);
+    border: 1px solid rgba(var(--nx-ice), .7);
+    box-shadow: 0 0 0 4px rgba(var(--primary-color), .10), 0 0 30px rgba(var(--primary-color), .5);
+}
+
+.inventory-grid-icon svg { color: #0d0618; }
+
+.inventory-grid-weight-icon { color: rgb(var(--nx-ice)); }
+
+.inventory-grid-weight-text strong,
+.inventory-grid-weight-text span {
+    font-family: var(--nx-display);
+    font-size: clamp(10px, 1.18vh, 13px);
+    letter-spacing: .04em;
+}
+
+.inventory-grid-weight-text strong { color: var(--nx-text); }
+.inventory-grid-weight-text span   { color: rgba(var(--nx-ice), .55); }
+
+.inventory-grid-weight-ticks span {
+    border-radius: 1px;
+    background-color: rgba(var(--primary-color), .14);
+    transform: skewX(-14deg);
+}
+
+.inventory-grid-weight-ticks span.is-active {
+    background: linear-gradient(0deg, rgb(var(--primary-color)) 0%, rgb(var(--nx-hot)) 100%);
+    border: 0;
+    box-shadow: 0 0 10px rgba(var(--primary-color), .75);
+}
+
+.inventory-side-labels span {
+    font-family: var(--nx-display);
+    letter-spacing: .22em;
+    font-size: clamp(10px, 1.35vh, 15px);
+    color: rgba(var(--nx-ice), .22);
+}
+
+/* --------------------------------------------------------------------------
+   Slots
+   -------------------------------------------------------------------------- */
+.inventory-slot {
+    border-radius: 8px;
+    transition:
+        border-color .16s ease,
+        box-shadow .2s ease,
+        transform .22s var(--nx-ease),
+        filter .16s ease,
+        opacity .18s ease;
+}
+
+.inventory-slot--empty {
+    background:
+        /* tiny corner ticks */
+        linear-gradient(rgba(var(--primary-color), .45), rgba(var(--primary-color), .45)) top 5px left 5px / 6px 1px no-repeat,
+        linear-gradient(rgba(var(--primary-color), .45), rgba(var(--primary-color), .45)) top 5px left 5px / 1px 6px no-repeat,
+        linear-gradient(rgba(var(--primary-color), .25), rgba(var(--primary-color), .25)) bottom 5px right 5px / 6px 1px no-repeat,
+        linear-gradient(rgba(var(--primary-color), .25), rgba(var(--primary-color), .25)) bottom 5px right 5px / 1px 6px no-repeat,
+        radial-gradient(120% 90% at 50% 120%, rgba(var(--primary-color), .10), rgba(var(--primary-color), 0) 60%),
+        linear-gradient(160deg, rgba(255, 255, 255, .035), rgba(255, 255, 255, .008) 45%, rgba(0, 0, 0, .22));
+    border: 1px solid rgba(var(--primary-color), .13);
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .18);
+}
+
+.inventory-slot--empty:hover {
+    border-color: rgba(var(--primary-color), .5);
+    box-shadow: inset 0 0 18px rgba(var(--primary-color), .16), 0 0 14px rgba(var(--primary-color), .18);
+    filter: none;
+}
+
+.inventory-slot--filled {
+    background:
+        radial-gradient(92.5% 92.5% at 50% 100%, var(--slot-glow, rgba(212, 212, 216, .14)) 0%, var(--slot-glow-transparent, rgba(212, 212, 216, 0)) 100%),
+        radial-gradient(140% 120% at 50% 0%, rgba(var(--primary-color), .10), rgba(var(--primary-color), 0) 55%),
+        linear-gradient(165deg, rgba(30, 16, 58, .78), rgba(12, 7, 26, .9) 55%, rgba(7, 4, 15, .94));
+    border: 1px solid rgba(var(--slot-accent-rgb, 205, 190, 255), .26);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .06), 0 6px 16px rgba(0, 0, 0, .32);
+}
+
+.inventory-slot--filled:hover {
+    transform: translate3d(0, -2px, 0);
+    filter: brightness(1.12);
+    border-color: rgba(var(--slot-accent-rgb, 205, 190, 255), .7);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, .08),
+        0 10px 24px rgba(0, 0, 0, .45),
+        0 0 18px rgba(var(--slot-accent-rgb, 205, 190, 255), .32);
+}
+
+.inventory-slot-item-image {
+    filter: drop-shadow(0 8px 10px rgba(0, 0, 0, .45)) drop-shadow(0 0 10px rgba(var(--slot-accent-rgb, 205, 190, 255), .16));
+    transition: transform .25s var(--nx-ease);
+}
+
+.inventory-slot--filled:hover .inventory-slot-item-image { transform: scale(1.06); }
+
+/* hotbar key diamond */
+.inventory-slot-number {
+    border-radius: 4px;
+    background: linear-gradient(135deg, rgb(var(--nx-hot)) 0%, rgb(var(--primary-color)) 60%, rgba(var(--primary-color), .7) 100%);
+    border: 1px solid rgba(var(--nx-ice), .8);
+    box-shadow: 0 0 0 3px rgba(var(--primary-color), .14), 0 0 14px rgba(var(--primary-color), .6);
+}
+
+.inventory-slot-number span {
+    font-family: var(--nx-display);
+    font-size: 10px;
+    font-weight: 800;
+    color: #fff;
+}
+
+.inventory-slot-count-badge {
+    top: 5px;
+    right: 5px;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-family: var(--nx-display);
+    font-size: 8.5px;
+    font-weight: 600;
+    letter-spacing: .04em;
+    color: rgb(var(--nx-ice));
+    background: rgba(var(--primary-color), .16);
+    border: 1px solid rgba(var(--primary-color), .28);
+    text-shadow: none;
+}
+
+.inventory-slot-label-box {
+    background: linear-gradient(180deg, rgba(8, 4, 18, 0) 0%, rgba(8, 4, 18, .55) 100%);
+    border-radius: 0 0 7px 7px;
+}
+
+.inventory-slot-label-text {
+    color: var(--nx-text);
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: .02em;
+}
+
+.inventory-slot-weight-text { color: rgba(var(--nx-ice), .6); font-size: 9.5px; }
+
+.durability-bar--vertical {
+    background: rgba(var(--primary-color), .14);
+    border: 1px solid rgba(var(--primary-color), .22);
+}
+
+.durability-bar--vertical > div {
+    background: linear-gradient(180deg, rgb(var(--nx-hot)) 0%, rgb(var(--primary-color)) 100%) !important;
+    box-shadow: 0 0 10px rgba(var(--primary-color), .6);
+}
+
+/* drag ghost */
+.item-drag-preview {
+    filter: drop-shadow(0 0 14px rgba(var(--primary-color), .75)) drop-shadow(0 12px 16px rgba(0, 0, 0, .5));
+}
+
+/* --------------------------------------------------------------------------
+   Top action buttons (search / layout / settings / clothing)
+   -------------------------------------------------------------------------- */
+.inventory-top-action {
+    border-radius: 6px;
+    border: 1px solid rgba(var(--primary-color), .26);
+    background: linear-gradient(160deg, rgba(var(--primary-color), .12), rgba(var(--primary-color), .03));
+    color: rgb(var(--nx-ice));
+    transition: border-color .15s ease, box-shadow .18s ease, color .15s ease;
+}
+
+.inventory-top-action:not(.inventory-top-action--search):hover,
+.inventory-top-action--search:not(.is-open):hover {
+    border-color: rgba(var(--primary-color), .75);
+    color: #fff;
+    box-shadow: 0 0 16px rgba(var(--primary-color), .35), inset 0 0 12px rgba(var(--primary-color), .2);
+}
+
+.inventory-top-action.is-active {
+    background: linear-gradient(135deg, rgb(var(--nx-hot)) 0%, rgb(var(--primary-color)) 70%);
+    border: 1px solid rgba(var(--nx-ice), .8);
+    box-shadow: 0 0 20px rgba(var(--primary-color), .55);
+    color: #12061f;
+}
+
+.inventory-search-input { color: var(--nx-text); }
+
+/* --------------------------------------------------------------------------
+   Profile card
+   -------------------------------------------------------------------------- */
+.user-profile { animation: nx-rise .42s var(--nx-ease) both; }
+
+.user-profile-avatar {
+    border-radius: 10px;
+    border: 1px solid rgba(var(--nx-ice), .55);
+    background: linear-gradient(160deg, rgba(var(--primary-color), .35), rgba(var(--nx-ink), .9));
+    box-shadow: 0 0 0 4px rgba(var(--primary-color), .12), 0 0 30px rgba(var(--primary-color), .4);
+}
+
+.user-profile-name {
+    font-family: var(--nx-display);
+    font-size: clamp(14px, 1.75vh, 18px);
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: #fff;
+    background: linear-gradient(90deg, #ffffff 0%, rgb(var(--nx-ice)) 45%, rgb(var(--nx-hot)) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    padding-bottom: 2px;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.user-profile-id {
+    font-family: var(--nx-display);
+    font-size: clamp(9px, 1.1vh, 12px);
+    color: rgba(var(--nx-ice), .65);
+    letter-spacing: .06em;
+}
+
+.user-profile-separation {
+    height: 1px;
+    background: linear-gradient(90deg, rgb(var(--primary-color)) 0%, rgba(var(--nx-hot), .55) 40%, rgba(255, 255, 255, 0) 100%);
+    box-shadow: 0 0 12px rgba(var(--primary-color), .5);
+}
+
+.user-profile-info-item p {
+    color: var(--nx-muted);
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    font-size: clamp(8px, .95vh, 11px);
+}
+
+.user-profile-info-item strong {
+    max-width: clamp(96px, 9vw, 160px);
+    font-family: var(--nx-display);
+    font-size: clamp(11px, 1.3vh, 14px);
+    letter-spacing: .03em;
+    color: var(--nx-text);
+}
+
+.user-profile-job-text { max-width: clamp(80px, 7vw, 130px) !important; }
+
+.user-profile-info-icon {
+    background: linear-gradient(135deg, rgba(var(--primary-color), .45), rgba(var(--primary-color), .08));
+    border: 1px solid rgba(var(--primary-color), .5);
+    box-shadow: 0 0 22px rgba(var(--primary-color), .3), inset 0 -8px 14px rgba(0, 0, 0, .25);
+}
+
+.user-profile-info-icon svg { color: #fff; }
+
+/* --------------------------------------------------------------------------
+   Center controls (amount / use / give / info)
+   -------------------------------------------------------------------------- */
+.inventory-control .inventory-control-input {
+    font-family: var(--nx-display);
+    font-size: 13px;
+    letter-spacing: .06em;
+    color: #fff;
+    border: 1px solid rgba(var(--primary-color), .35);
+    background: linear-gradient(180deg, rgba(var(--primary-color), .14), rgba(var(--nx-ink), .55));
+    box-shadow: inset 0 0 12px rgba(var(--primary-color), .15);
+    transition: border-color .15s ease, box-shadow .18s ease;
+}
+
+.inventory-control .inventory-control-input:focus {
+    border-color: rgba(var(--nx-ice), .85);
+    box-shadow: inset 0 0 14px rgba(var(--primary-color), .25), 0 0 16px rgba(var(--primary-color), .4);
+}
+
+.inventory-control .inventory-control-button {
+    font-family: var(--nx-display);
+    font-size: 12px;
+    letter-spacing: .18em;
+    color: rgba(var(--nx-ice), .9);
+}
+
+.inventory-control .inventory-control-button:hover {
+    color: #fff;
+    filter: drop-shadow(0 0 14px rgba(var(--primary-color), .75));
+}
+
+.inventory-control .inventory-control-button:hover svg { stroke: rgb(var(--nx-hot)); }
+
+.inventory-control .inventory-control-button--info {
+    border: 1px solid rgba(var(--primary-color), .35);
+    background: linear-gradient(160deg, rgba(var(--primary-color), .14), rgba(var(--primary-color), .03));
+    color: rgb(var(--nx-ice));
+}
+
+.inventory-control .inventory-control-button--info:hover,
+.inventory-control--horizontal .inventory-control-button:hover,
+.inventory-control--horizontal .inventory-top-action:not(.inventory-top-action--search):hover,
+.inventory-control--horizontal .inventory-top-action--search:not(.is-open):hover {
+    background: linear-gradient(135deg, rgb(var(--nx-hot)) 0%, rgb(var(--primary-color)) 70%);
+    border-color: rgba(var(--nx-ice), .85);
+    box-shadow: 0 0 20px rgba(var(--primary-color), .5);
+    color: #12061f;
+}
+
+.inventory-control--horizontal .inventory-control-wrapper {
+    background: linear-gradient(180deg, rgba(22, 12, 44, .84), rgba(9, 5, 20, .76));
+    border: 1px solid var(--nx-line);
+}
+
+.inventory-control--horizontal .inventory-control-button,
+.inventory-control--horizontal .inventory-control-input {
+    border: 1px solid rgba(var(--primary-color), .28);
+    background: linear-gradient(160deg, rgba(var(--primary-color), .12), rgba(var(--primary-color), .03));
+}
+
+/* --------------------------------------------------------------------------
+   Floating surfaces: context menu, tooltip, give menu, settings, dialogs
+   -------------------------------------------------------------------------- */
+.inventory-item-context,
+.tooltip-wrapper,
+.context-menu-list,
+.useful-controls-dialog {
+    background:
+        radial-gradient(120% 60% at 0% 0%, rgba(var(--primary-color), .16), rgba(var(--primary-color), 0) 60%),
+        linear-gradient(180deg, rgba(24, 13, 46, .97), rgba(12, 7, 24, .98));
+    border: 1px solid rgba(var(--primary-color), .32);
+    border-radius: 10px;
+    box-shadow: 0 22px 60px rgba(0, 0, 0, .6), 0 0 30px rgba(var(--primary-color), .16), inset 0 1px 0 rgba(255, 255, 255, .05);
+    color: var(--nx-text);
+}
+
+.tooltip-wrapper { border-style: solid; }
+
+.context-menu-item { color: var(--nx-text); border-radius: 6px; }
+.context-menu-item:hover { background: rgba(var(--primary-color), .2); }
+
+.inventory-item-context-separator {
+    background: linear-gradient(90deg, rgba(var(--primary-color), .5), rgba(var(--primary-color), 0));
+}
+
+.inventory-item-context-image-frame {
+    background: linear-gradient(135deg, rgba(var(--primary-color), .28), rgba(var(--primary-color), .05));
+    border: 1px solid rgba(var(--primary-color), .35);
+}
+
+.inventory-give-menu-player {
+    background: linear-gradient(160deg, rgba(var(--primary-color), .14), rgba(var(--primary-color), .03));
+    border: 1px solid rgba(var(--primary-color), .3);
+    color: var(--nx-text);
+}
+
+.inventory-give-menu-player:hover {
+    background: linear-gradient(135deg, rgb(var(--nx-hot)) 0%, rgb(var(--primary-color)) 75%);
+    border-color: rgba(var(--nx-ice), .85);
+    color: #12061f;
+}
+
+.inventory-settings-overlay { background: rgba(6, 3, 14, .72); }
+
+.inventory-settings-modal {
+    background:
+        radial-gradient(80% 60% at 50% 0%, rgba(var(--primary-color), .18), rgba(var(--primary-color), 0) 70%),
+        linear-gradient(180deg, rgba(18, 10, 36, .97), rgba(9, 5, 20, .98));
+    border: 1px solid rgba(var(--primary-color), .32);
+    border-radius: 14px;
+    box-shadow: 0 30px 90px rgba(0, 0, 0, .7), 0 0 50px rgba(var(--primary-color), .18);
+}
+
+/* server banner (Social V) */
+.inventory-settings-banner {
+    height: auto;
+    aspect-ratio: 1400 / 405;
+    max-height: 30vh;
+    object-fit: cover;
+    object-position: center 30%;
+    border-bottom: 1px solid rgba(var(--primary-color), .35);
+}
+
+.inventory-settings-option,
+.inventory-settings-input-token {
+    background: linear-gradient(160deg, rgba(var(--primary-color), .14), rgba(var(--primary-color), .04));
+}
+
+.inventory-settings-card-inner { background: rgba(var(--primary-color), .06); }
+
+.inventory-settings-card-icon,
+.inventory-settings-slider,
+.inventory-settings-action--ghost { background: rgba(var(--primary-color), .12); }
+
+/* --------------------------------------------------------------------------
+   Hotbar (in-world, inventory closed)
+   -------------------------------------------------------------------------- */
+.hotbar-item-slot {
+    border-radius: 8px;
+    background:
+        radial-gradient(120% 90% at 50% 120%, rgba(var(--primary-color), .18), rgba(var(--primary-color), 0) 60%),
+        linear-gradient(165deg, rgba(26, 14, 50, .9), rgba(10, 6, 22, .92));
+    border: 1px solid rgba(var(--primary-color), .3);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, .45), 0 0 18px rgba(var(--primary-color), .14);
+}
+
+.hotbar-item-slot--hexagons {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+}
+
+.hotbar-item-slot--hexagons::before {
+    background: linear-gradient(135deg, rgb(var(--nx-hot)) 0%, rgba(var(--primary-color), .55) 45%, rgba(var(--primary-color), .9) 100%);
+    box-shadow: none;
+}
+
+.hotbar-item-slot--hexagons::after {
+    background:
+        radial-gradient(88% 82% at 50% 100%, rgba(var(--primary-color), .22) 0%, rgba(var(--primary-color), 0) 70%),
+        linear-gradient(rgba(20, 11, 40, .96), rgba(10, 6, 22, .96));
+}
+
+/* --------------------------------------------------------------------------
+   Item notifications
+   -------------------------------------------------------------------------- */
+.item-notification-item-box {
+    background: linear-gradient(165deg, rgba(26, 14, 50, .82), rgba(10, 6, 22, .88));
+    border: 1px solid rgba(var(--primary-color), .35);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, .45), 0 0 16px rgba(var(--primary-color), .18);
+}
+
+.item-notification-modern-card {
+    background:
+        radial-gradient(82% 92% at 100% 50%, rgba(var(--primary-color), .2), transparent 60%),
+        linear-gradient(180deg, rgba(24, 13, 46, .96), rgba(12, 7, 24, .98));
+    border: 1px solid rgba(var(--primary-color), .3);
+}
+
+.item-notification-modern-card::after {
+    background: linear-gradient(180deg, rgb(var(--nx-hot)), rgb(var(--primary-color)));
+}
+
+/* --------------------------------------------------------------------------
+   Respect users / machines that ask for less motion
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+    #nx-backdrop .nx-beam { animation: none; opacity: 0; }
+    .inventory-grid-header,
+    .inventory-grid-body,
+    .user-profile { animation: none; }
+}
+
+/* --------------------------------------------------------------------------
+   Pocket column: quick slots 1-5 stand as a vertical column on the left,
+   detached from the bag grid (full layout only; clothing / compact layouts
+   keep the original row).
+   -------------------------------------------------------------------------- */
+.inventory-wrapper--full:not(.is-clothing-mode) .inventory-grid-wrapper--player {
+    --nx-pocket-gap: 30px;
+    --nx-pocket-h: calc(5 * 9.42vh + 4 * 14px);
+}
+
+.inventory-wrapper--full:not(.is-clothing-mode) .inventory-grid-wrapper--player .inventory-grid-container {
+    flex-direction: row;
+    gap: var(--nx-pocket-gap);
+}
+
+.inventory-wrapper--full:not(.is-clothing-mode) .inventory-grid-wrapper--player .inventory-grid-hotbar {
+    grid-template-columns: 9.2vh;
+    grid-auto-rows: 9.42vh;
+    row-gap: 14px;
+    align-content: start;
+}
+
+/* bag frame starts after the pocket column */
+.inventory-wrapper--full:not(.is-clothing-mode) .inventory-grid-wrapper--player .inventory-grid-body::before {
+    left: calc(9.2vh + var(--nx-pocket-gap) - 12px);
+}
+
+/* separate frame for the pocket column */
+.inventory-wrapper--full:not(.is-clothing-mode) .inventory-grid-wrapper--player .inventory-grid-body::after {
+    content: "";
+    position: absolute;
+    left: -12px;
+    top: -8px;
+    width: calc(9.2vh + 24px);
+    height: calc(var(--nx-pocket-h) + 14px + 20px);
+    z-index: -1;
+    border-radius: 14px;
+    pointer-events: none;
+    background:
+        linear-gradient(rgb(var(--nx-hot)), rgb(var(--nx-hot))) top left / 14px 2px no-repeat,
+        linear-gradient(rgb(var(--nx-hot)), rgb(var(--nx-hot))) top left / 2px 14px no-repeat,
+        linear-gradient(rgb(var(--nx-hot)), rgb(var(--nx-hot))) top right / 14px 2px no-repeat,
+        linear-gradient(rgb(var(--nx-hot)), rgb(var(--nx-hot))) top right / 2px 14px no-repeat,
+        linear-gradient(rgb(var(--primary-color)), rgb(var(--primary-color))) bottom left / 14px 2px no-repeat,
+        linear-gradient(rgb(var(--primary-color)), rgb(var(--primary-color))) bottom left / 2px 14px no-repeat,
+        linear-gradient(rgb(var(--primary-color)), rgb(var(--primary-color))) bottom right / 14px 2px no-repeat,
+        linear-gradient(rgb(var(--primary-color)), rgb(var(--primary-color))) bottom right / 2px 14px no-repeat,
+        radial-gradient(120% 50% at 50% 0%, rgba(var(--nx-hot), .16), rgba(var(--nx-hot), 0) 70%),
+        linear-gradient(180deg, rgba(30, 14, 52, .66), rgba(10, 5, 22, .56));
+    border: 1px solid rgba(var(--nx-hot), .28);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .45), 0 0 36px rgba(var(--nx-hot), .12), inset 0 1px 0 rgba(255, 255, 255, .05);
+}
+
+/* side label: one "HOTBAR" tag running down the pocket column */
+.inventory-wrapper--full:not(.is-clothing-mode) .inventory-grid-wrapper--player .inventory-side-labels span:first-child {
+    height: var(--nx-pocket-h);
+}
+
+.inventory-wrapper--full:not(.is-clothing-mode) .inventory-grid-wrapper--player .inventory-side-labels span:last-child {
+    display: none;
+}

@@ -1,0 +1,1 @@
+import{u as a,j as r}from"./index.js";/* empty css         */const t=()=>{const{visible:s,currentImage:e,opacity:i}=a();return!s||!e?null:r("div",{className:"design-overlay",children:r("img",{src:e,alt:"Figma Design Overlay",style:{opacity:i}})})};export{t as DesignOverlay};

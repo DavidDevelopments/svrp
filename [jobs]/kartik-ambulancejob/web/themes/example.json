@@ -1,0 +1,27 @@
+{
+  "_help": "Copy this file, rename it (e.g. mytheme.json) and set Config.Death.screenTheme = 'custom:mytheme'. Every field is optional. base = modern | minimal | critical | cinematic | monitor",
+  "base": "cinematic",
+  "font": "Georgia, 'Times New Roman', serif",
+  "colors": {
+    "down": "#f59e0b",
+    "dead": "#dc2626",
+    "ready": "#22c55e",
+    "text": "#ffffff",
+    "muted": "rgba(255,255,255,0.6)"
+  },
+  "vignette": {
+    "down": "rgba(90,0,0,0.55)",
+    "dead": "rgba(0,0,0,0.85)"
+  },
+  "texts": {
+    "downTitle": "Critically injured",
+    "deadTitle": "Unconscious",
+    "downSub": "Hold on - help is on the way",
+    "deadSub": "Wait for EMS or respawn at the hospital"
+  },
+  "showEcg": true,
+  "pulse": false,
+  "letterbox": true,
+  "uppercase": true,
+  "backgroundImage": ""
+}

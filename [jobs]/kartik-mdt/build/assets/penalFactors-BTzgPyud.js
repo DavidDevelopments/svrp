@@ -1,0 +1,1 @@
+function a(o){const t=[];for(const e of o||[]){if(!e.factors||e.factors.length===0){t.push(e);continue}e.factors.forEach((i,n)=>{t.push({...e,id:`${e.id}:${n}`,penal_id:e.id,title:`${e.title} (${i.label})`,fine:Number(i.fine)||0,jail:Number(i.jail)||0,factor:i.label,factor_description:i.description||"",factors:void 0})})}return t}export{a as e};

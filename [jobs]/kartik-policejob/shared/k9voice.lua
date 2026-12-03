@@ -1,0 +1,20 @@
+Config.K9Voice = {
+    Enabled = true,
+    Mode = 'key',
+    Key = 'B',
+    MaxSeconds = 4,
+    Language = 'en',
+    TalkNeedsCallWord = true,
+    CallWords = { 'k9', 'k-9', 'canine', 'dog', 'boy', 'girl' },
+    Negations = { "don't", 'do not', 'dont', 'never', 'stop' },
+    Commands = {
+        follow  = { 'heel', 'come here', 'come', 'here', 'follow', 'with me', 'fuss' },
+        stand   = { 'stand', 'stand up', 'stand still', 'up', 'steh' },
+        stay    = { 'sit', 'stay', 'down', 'platz', 'wait', 'hold' },
+        attack  = { 'get him', 'get her', 'get them', 'attack', 'bite', 'take him', 'take her', 'sic', 'fass', 'go get' },
+        release = { 'out', 'release', 'leave it', 'let go', 'drop it', 'aus' },
+        search  = { 'search', 'find it', 'find', 'sniff', 'seek', 'such' },
+        load    = { 'load up', 'in the car', 'get in', 'car', 'hop in' },
+        unload  = { 'jump out', 'get out', 'out of the car' },
+    },
+}

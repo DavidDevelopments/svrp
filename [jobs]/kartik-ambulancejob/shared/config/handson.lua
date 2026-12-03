@@ -1,0 +1,32 @@
+Config = Config or {}
+
+Config.HandsOn = {
+    enabled = true,
+    fov = 52.0,
+    shake = 0.25,
+    blendIn = 600,
+    blendOut = 500,
+    skipInVehicles = false,
+    steps = {
+        bandage = { 'Lift the clothing off the wound', 'Press a pad onto the wound', 'Wrap the bandage around firmly', 'Tie it off' },
+        gauze = { 'Open the gauze', 'Pack it into the wound', 'Hold pressure' },
+        pressure_dressing = { 'Place the pad over the wound', 'Wrap tight across the pad', 'Lock the pressure bar' },
+        hemostatic_gauze = { 'Find the bleeding vessel', 'Pack the hemostatic gauze deep', 'Hold firm pressure for three minutes' },
+        tourniquet = { 'Place it high on the limb', 'Pull the strap tight', 'Twist the windlass until the bleeding stops', 'Lock it and note the time' },
+        remove_tourniquet = { 'Check the bleeding is controlled', 'Loosen the windlass slowly', 'Watch the wound' },
+        clean_wound = { 'Put on gloves', 'Wipe the wound with antiseptic', 'Pat it dry' },
+        irrigate_wound = { 'Aim the syringe at the wound', 'Flush out the dirt with saline', 'Check nothing is left inside' },
+        antibiotic_cream = { 'Clean around the wound', 'Spread a thin layer of cream' },
+        palpate = { 'Press gently around the area', 'Feel for swelling and crackling', 'Watch the patient\'s face' },
+        splint = { 'Straighten the limb gently', 'Lay the splint along the bone', 'Strap it above and below the break', 'Check the pulse past the splint' },
+        cervical_collar = { 'Hold the head still', 'Slide the collar behind the neck', 'Close it snug under the chin' },
+        cast = { 'Wrap the padding', 'Soak the plaster', 'Mould it around the limb', 'Let it set' },
+        remove_cast = { 'Mark the cut line', 'Cut the cast with the saw', 'Spread it open and lift it off' },
+        burn_dressing = { 'Cool the burn', 'Lay the gel dressing over it', 'Wrap it loosely' },
+        ice_pack = { 'Wrap the ice pack in a cloth', 'Hold it on the swelling' },
+        chest_seal = { 'Wipe the blood off the chest', 'Wait for the patient to breathe out', 'Press the seal over the hole', 'Smooth it down at the edges' },
+        needle_decompression = { 'Find the second rib space', 'Push the needle in above the rib', 'Listen for the rush of air', 'Leave the catheter in place' },
+        pelvic_binder = { 'Slide the binder under the hips', 'Line it up with the hip bones', 'Pull it tight and lock it' },
+        suction_airway = { 'Turn the head to the side', 'Clear the mouth with suction', 'Check the airway is open' },
+    },
+}

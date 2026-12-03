@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>kaj monitor</title>
+    <script type="module" crossorigin src="../assets/monitor-DjnnNvhT.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="stylesheet" crossorigin href="../assets/monitor-Q9rJdJ0n.css">
+  </head>
+  <body>
+    <div class="screen" id="screen">
+      <div class="alarmbar"></div>
+      <header>
+        <span class="name" id="name">-</span>
+        <span class="label rhythm" id="rhythm"></span>
+        <span class="label alarmword">Alarm</span>
+      </header>
+
+      <div class="waves" id="waves">
+        <span class="tag label hr">II</span>
+        <canvas id="ecg" width="360" height="150"></canvas>
+        <span class="tag label spo2 pleth">Pleth</span>
+        <canvas id="pleth" width="360" height="62"></canvas>
+      </div>
+      <div class="off" id="off">
+        <div class="title" id="offTitle">No patient connected</div>
+        <div class="sub" id="offSub">Attach the leads to start monitoring</div>
+      </div>
+
+      <div class="side">
+        <div class="param">
+          <div class="row"><span class="label hr">HR</span><span class="unit">bpm</span></div>
+          <div class="big mono hr" id="hr">--</div>
+        </div>
+        <div class="param">
+          <div class="row"><span class="label spo2">SpO₂</span><span class="unit">%</span></div>
+          <div class="mid mono spo2" id="spo2">--</div>
+        </div>
+      </div>
+
+      <div class="bottom">
+        <div class="param">
+          <div class="row"><span class="label bp">NIBP</span><span class="unit">mmHg</span></div>
+          <div class="small mono bp" id="bp">--/--</div>
+        </div>
+        <div class="param">
+          <div class="row"><span class="label rr">Resp</span><span class="unit">/min</span></div>
+          <div class="small mono rr" id="rr">--</div>
+        </div>
+        <div class="param">
+          <div class="row"><span class="label temp">Temp</span><span class="unit" id="tempUnit">°C</span></div>
+          <div class="small mono temp" id="temp">--</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

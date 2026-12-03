@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>kaj board</title>
+    <script type="module" crossorigin src="../assets/board-Cu0mg2uF.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="stylesheet" crossorigin href="../assets/board-z3wk72Bw.css">
+  </head>
+  <body>
+    <div class="board">
+      <header>
+        <div class="grow">
+          <div class="eyebrow"><span class="dot"><i></i><b></b></span><span id="live">Live</span></div>
+          <div class="title" id="title">Hospital</div>
+          <div class="sub" id="sub">Live hospital status</div>
+        </div>
+        <div class="updated" id="updatedBox">
+          <div class="label" id="lUpdated">Updated</div>
+          <div class="mono" id="updated">--:--</div>
+        </div>
+      </header>
+
+      <div class="numbers">
+        <div>
+          <div class="label" id="lBeds">Beds free</div>
+          <div class="value mono"><span id="bedsFree">0</span><span class="unit" id="bedsTotal">/ 0</span></div>
+          <div class="meter"><i id="bedsMeter"></i></div>
+        </div>
+        <div>
+          <div class="label" id="lWaiting">Waiting room</div>
+          <div class="value mono"><span id="waiting">0</span><span class="unit" id="patientsUnit">patients</span></div>
+          <div class="tickets" id="tickets"></div>
+        </div>
+        <div>
+          <div class="label" id="lMedics">Medics on duty</div>
+          <div class="value mono" id="medics">0</div>
+        </div>
+        <div>
+          <div class="label" id="lIncomingNum">Incoming patients</div>
+          <div class="value mono" id="incomingNum">0</div>
+        </div>
+      </div>
+
+      <div class="codeblue" id="codeblue">
+        <span class="dot info"><i></i><b></b></span>
+        <span class="word" id="lCode">Code blue</span>
+        <span class="text" id="lCodeActive">Resuscitation in progress</span>
+        <span class="mono" id="codeCount">0</span>
+      </div>
+
+      <div class="rule"></div>
+
+      <div class="lists">
+        <section>
+          <div class="head"><span class="label" id="lDoctors">Doctors</span><span class="mono" id="doctorsCount">0</span></div>
+          <div id="doctors"></div>
+        </section>
+        <section>
+          <div class="head"><span class="label" id="lIncoming">Incoming patients</span><span class="mono" id="incomingCount">0</span></div>
+          <div id="incoming"></div>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>

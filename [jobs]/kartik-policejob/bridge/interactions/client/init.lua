@@ -1,0 +1,1 @@
+InteractionBridge = InteractionBridge or {}
