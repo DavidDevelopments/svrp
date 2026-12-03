@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF - 8"?>
+
+<CWeaponInfoBlob>
+    <Infos>
+        <Item>
+            <Infos>
+                <Item type="CWeaponInfo">
+                    <Name>WEAPON_FIRE_HOZE</Name>
+                    <Model>w_am_fire_hoze</Model>
+                    <Slot>SLOT_WEAPON_FIRE_HOZE</Slot>
+                    <Group>GROUP_MELEE</Group>
+                    <FireType>MELEE</FireType>
+                    <AimingInfo ref="FIRE_EXT_STRAFE" />
+                    <WeaponRange value="10.000000" />
+                    <DefaultCameraHash>HIP_AIM_CAMERA</DefaultCameraHash>
+                    <CameraFov value="45.000000"/>
+                    <AimOffsetMin x="0.000000" y="0.000000" z="0.000000" />
+                    <AimProbeLengthMin value="0.000000" />
+                    <AimOffsetMax x="0.000000" y="0.000000" z="0.000000" />
+                    <AimProbeLengthMax value="0.000000" />
+                    <TorsoAimOffset x="0.150000" y="0.550000" />
+                    <TorsoCrouchedAimOffset x="0.200000" y="0.050000" />
+                    <LeftHandIkOffset x="0.025000" y="0.110000" z="0.075000" />
+                    <HumanNameHash>WEAPON_FIRE_HOZE</HumanNameHash>
+                    <WeaponFlags>NoAmmoDisplay HiddenFromWeaponWheel Automatic CarriedInHand CanFreeAim UsableOnFoot UsableInCover UsableClimbing DisableLeftHandIkWhenOnFoot TorsoIKForWeaponBlock UseFPSAimIK UseFPSSecondaryMotion SuppressGunshotEvent NoWheelStats DisableCombatRoll OnlyFireOneShotPerTriggerPress CanBeFiredLikeGun NonViolent</WeaponFlags>
+                </Item>
+                <Item type="CWeaponInfo">
+                    <Name>WEAPON_WATERGUN</Name>
+                    <Model>w_ar_watergun</Model>
+                    <Slot>SLOT_WEAPON_WATERGUN</Slot>
+                    <Group>GROUP_RIFLE</Group>
+                    <FireType>INSTANT_HIT</FireType>
+                    <WheelSlot>WHEEL_RIFLE</WheelSlot>
+                    <AmmoInfo ref="AMMO_RIFLE" />
+                    <AimingInfo ref="RIFLE_HI_BASE_STRAFE" />
+                    <ClipSize value="1" />
+                    <Damage value="0.000000" />
+                    <Speed value="2000.000000" />
+                    <WeaponRange value="500.000000" />
+                    <DefaultCameraHash>DEFAULT_THIRD_PERSON_PED_AIM_CAMERA</DefaultCameraHash>
+                    <CoverCameraHash>DEFAULT_THIRD_PERSON_PED_AIM_IN_COVER_CAMERA</CoverCameraHash>
+                    <RunAndGunCameraHash>DEFAULT_THIRD_PERSON_PED_RUN_AND_GUN_CAMERA</RunAndGunCameraHash>
+                    <CinematicShootingCameraHash>DEFAULT_THIRD_PERSON_PED_CINEMATIC_SHOOTING_CAMERA</CinematicShootingCameraHash>
+                    <CameraFov value="35.000000" />
+                    <FirstPersonAimFovMin value="42.000000" />
+                    <FirstPersonAimFovMax value="47.000000" />
+                    <FirstPersonScopeFov value="28.000000" />
+                    <FirstPersonScopeOffset x="0.000000" y="0.000000" z="-0.028000" />
+                    <FirstPersonScopeRotationOffset x="0.600000" y="0.000000" z="0.000000" />
+                    <FirstPersonAsThirdPersonIdleOffset x="0.000000" y="0.000000" z="-0.025000" />
+                    <FirstPersonAsThirdPersonRNGOffset x="-0.025000" y="0.000000" z="-0.025000" />
+                    <FirstPersonAsThirdPersonLTOffset x="0.010000" y="0.050000" z="-0.075000" />
+                    <FirstPersonAsThirdPersonScopeOffset x="0.055000" y="0.000000" z="-0.040000" />
+                    <FirstPersonAsThirdPersonWeaponBlockedOffset x="-0.050000" y="0.100000" z="-0.050000" />
+                    <AimOffsetMin x="0.265000" y="0.175000" z="0.550000" />
+                    <AimProbeLengthMin value="0.400000" />
+                    <AimOffsetMax x="0.150000" y="-0.175000" z="0.500000" />
+                    <AimProbeLengthMax value="0.350000" />
+                    <AimOffsetMinFPSIdle x="0.162000" y="0.225000" z="0.052000" />
+                    <AimOffsetMedFPSIdle x="0.187000" y="0.197000" z="0.321000" />
+                    <AimOffsetMaxFPSIdle x="0.155000" y="0.038000" z="0.364000" />
+                    <AimOffsetMinFPSLT x="0.120000" y="0.431000" z="0.469000" />
+                    <AimOffsetMaxFPSLT x="0.048000" y="-0.225000" z="0.609000" />
+                    <AimOffsetMinFPSRNG x="0.180000" y="0.475000" z="0.309000" />
+                    <AimOffsetMaxFPSRNG x="0.138000" y="-0.212000" z="0.618000" />
+                    <TorsoAimOffset x="-1.200000" y="0.550000" />
+                    <TorsoCrouchedAimOffset x="0.100000" y="0.120000" />
+                    <LeftHandIkOffset x="0.200000" y="0.050000" z="-0.050000" />
+                    <ReticuleStyleHash>WEAPONTYPE_RIFLE</ReticuleStyleHash>
+                    <MovementModeConditionalIdle>MMI_2Handed</MovementModeConditionalIdle>
+                    <HumanNameHash>WEAPON_WATERGUN</HumanNameHash>
+                    <WeaponFlags>NoAmmoDisplay HiddenFromWeaponWheel Gun CarriedInHand CanFreeAim TwoHanded UsableOnFoot UsableInCover LongWeapon UseFPSAimIK UseFPSSecondaryMotion SuppressGunshotEvent NoWheelStats DisableCombatRoll NonViolent</WeaponFlags>
+                </Item>
+            </Infos>
+        </Item>
+    </Infos>
+</CWeaponInfoBlob>

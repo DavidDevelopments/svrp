@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF - 8"?>
+
+<CWeaponModelInfo__InitDataList>
+    <InitDatas>
+        <Item>
+            <modelName>w_ar_watergun</modelName>
+            <txdName>w_ar_watergun</txdName>
+            <ptfxAssetName>NULL</ptfxAssetName>
+            <lodDist value="500"/>
+        </Item>
+        <Item>
+            <modelName>w_am_fire_hoze</modelName>
+            <txdName>w_am_fire_hoze</txdName>
+            <ptfxAssetName>NULL</ptfxAssetName>
+            <lodDist value="10"/>
+        </Item>
+    </InitDatas>
+</CWeaponModelInfo__InitDataList>

@@ -1,0 +1,37 @@
+['weapon_acidpackage'] = {
+    ['name'] = 'weapon_acidpackage',
+    ['label'] = 'Newspaper',
+    ['weight'] = 160,
+    ['type'] = 'weapon',
+    ['ammotype'] = nil,
+    ['image'] = 'WEAPON_ACIDPACKAGE.png',
+    ['unique'] = true,
+    ['useable'] = false,
+    ['shouldClose'] = false,
+    ['combinable'] = nil,
+    ['description'] = ''
+},
+['WEAPON_WATERGUN'] = {
+    ['name'] = 'WEAPON_WATERGUN',
+    ['label'] = 'Watergun',
+    ['weight'] = 500,
+    ['type'] = 'item',
+    ['image'] = 'WEAPON_WATERGUN.png',
+    ['unique'] = false,
+    ['useable'] = true,
+    ['shouldClose'] = false,
+    ['combinable'] = nil,
+    ['description'] = ''
+},
+['WEAPON_FIRE_HOZE'] = {
+    ['name'] = 'WEAPON_FIRE_HOZE',
+    ['label'] = 'Fire Hose',
+    ['weight'] = 1000,
+    ['type'] = 'item',
+    ['image'] = 'WEAPON_FIRE_HOZE.png',
+    ['unique'] = false,
+    ['useable'] = true,
+    ['shouldClose'] = false,
+    ['combinable'] = nil,
+    ['description'] = ''
+},

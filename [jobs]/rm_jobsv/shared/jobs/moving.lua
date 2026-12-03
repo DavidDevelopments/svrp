@@ -1,0 +1,161 @@
+while Config == nil do Wait(100) end
+
+Config.jobs.moving = {
+    disabled = false,
+    cooldown = 0, -- Seconds before this job can be started again after finishing it (0 = disabled)
+    maxPlayers = 3,
+    reward = {
+        money = { min = 1300, max = 1900 },
+        exp = 140,
+        -- Items given on job completion (only when actual work was done).
+        -- guaranteed: every listed item given to every player. random: one item from the pool, rolled by chance.
+        items = {
+            guaranteed = {
+                -- { name = "cardboard_box", min = 1, max = 3 },
+            },
+            random = {
+                chance = 100, -- % chance to give a random item
+                pool = {
+                    -- { name = "furniture", min = 1, max = 2 },
+                },
+            },
+        },
+    },
+    webConfig = {
+        name = "Movers",
+        beginnerFriendly = true,
+        description = "Pack a client's belongings, load the truck, drive across town and unpack at the new home.",
+        reqLevel = 1,
+        duration = "12 min",
+        objectives = { "Pack and load the items", "Drive to the new home", "Unpack at the destination" },
+        image = "./images/moving.png",
+    },
+    timeBonus = { time = 12, multiplier = 1.25, perPlayerReduction = 2 },
+    dialog = {
+        { id = "enterHouse", icon = "FaDoorOpen", title = "Enter House", key = "E", keyId = 38, order = 1 },
+        { id = "exitHouse", icon = "FaDoorOpen", title = "Exit House", key = "E", keyId = 38, order = 1 },
+        { id = "packItem", icon = "FaBoxOpen", title = "Pack Item", key = "E", keyId = 38, order = 1 },
+        { id = "loadBox", icon = "FaTruck", title = "Load Box in Trunk", key = "E", keyId = 38, order = 1 },
+        { id = "placeItem", icon = "FaBoxOpen", title = "Place Item", key = "E", keyId = 38, order = 1 },
+    },
+    taskbar = {
+        { label = "Pack the items", description = "Wrap and box up each item at the client's place." },
+        { label = "Load the box into the truck", description = "Carry the packed box to the truck and load it in." },
+        { label = "Drive to the new home", description = "Drive the moving truck to the destination address." },
+        { label = "Unpack the items", description = "Place each item at its spot in the new home." },
+        { label = "Return to the dispatcher", description = "Drive the truck back and finish the shift." },
+        { label = "Spawn the moving truck", description = "Talk to the dispatcher and spawn the moving truck." },
+        { label = "Move houses", description = "Total houses you'll relocate this shift." },
+    },
+    npc = {
+        model = "mp_m_weapwork_01",
+        coords = vector4(-292.370, -985.516, 30.080, 299.325),
+    },
+    blipOptions = {
+        dispatcher = { sprite = 280, color = 24, scale = 1.0 },
+        pickup = { sprite = 40, color = 24, scale = 1.0 },
+        destination = { sprite = 40, color = 3, scale = 1.0 },
+        packItem = { sprite = 478, color = 2, scale = 0.7 },
+        placeItem = { sprite = 478, color = 3, scale = 0.7 },
+    },
+    vehicle = {
+        model = "speedo",
+        maxConcurrent = 2,
+        leaderOnly = false,
+        vehicleSpawnCoords = {
+            vector4(-297.940, -990.581, 30.583, 342.457),
+            vector4(-301.425, -989.447, 30.583, 339.084),
+            vector4(-304.758, -988.385, 30.584, 340.165),
+        },
+        boxSlots = {
+            { model = "prop_cs_cardbox_01", offset = vector3(-0.553, -0.035, 0.038), rotation = vector3(0.0, 0.0, -4.5) },
+            { model = "prop_cs_cardbox_01", offset = vector3(-0.583, -0.500, 0.034), rotation = vector3(0.0, 0.0,  0.0) },
+            { model = "prop_cs_cardbox_01", offset = vector3(-0.055, -0.050, 0.042), rotation = vector3(0.0, 0.0,  0.0) },
+            { model = "prop_cs_cardbox_01", offset = vector3(-0.072, -0.518, 0.047), rotation = vector3(0.0, 0.0,  0.0) },
+            { model = "prop_cs_cardbox_01", offset = vector3( 0.481, -0.070, 0.046), rotation = vector3(0.0, 0.0,  0.0) },
+            { model = "prop_cs_cardbox_01", offset = vector3(-0.555,  0.011, 0.380), rotation = vector3(0.0, 0.0, -2.8) },
+            { model = "prop_cs_cardbox_01", offset = vector3( 0.483, -0.053, 0.403), rotation = vector3(0.0, 0.0,  5.8) },
+            { model = "prop_cs_cardbox_01", offset = vector3(-0.041, -0.078, 0.395), rotation = vector3(0.0, 0.0, -4.2) },
+        },
+    },
+    bucketBase = 14000,
+    houseAmount = 2, -- How many houses the crew must move per shift (set to 1 for a single house per shift)
+    houseTypes = {
+        ["low"] = {
+            exitCoords = vector4(266.075, -1007.375, -101.009, 354.311),
+            objects = {
+                { model = "prop_clippers_01", coords = vector4(256.19061279297, -999.87048339844, -99.053909301758, 45.972675323486) },
+                { model = "v_serv_bs_hairdryer", coords = vector4(256.9443359375, -1001.5101318359, -98.509780883789, 263.28106689453) },
+                { model = "v_res_tre_dvdplayer", coords = vector4(256.74691772461, -995.36413574219, -98.424911499023, 44.680736541748) },
+                { model = "prop_console_01", coords = vector4(258.3860168457, -996.53283691406, -99.506973266602, 39.283798217773) },
+                { model = "prop_cs_kettle_01", coords = vector4(266.29382324219, -995.31518554688, -98.98681640625, 0.0) },
+                { model = "prop_iron_01", coords = vector4(260.65161132812, -1004.840637207, -99.037582397461, 67.919494628906) },
+                { model = "prop_ing_camera_01", coords = vector4(262.29116821289, -1002.1467895508, -99.332557678223, 27.316600799561) },
+                { model = "prop_toaster_01", coords = vector4(266.29217529297, -997.01031494141, -98.902481079102, 0.0) },
+                { model = "v_res_tre_mixer", coords = vector4(264.21881103516, -994.896484375, -98.832740783691, 50.504253387451) },
+                { model = "p_controller_01_s", coords = vector4(262.04345703125, -1003.7793579102, -99.302345275879, 269.89398193359) },
+                { model = "prop_fax_01", coords = vector4(261.03659057617, -996.55187988281, -99.645072937012, 320.21188354492) },
+            }
+        },
+        ["medium"] = {
+            exitCoords = vector4(346.518, -1013.195, -99.197, 7.914),
+            objects = {
+                { model = "prop_clippers_01", coords = vector4(346.979, -994.454, -99.162, 315.000) },
+                { model = "v_serv_bs_hairdryer", coords = vector4(346.754, -993.150, -99.696, 315.000) },
+                { model = "prop_console_01", coords = vector4(341.207, -996.699, -99.657, 55.000) },
+                { model = "prop_cs_kettle_01", coords = vector4(341.563, -1001.863, -99.138, 55.000) },
+                { model = "prop_iron_01", coords = vector4(352.599, -998.479, -99.637, 55.000) },
+                { model = "prop_ing_camera_01", coords = vector4(350.597, -999.731, -99.260, 160.000) },
+                { model = "prop_toaster_01", coords = vector4(339.418, -1002.026, -99.463, 160.000) },
+                { model = "v_res_tre_mixer", coords = vector4(342.166, -1003.840, -99.216, 160.000) },
+                { model = "p_controller_01_s", coords = vector4(339.545, -994.314, -99.746, 45.000) },
+                { model = "prop_laptop_01a", coords = vector4(343.068, -995.460, -99.744, 320.000) },
+                { model = "prop_radio_01", coords = vector4(339.467, -1003.794, -99.277, 155.000) },
+                { model = "prop_boombox_01", coords = vector4(344.986, -993.136, -100.196, 315.000) },
+                { model = "prop_cs_remote_01", coords = vector4(341.126, -995.553, -99.657, 145.000) },
+                { model = "prop_cs_phone_01", coords = vector4(341.551, -1002.322, -99.100, 95.000) },
+                { model = "prop_bskball_01", coords = vector4(348.556, -998.074, -100.196, 95.000) },
+            },
+        },
+        ["high"] = {
+            exitCoords = vector4(-1457.562, -520.233, 56.928, 126.778),
+            objects = {
+                { model = "prop_clippers_01", coords = vector4(-1462.303, -530.996, 50.411, 201.000) },
+                { model = "v_serv_bs_hairdryer", coords = vector4(-1462.019, -530.697, 50.411, 201.000) },
+                { model = "prop_cs_kettle_01", coords = vector4(-1463.319, -535.031, 55.530, 94.000) },
+                { model = "prop_iron_01", coords = vector4(-1466.955, -538.014, 50.827, 114.000) },
+                { model = "prop_ing_camera_01", coords = vector4(-1469.131, -528.358, 50.134, 89.000) },
+                { model = "prop_toaster_01", coords = vector4(-1465.856, -536.130, 55.530, 89.000) },
+                { model = "v_res_tre_mixer", coords = vector4(-1464.328, -535.808, 55.530, 69.000) },
+                { model = "p_controller_01_s", coords = vector4(-1476.495, -530.287, 56.024, 39.000) },
+                { model = "prop_fax_01", coords = vector4(-1452.911, -527.139, 56.651, 304.000) },
+                { model = "prop_laptop_01a", coords = vector4(-1451.905, -531.409, 56.651, 189.000) },
+                { model = "prop_radio_01", coords = vector4(-1470.129, -529.079, 54.987, 24.000) },
+                { model = "prop_boombox_01", coords = vector4(-1468.480, -524.301, 54.526, 74.000) },
+                { model = "prop_cs_remote_01", coords = vector4(-1474.695, -534.847, 55.042, 79.000) },
+                { model = "prop_cs_phone_01", coords = vector4(-1480.527, -533.007, 55.219, 39.000) },
+                { model = "prop_bskball_01", coords = vector4(-1466.811, -542.965, 54.526, 39.000) },
+            },
+        },
+    },
+    locations = {
+        vector4(197.823, -1725.611, 29.663, 112.619),
+        vector4(216.479, -1717.349, 29.675, 127.424),
+        vector4(-32.666, -1446.493, 31.891, 118.35),
+        vector4(16.632, -1443.851, 30.948, 335.093),
+        vector4(324.307, -1937.327, 24.019, 142.344),
+        vector4(311.964, -1956.211, 23.622, 227.344),
+        vector4(331.519, -1982.305, 23.172, 47.344),
+        vector4(287.351, -2035.077, 18.773, 57.344),
+        vector4(236.059, -2046.36, 17.38, 322.344),
+        vector4(208.364, -1895.453, 23.819, 62.344),
+        vector4(192.382, -1882.998, 24.062, 147.344),
+        vector4(171.562, -1871.546, 23.405, 67.344),
+        vector4(150.03, -1864.773, 23.596, 162.344),
+        vector4(373.95, 427.947, 144.684, 82.344),
+        vector4(346.279, 440.403, 146.907, 302.344),
+        vector4(331.528, 465.418, 150.241, 27.344),
+        vector4(119.832, 494.302, 146.348, 107.344),
+        vector4(57.62, 449.682, 146.037, 327.344),
+    },
+}
