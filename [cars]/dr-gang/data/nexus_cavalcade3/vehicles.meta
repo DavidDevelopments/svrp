@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CVehicleModelInfo__InitDataList>
+  <residentTxd>vehshare</residentTxd>
+  <residentAnims />
+  <InitDatas>
+   <Item>
+      <modelName>nexus_cavalcade3</modelName>
+      <txdName>nexus_cavalcade3</txdName>
+      <handlingId>nexus_cavalcade3</handlingId>
+      <gameName>nexus_cavalcade3</gameName>
+      <vehicleMakeName>ALBANY</vehicleMakeName>
+      <expressionDictName>null</expressionDictName>
+      <expressionName>null</expressionName>
+      <animConvRoofDictName>va_KillerCavalcade3</animConvRoofDictName>
+      <animConvRoofName>KillerCavalcade3</animConvRoofName>
+      <animConvRoofWindowsAffected />
+      <ptfxAssetName>null</ptfxAssetName>
+      <audioNameHash>kc98gmls6</audioNameHash>
+      <layout>LAYOUT_STD_STRETCH</layout>
+      <coverBoundOffsets>CAVALCADE3_COVER_OFFSET_INFO</coverBoundOffsets>
+      <explosionInfo>EXPLOSION_INFO_DEFAULT</explosionInfo>
+      <scenarioLayout />
+      <cameraName>DEFAULT_FOLLOW_VEHICLE_CAMERA</cameraName>
+      <aimCameraName>BOX_VEHICLE_AIM_CAMERA</aimCameraName>
+      <bonnetCameraName>VEHICLE_BONNET_CAMERA_STANDARD_LONG_REBLA</bonnetCameraName>
+      <povCameraName>REDUCED_NEAR_CLIP_POV_CAMERA</povCameraName>
+      <FirstPersonDriveByIKOffset x="0.020000" y="-0.090000" z="-0.070000" />
+      <FirstPersonDriveByUnarmedIKOffset x="0.000000" y="0.000000" z="0.000000" />
+	  <FirstPersonProjectileDriveByIKOffset x="0.000000" y="-0.088000" z="-0.027000" />
+	  <FirstPersonProjectileDriveByPassengerIKOffset x="-0.113000" y="-0.005000" z="-0.078000" />
+	  <FirstPersonDriveByLeftPassengerIKOffset x="0.060000" y="0.010000" z="-0.020000" />
+	  <FirstPersonDriveByRightPassengerIKOffset x="-0.065000" y="-0.108000" z="-0.060000" />
+	  <FirstPersonDriveByLeftPassengerUnarmedIKOffset x="0.000000" y="0.000000" z="0.000000" />
+	  <FirstPersonDriveByRightPassengerUnarmedIKOffset x="-0.080000" y="-0.010000" z="-0.030000" />
+	  <FirstPersonDriveByRightRearPassengerIKOffset x="-0.060000" y="-0.020000" z="-0.040000" />
+	  <FirstPersonProjectileDriveByRearLeftIKOffset x="-0.040000" y="-0.068000" z="-0.047000" />
+	  <FirstPersonProjectileDriveByRearRightIKOffset x="-0.040000" y="-0.068000" z="-0.057000" />
+	  <FirstPersonMobilePhoneOffset x="0.150000" y="0.208000" z="0.570000" />
+      <FirstPersonPassengerMobilePhoneOffset x="0.206000" y="0.223000" z="0.425000" />
+	  <FirstPersonDriveByRightRearPassengerIKOffset x="0.000000" y="-0.088000" z="-0.047000" />
+      <PovCameraOffset x="0.000000" y="-0.175000" z="0.675000" />
+      <PovCameraVerticalAdjustmentForRollCage value="-0.010000" />
+      <PovPassengerCameraOffset x="0.010000" y="0.045000" z="0.005000" />
+	  <PovRearPassengerCameraOffset x="0.000000" y="0.150000" z="0.025000" />
+      <vfxInfoName>VFXVEHICLEINFO_CAR_GENERIC</vfxInfoName>
+      <shouldUseCinematicViewMode value="true" />
+      <shouldCameraTransitionOnClimbUpDown value="false" />
+      <shouldCameraIgnoreExiting value="false" />
+      <AllowPretendOccupants value="true" />
+      <AllowJoyriding value="true" />
+      <AllowSundayDriving value="true" />
+      <AllowBodyColorMapping value="true" />
+      <wheelScale value="0.317000" />
+      <wheelScaleRear value="0.317000" />
+      <dirtLevelMin value="0.000000" />
+      <dirtLevelMax value="0.850000" />
+      <envEffScaleMin value="0.000000" />
+      <envEffScaleMax value="0.000000" />
+      <envEffScaleMin2 value="0.000000" />
+      <envEffScaleMax2 value="0.000000" />
+      <damageMapScale value="0.600000" />
+      <damageOffsetScale value="1.000000" />
+      <diffuseTint value="0xAA0A0A0A" />
+      <steerWheelMult value="1.000000" />
+      <HDTextureDist value="5.000000" />
+      <lodDistances content="float_array">
+        15.000000	
+        35.000000	
+        80.000000	
+        160.000000	
+        500.000000	
+        500.000000
+      </lodDistances>
+      <minSeatHeight value="0.966" />
+      <identicalModelSpawnDistance value="20" />
+      <maxNumOfSameColor value="10" />
+      <defaultBodyHealth value="1000.000000" />
+      <pretendOccupantsScale value="1.000000" />
+      <visibleSpawnDistScale value="1.000000" />
+      <trackerPathWidth value="2.000000" />
+      <weaponForceMult value="1.000000" />
+      <frequency value="100" />
+      <swankness>SWANKNESS_1</swankness>
+      <maxNum value="999" />
+      <flags>FLAG_AVERAGE_CAR FLAG_IS_OFFROAD_VEHICLE FLAG_HAS_LIVERY FLAG_IS_BULKY FLAG_RECESSED_HEADLIGHT_CORONAS FLAG_INCREASE_CAMBER_WITH_SUSPENSION_MOD</flags>
+      <type>VEHICLE_TYPE_CAR</type>
+      <plateType>VPT_FRONT_AND_BACK_PLATES</plateType>
+	  <dashboardType>VDT_RACE</dashboardType>
+      <vehicleClass>VC_SUV</vehicleClass>
+      <wheelType>VWT_SUV</wheelType>
+      <trailers />
+      <additionalTrailers />
+      <drivers />
+      <extraIncludes />
+      <doorsWithCollisionWhenClosed />
+      <driveableDoors />
+      <bumpersNeedToCollideWithMap value="false" />
+      <needsRopeTexture value="false" />
+      <requiredExtras />
+      <rewards />
+      <cinematicPartCamera>
+        <Item>WHEEL_FRONT_RIGHT_CAMERA</Item>
+        <Item>WHEEL_FRONT_LEFT_CAMERA</Item>
+        <Item>WHEEL_REAR_RIGHT_CAMERA</Item>
+        <Item>WHEEL_REAR_LEFT_CAMERA</Item>
+      </cinematicPartCamera>
+      <NmBraceOverrideSet />
+      <buoyancySphereOffset x="0.000000" y="0.000000" z="0.000000" />
+      <buoyancySphereSizeScale value="1.000000" />
+      <pOverrideRagdollThreshold type="NULL" />
+      <firstPersonDrivebyData>
+        <Item>CAVALCADE3_FRONT_LEFT</Item>
+        <Item>CAVALCADE3_FRONT_RIGHT</Item>
+		<Item>CAVALCADE3_REAR_LEFT</Item>
+        <Item>CAVALCADE3_REAR_RIGHT</Item>
+      </firstPersonDrivebyData>
+    </Item>	  
+  </InitDatas>
+  <txdRelationships>
+    <Item>
+      <parent>vehicles_poltax_interior</parent>
+      <child>police5</child>
+    </Item>
+	<Item>
+      <parent>vehicles_cav_interior</parent>
+      <child>terminus</child>
+    </Item>
+    <Item>
+      <parent>vehshare</parent>
+      <child>vehshare_truck</child>
+    </Item>
+    <Item>
+      <parent>vehshare_truck</parent>
+      <child>vehshare_worn</child>
+    </Item>
+    <Item>
+      <parent>vehicles_poltax_interior</parent>
+      <child>impaler5</child>
+    </Item>
+    <Item>
+      <parent>vehicles_monster_interior</parent>
+      <child>impaler6</child>
+    </Item>	
+    <Item>
+      <parent>vehicles_muscle_n_w_interior</parent>
+      <child>polgauntlet</child>
+    </Item>
+    <Item>
+      <parent>vehicles_race_generic</parent>
+      <child>vehicles_coquette_w1_interior</child>
+    </Item>	
+    <Item>
+      <parent>vehicles_gendials</parent>
+      <child>vivanite</child>
+    </Item>
+    <Item>
+      <parent>vehicles_gendials</parent>
+      <child>nexus_cavalcade3</child>
+    </Item>	
+    <Item>
+      <parent>vehicles_gendials</parent>
+      <child>baller8</child>
+    </Item>
+    <Item>
+      <parent>vehicles_gendials</parent>
+      <child>aleutian</child>
+    </Item>
+	<Item>
+      <parent>vehicles_muscle_n_w_interior</parent>
+      <child>dominator9</child>
+    </Item>	
+    <Item>
+      <parent>vehshare_worn</parent>
+      <child>freight2</child>
+    </Item>		
+    <Item>
+      <parent>vehicles_coquette_w1_interior</parent>
+      <child>fr36</child>
+    </Item>
+    <Item>
+      <parent>vehicles_coquette_w1_interior</parent>
+      <child>asterope2</child>
+    </Item>
+    <Item>
+      <parent>vehicles_proto_w_interior</parent>
+      <child>turismo3</child>
+    </Item>
+    <Item>
+      <parent>vehshare_truck</parent>
+      <child>tvtrailer2</child>
+    </Item>
+    <Item>
+      <parent>vehshare_truck</parent>
+      <child>boattrailer2</child>
+    </Item>
+    <Item>
+      <parent>vehshare_truck</parent>
+      <child>boattrailer3</child>
+    </Item>
+    <Item>
+      <parent>vehicles_van_interior</parent>
+      <child>boxville6</child>
+    </Item>
+    <Item>
+      <parent>vehicles_elegy_race</parent>
+      <child>driftremus</child>
+    </Item>
+    <Item>
+      <parent>vehicles_banshee_w_interior</parent>
+      <child>driftzr350</child>
+    </Item>     
+    <Item>
+      <parent>vehicles_race_generic</parent>
+      <child>drifttampa</child>
+    </Item> 
+    <Item>
+      <parent>vehicles_bob_w_interior</parent>
+      <child>driftyosemite</child>
+    </Item>  
+    <Item>
+      <parent>vehicles_coquette_w1_interior</parent>
+      <child>drifteuros</child>
+    </Item>
+    <Item>
+      <parent>vehicles_futo_race_interior</parent>
+      <child>driftfuto</child>
+    </Item>
+	<Item>
+      <parent>vehicles_fmj_w_race_interior</parent>
+      <child>drift_jester</child>
+    </Item>	
+    <Item>
+      <parent>vehicles_coquette_w1_interior</parent>
+      <child>driftfr36</child>
+    </Item>
+	<Item>
+      <parent>vehicles_muscle_n_w_interior</parent>
+      <child>vigero3</child>
+    </Item>
+    <Item>
+      <parent>vehshare_truck</parent>
+      <child>benson2</child>
+    </Item>
+	<Item>
+      <parent>vehshare_truck</parent>
+      <child>trailers5</child>
+    </Item>
+    <Item>
+      <parent>vehshare_truck</parent>
+      <child>phantom4</child>
+    </Item>
+    <Item>
+      <parent>vehshare_worn</parent>
+      <child>towtruck3</child>
+    </Item>
+    <Item>
+      <parent>vehshare_worn</parent>
+      <child>towtruck4</child>
+    </Item>
+	<Item>
+      <parent>vehicles_cav_interior</parent>
+      <child>dorado</child>
+    </Item>
+  </txdRelationships>
+</CVehicleModelInfo__InitDataList>

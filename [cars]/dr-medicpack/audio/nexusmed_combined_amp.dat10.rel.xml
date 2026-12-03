@@ -1,0 +1,5073 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Dat10>
+ <Version value="60169342" />
+ <Items>
+  <Item type="SynthPreset" ntOffset="606">
+   <Name>tstmed_baller8_B47A2630</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value1 value="700" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_2F7AF343</Name>
+     <Value1 value="0.1" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value1 value="0.05" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_F6DA7E60</Name>
+     <Value1 value="0.4" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value1 value="250" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value1 value="0.05" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_FDC17069</Name>
+     <Value1 value="250" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_97F587B4</Name>
+     <Value1 value="0.05" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_AD206324</Name>
+     <Value1 value="0.8" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>amount</Name>
+     <Value1 value="3" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_395BF008</Name>
+     <Value1 value="10" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_282E311C</Name>
+     <Value1 value="13" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_352DE0F9</Name>
+     <Value1 value="0.1" />
+     <Value2 value="0" />
+    </Item>
+   </Variables>
+  </Item>
+  <Item type="SynthPreset" ntOffset="577">
+   <Name>tstmed_baller8_175D6613</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value1 value="800" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_2F7AF343</Name>
+     <Value1 value="0.1" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value1 value="0.05" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value1 value="200" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_F6DA7E60</Name>
+     <Value1 value="0.45" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value1 value="0.035" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_AD206324</Name>
+     <Value1 value="0.5" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_967B96A1</Name>
+     <Value1 value="0.15" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_BDCF0129</Name>
+     <Value1 value="0.3" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_B3DFDDE9</Name>
+     <Value1 value="0.5" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_38E7B095</Name>
+     <Value1 value="0.6" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_D0863EBE</Name>
+     <Value1 value="0.4" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_6522CF16</Name>
+     <Value1 value="15" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_51ED6232</Name>
+     <Value1 value="0.4" />
+     <Value2 value="0" />
+    </Item>
+   </Variables>
+  </Item>
+  <Item type="Synth" ntOffset="685">
+   <Name>tstmed_baller8_63F13330</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_3DD2C9E3</Name>
+     <Value value="20" />
+    </Item>
+    <Item>
+     <Name>hash_A5417B0C</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_ABD2A3D6</Name>
+     <Value value="10" />
+    </Item>
+    <Item>
+     <Name>hash_AAED9868</Name>
+     <Value value="55" />
+    </Item>
+    <Item>
+     <Name>hash_4E132C3B</Name>
+     <Value value="0.05" />
+    </Item>
+    <Item>
+     <Name>frequency</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_2ACC025D</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_5B924509</Name>
+     <Value value="0.7135" />
+    </Item>
+    <Item>
+     <Name>hash_24E7B0B4</Name>
+     <Value value="10" />
+    </Item>
+    <Item>
+     <Name>hash_7E8B1429</Name>
+     <Value value="0.4" />
+    </Item>
+    <Item>
+     <Name>hash_EA0151DC</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_667DE3B3</Name>
+     <Value value="0.2035" />
+    </Item>
+    <Item>
+     <Name>hash_764797A1</Name>
+     <Value value="16" />
+    </Item>
+    <Item>
+     <Name>hash_C32CC134</Name>
+     <Value value="0.6" />
+    </Item>
+    <Item>
+     <Name>hash_1DC582D6</Name>
+     <Value value="0.196" />
+    </Item>
+    <Item>
+     <Name>hash_56D36C02</Name>
+     <Value value="1.1" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      hash_5B924509    =&gt; R0
+
+    READ_VARIABLE                      hash_2ACC025D    =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R1, R0           =&gt; R2
+
+    ENVELOPE_FOLLOWER_SCALAR           R1, 5, 0.1       =&gt; R3 [0]
+
+    SUBTRACT_SCALAR_SCALAR             1, R3            =&gt; R1
+
+    ENVELOPE_FOLLOWER_SCALAR           R2, 0.509, 0.1   =&gt; R4 [1]
+
+    READ_VARIABLE                      hash_A5417B0C    =&gt; R5
+
+    MULTIPLY_SCALAR_SCALAR             R1, R4           =&gt; R2
+
+    SWITCH_LERP_SCALAR                 R5, 3, 3         =&gt; R3
+
+    READ_VARIABLE                      frequency        =&gt; R6
+
+    READ_VARIABLE                      hash_3DD2C9E3    =&gt; R7
+
+    READ_VARIABLE                      hash_4E132C3B    =&gt; R8
+
+    MULTIPLY_SCALAR_SCALAR             R7, R6           =&gt; R1
+
+    READ_VARIABLE                      hash_AAED9868    =&gt; R4
+
+    READ_VARIABLE                      hash_ABD2A3D6    =&gt; R9
+
+    SWITCH_LERP_SCALAR                 R2, R8, R3       =&gt; R10
+
+    READ_VARIABLE                      hash_24E7B0B4    =&gt; R2
+
+    RESCALE_SCALAR_SCALAR              R1, R9, R4, 1, R10 =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R7, R2           =&gt; R6
+
+    POW_SCALAR                         R3, 0.5          =&gt; R8
+
+    READ_VARIABLE                      hash_764797A1    =&gt; R10
+
+    MULTIPLY_SCALAR_SCALAR             R7, R10          =&gt; R2
+
+    OSC_RAMP_BUFFER_SCALAR             R6               =&gt; B0 [2]
+
+    LERP_SCALAR                        R8, 0.3015, 0.1435 =&gt; R11
+
+    HARD_KNEE_BUFFER                   B0, R11          =&gt; B0
+
+    ENVELOPE_FOLLOWER_SCALAR           R2, 0.01, 0.01   =&gt; R7 [3]
+
+    OSC_RAMP_BUFFER_SCALAR             R7               =&gt; B1 [4]
+
+    COPY_BUFFER                        B0               =&gt; B2
+
+    MULTIPLY_SCALAR_SCALAR             R7, 5            =&gt; R2
+
+    MULTIPLY_SCALAR_SCALAR             R7, 2.00035      =&gt; R8
+
+    MULTIPLY_BUFFER_SCALAR             B0, 2            =&gt; B0
+
+    BiquadCoefficients_BandPass        R2, 1370.9314    =&gt; R7, R10, R11, R12, R13
+
+    POW_SCALAR                         R0, 3            =&gt; R14
+
+    CONVERT_BUFFER_TO_DENORMALIZED     B1               =&gt; B1
+
+    OSC_RAMP_BUFFER_SCALAR             R8               =&gt; B3 [5]
+
+    MODULO_BUFFER                      B0, 1            =&gt; B0
+
+    BiquadProcess_2Pole                B1, R7, R10, R11, R12, R13 =&gt; B1 [6]
+
+    CONVERT_BUFFER_TO_DENORMALIZED     B3               =&gt; B3
+
+    ENVELOPE_FOLLOWER_SCALAR           R14, 10, 0.1     =&gt; R2 [7]
+
+    MULTIPLY_BUFFER_SCALAR             B3, 0.8215       =&gt; B3
+
+    MULTIPLY_BUFFER_SCALAR             B1, 3.121001     =&gt; B1
+
+    SUBTRACT_SCALAR_SCALAR             1, R2            =&gt; R7
+
+    NOISE                                               =&gt; B4
+
+    COSINE_BUFFER                      B0               =&gt; B0
+
+    MULTIPLY_BUFFER_SCALAR             B0, R7           =&gt; B0
+
+    SUM_BUFFER_BUFFER                  B1, B3           =&gt; B1
+
+    OSC_RAMP_BUFFER_SCALAR             R1               =&gt; B5 [8]
+
+    READ_VARIABLE                      hash_C32CC134    =&gt; R2
+
+    BiquadProcess_2Pole                B4, 0.089711264, 0, -0.089711264, -0.19906917, 0.8205775 =&gt; B4 [9]
+
+    READ_VARIABLE                      hash_1DC582D6    =&gt; R8
+
+    COSINE_BUFFER                      B2               =&gt; B2
+
+    MULTIPLY_BUFFER_SCALAR             B4, R2           =&gt; B4
+
+    MULTIPLY_BUFFER_SCALAR             B2, 0.493        =&gt; B2
+
+    MULTIPLY_BUFFER_SCALAR             B1, R8           =&gt; B1
+
+    MULTIPLY_SCALAR_SCALAR             R6, 5            =&gt; R7
+
+    SINE_BUFFER                        B5               =&gt; B5
+
+    SOFT_CLIP_BUFFER_SCALAR            B0, 1            =&gt; B0
+
+    MULTIPLY_SCALAR_SCALAR             R1, 2            =&gt; R2
+
+    BiquadCoefficients_BandPass        R7, 6200.69      =&gt; R6, R8, R10, R11, R12
+
+    RESCALE_SCALAR_SCALAR              R1, R9, R4, 0, 1 =&gt; R13
+
+    SUM_BUFFER_BUFFER                  B2, B0           =&gt; B2
+
+    SUM_BUFFER_BUFFER                  B4, B1           =&gt; B4
+
+    CONVERT_BUFFER_TO_NORMALIZED       B5               =&gt; B5
+
+    POW_SCALAR                         R13, 3           =&gt; R1
+
+    BiquadProcess_2Pole                B2, R6, R8, R10, R11, R12 =&gt; B2 [10]
+
+    COPY_BUFFER                        B4               =&gt; B6
+
+    ENVELOPE_FOLLOWER_SCALAR           R14, 0.05, 0.1   =&gt; R4 [11]
+
+    COPY_BUFFER                        B5               =&gt; B0
+
+    NOISE                                               =&gt; B7
+
+    OSC_RAMP_BUFFER_SCALAR             R2               =&gt; B1 [12]
+
+    SINE_BUFFER                        B1               =&gt; B1
+
+    MULTIPLY_BUFFER_BUFFER             B7, B5           =&gt; B7
+
+    MULTIPLY_BUFFER_SCALAR             B2, R4           =&gt; B2
+
+    ABS_BUFFER                         B6               =&gt; B6
+
+    LERP_SCALAR                        R1, 0, 0.2205    =&gt; R6
+
+    POW_BUFFER                         B6, 0.511        =&gt; B6
+
+    LERP_SCALAR                        R6, 0.07, 10     =&gt; R1
+
+    COPY_BUFFER                        B2               =&gt; B8
+
+    MULTIPLY_BUFFER_BUFFER             B1, B0           =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B7, 0.151        =&gt; B7
+
+    SUM_SCALAR_SCALAR                  R2, 50           =&gt; R4
+
+    SIGN_BUFFER                        B4               =&gt; B4
+
+    BiquadCoefficients_PeakingEQ       1341.9307, 860.95703, R1 =&gt; R2, R6, R7, R8, R9
+
+    MULTIPLY_BUFFER_BUFFER             B6, B4           =&gt; B6
+
+    SUM_BUFFER_BUFFER                  B1, B7           =&gt; B1
+
+    BiquadCoefficients_BandPass        R4, 1284.9358    =&gt; R10, R11, R12, R13, R14
+
+    READ_VARIABLE                      hash_56D36C02    =&gt; R15
+
+    SMALL_DELAY_FRAC_FEEDBACK          B2, 3.830502, 0.9355 =&gt; B2 [13]
+
+    READ_VARIABLE                      hash_667DE3B3    =&gt; R16
+
+    RESCALE_SCALAR_SCALAR              R15, 0, 0.1375, 0.303, 1 =&gt; R1
+
+    BiquadProcess_4Pole                B1, R10, R11, R12, R13, R14 =&gt; B1 [14]
+
+    BiquadProcess_4Pole                B6, R2, R6, R7, R8, R9 =&gt; B6 [15]
+
+    MULTIPLY_BUFFER_SCALAR             B2, 0.742        =&gt; B2
+
+    LERP_SCALAR                        R16, 1, 20000    =&gt; R4
+
+    BiquadCoefficients_BandPass        5161.2017, R4    =&gt; R2, R6, R7, R8, R9
+
+    MULTIPLY_BUFFER_SCALAR             B6, R1           =&gt; B6
+
+    SWITCH_LERP_SCALAR                 R5, 1.5, 2.5     =&gt; R10
+
+    READ_VARIABLE                      hash_7E8B1429    =&gt; R11
+
+    MULTIPLY_BUFFER_SCALAR             B1, R3           =&gt; B1
+
+    READ_VARIABLE                      hash_EA0151DC    =&gt; R12
+
+    SUBTRACT_BUFFER_BUFFER             B8, B2           =&gt; B8
+
+    RESCALE_SCALAR_SCALAR              R0, 0, 0.1, 0, 1 =&gt; R1
+
+    BiquadProcess_4Pole                B6, R2, R6, R7, R8, R9 =&gt; B6 [16]
+
+    MULTIPLY_BUFFER_SCALAR             B1, R10          =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B8, R11          =&gt; B8
+
+    LERP_SCALAR                        R5, 0.4905, 1    =&gt; R3
+
+    ENVELOPE_FOLLOWER_SCALAR           R12, 0.03, 0.024 =&gt; R4 [17]
+
+    FILL_BUFFER                        R1               =&gt; B0
+
+    MULTIPLY_BUFFER_SCALAR             B1, 0.982859     =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B6, R3           =&gt; B6
+
+    MULTIPLY_BUFFER_SCALAR             B8, R4           =&gt; B8
+
+    ENVELOPE_FOLLOWER_BUFFER           B0, 0.1, 0.1     =&gt; B0 [18]
+
+    MULTIPLY_BUFFER_SCALAR             B6, R4           =&gt; B6
+
+    SUM_BUFFER_BUFFER                  B8, B1           =&gt; B8
+
+    MULTIPLY_BUFFER_SCALAR             B8, 0.2575       =&gt; B8
+
+    MULTIPLY_BUFFER_BUFFER             B6, B0           =&gt; B6
+
+    MULTIPLY_BUFFER_SCALAR             B6, 0.1735       =&gt; B6
+
+    SOFT_CLIP_BUFFER_SCALAR            B8, 1            =&gt; B8
+
+    SUM_BUFFER_BUFFER                  B8, B6           =&gt; B8
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>8</OutputBuffers>
+   <RuntimeCost value="92" />
+  </Item>
+  <Item type="Synth" ntOffset="555">
+   <Name>tstmed_baller8_03CE2FB5</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_5B924509</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_EA0151DC</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_1C158A61</Name>
+     <Value value="0" />
+    </Item>
+    <Item>
+     <Name>hash_2F7AF343</Name>
+     <Value value="0.05" />
+    </Item>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value value="150" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value value="0.03" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value value="0.0105" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value value="700" />
+    </Item>
+    <Item>
+     <Name>hash_F6DA7E60</Name>
+     <Value value="0.4" />
+    </Item>
+    <Item>
+     <Name>hash_24672FD4</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_AD206324</Name>
+     <Value value="0.102" />
+    </Item>
+    <Item>
+     <Name>hash_967B96A1</Name>
+     <Value value="0.0225" />
+    </Item>
+    <Item>
+     <Name>hash_BDCF0129</Name>
+     <Value value="0.979" />
+    </Item>
+    <Item>
+     <Name>hash_B3DFDDE9</Name>
+     <Value value="0.5" />
+    </Item>
+    <Item>
+     <Name>hash_D0863EBE</Name>
+     <Value value="0.5" />
+    </Item>
+    <Item>
+     <Name>hash_6522CF16</Name>
+     <Value value="15" />
+    </Item>
+    <Item>
+     <Name>hash_38E7B095</Name>
+     <Value value="0.614" />
+    </Item>
+    <Item>
+     <Name>hash_51ED6232</Name>
+     <Value value="0.25" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      hash_EA0151DC    =&gt; R0
+
+    READ_VARIABLE                      hash_5B924509    =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R0, R1           =&gt; R2
+
+    READ_VARIABLE                      hash_AD206324    =&gt; R3
+
+    ENVELOPE_FOLLOWER_SCALAR           R2, 1, R3        =&gt; R1 [0]
+
+    READ_VARIABLE                      hash_B3DFDDE9    =&gt; R4
+
+    READ_VARIABLE                      hash_D0863EBE    =&gt; R2
+
+    RESCALE_SCALAR_SCALAR              R1, R4, 1, 0, 1  =&gt; R3
+
+    ENVELOPE_FOLLOWER_SCALAR           R3, R2, 0.102    =&gt; R1 [1]
+
+    READ_VARIABLE                      hash_38E7B095    =&gt; R4
+
+    READ_VARIABLE                      hash_BDCF0129    =&gt; R2
+
+    RESCALE_SCALAR_SCALAR              R1, 0, R4, 0, 1  =&gt; R5
+
+    READ_VARIABLE                      hash_967B96A1    =&gt; R4
+
+    TRIGGER_LATCH                      R0, R2           =&gt; R6 [2]
+
+    READ_VARIABLE                      hash_51ED6232    =&gt; R7
+
+    SWITCH_INDEX_SCALAR                R5, 0, R3        =&gt; R8
+
+    READ_VARIABLE                      hash_6522CF16    =&gt; R9
+
+    ENVELOPE_GEN__R_EXP_T_INTERRUPTIBLE 0, R4, 0.862, 0.6175, 0, 1, R6 =&gt; B0 [3]
+
+    READ_VARIABLE                      hash_920D2B46    =&gt; R2
+
+    ENVELOPE_FOLLOWER_SCALAR           R8, R9, 0.102    =&gt; R3 [4]
+
+    SUBTRACT_SCALAR_SCALAR             1, R7            =&gt; R5
+
+    LERP_BUFFER                        B0, 0.09, R2     =&gt; B0
+
+    MULTIPLY_SCALAR_SCALAR             R3, R5           =&gt; R0
+
+    FIRST_OF_BUFFER                    B0               =&gt; R2
+
+    READ_VARIABLE                      hash_0CA0CD3F    =&gt; R3
+
+    READ_VARIABLE                      hash_2F7AF343    =&gt; R4
+
+    SUBTRACT_SCALAR_SCALAR             R1, R0           =&gt; R5
+
+    LERP_SCALAR                        R2, 0.07, 10     =&gt; R0
+
+    READ_VARIABLE                      hash_C54BCCF9    =&gt; R1
+
+    LERP_SCALAR                        R4, 1, 20000     =&gt; R6
+
+    LERP_SCALAR                        R5, 0.0645, R3   =&gt; R7
+
+    READ_VARIABLE                      hash_1C158A61    =&gt; R8
+
+    READ_VARIABLE                      hash_F6DA7E60    =&gt; R9
+
+    BiquadCoefficients_HighShelf_1     R1, R6, R0       =&gt; R2, R3, R4, R5, R10
+
+    LERP_SCALAR                        R7, 0.07, 10     =&gt; R11
+
+    LERP_SCALAR                        R9, 1, 20000     =&gt; R12
+
+    RESCALE_SCALAR_SCALAR              R8, 0.9, 1, 0.065, 0.08 =&gt; R13
+
+    READ_INPUT_BUFFER0                                  =&gt; B1
+
+    READ_VARIABLE                      hash_70D4C292    =&gt; R14
+
+    BiquadCoefficients_LowShelf_1      R14, R12, R11    =&gt; R0, R1, R6, R7, R8
+
+    LERP_SCALAR                        R13, 0.07, 10    =&gt; R9
+
+    BiquadProcess_2Pole                B1, R2, R3, R4, R5, R10 =&gt; B1 [5]
+
+    BiquadCoefficients_PeakingEQ       80, 1000.95, R9  =&gt; R2, R3, R4, R5, R10
+
+    BiquadProcess_2Pole                B1, R0, R1, R6, R7, R8 =&gt; B1 [6]
+
+    READ_VARIABLE                      hash_24672FD4    =&gt; R0
+
+    BiquadProcess_4Pole                B1, R2, R3, R4, R5, R10 =&gt; B1 [7]
+
+    MULTIPLY_BUFFER_SCALAR             B1, R0           =&gt; B1
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>1</OutputBuffers>
+   <RuntimeCost value="22" />
+  </Item>
+  <Item type="Synth" ntOffset="671">
+   <Name>tstmed_baller8_9BFAE0A3</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>frequency</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_EC6C65CA</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_FCAF866C</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_2AEF62EB</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_890274C4</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_F6AA8249</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_075F0F63</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_1C0E4D1C</Name>
+     <Value value="0.248" />
+    </Item>
+    <Item>
+     <Name>hash_7C74F9A9</Name>
+     <Value value="0.094" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      frequency        =&gt; R0
+
+    READ_VARIABLE                      hash_EC6C65CA    =&gt; R1
+
+    ENVELOPE_FOLLOWER_SCALAR           R0, 0.1785, 0.37 =&gt; R2 [0]
+
+    READ_VARIABLE                      hash_FCAF866C    =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R3, R2           =&gt; R4
+
+    READ_VARIABLE                      hash_2AEF62EB    =&gt; R5
+
+    MULTIPLY_SCALAR_SCALAR             R1, R2           =&gt; R6
+
+    MULTIPLY_SCALAR_SCALAR             R4, 6700.001     =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R5, R2           =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R6, 6800         =&gt; R7
+
+    OSC_RAMP_BUFFER_SCALAR             R1               =&gt; B0 [1]
+
+    OSC_RAMP_BUFFER_SCALAR             R7               =&gt; B1 [2]
+
+    NOISE                                               =&gt; B2
+
+    MULTIPLY_SCALAR_SCALAR             R3, 5430.0015    =&gt; R4
+
+    OSC_RAMP_BUFFER_SCALAR             R4               =&gt; B3 [3]
+
+    MULTIPLY_BUFFER_SCALAR             B2, 0.2805       =&gt; B2
+
+    RESCALE_SCALAR_SCALAR              R0, 0, 1.25, 0, 1 =&gt; R1
+
+    SINE_BUFFER                        B1               =&gt; B1
+
+    SINE_BUFFER                        B0               =&gt; B0
+
+    MULTIPLY_BUFFER_SCALAR             B1, 0.196        =&gt; B1
+
+    COPY_BUFFER                        B2               =&gt; B4
+
+    MULTIPLY_BUFFER_SCALAR             B0, 0.1135       =&gt; B0
+
+    SINE_BUFFER                        B3               =&gt; B3
+
+    POW_SCALAR                         R1, 4            =&gt; R0
+
+    SUM_BUFFER_BUFFER                  B1, B0           =&gt; B1
+
+    READ_VARIABLE                      hash_F6AA8249    =&gt; R1
+
+    MULTIPLY_BUFFER_SCALAR             B3, 0.082        =&gt; B3
+
+    READ_VARIABLE                      hash_890274C4    =&gt; R3
+
+    SMALL_DELAY_FRAC_FEEDBACK          B2, 3.027997, 0.958 =&gt; B2 [4]
+
+    SUBTRACT_SCALAR_SCALAR             1, R0            =&gt; R4
+
+    SUM_BUFFER_BUFFER                  B1, B3           =&gt; B1
+
+    MULTIPLY_SCALAR_SCALAR             R3, R2           =&gt; R0
+
+    LERP_SCALAR                        R4, 0.1095, 1    =&gt; R5
+
+    MULTIPLY_SCALAR_SCALAR             R1, R2           =&gt; R6
+
+    READ_VARIABLE                      hash_1C0E4D1C    =&gt; R7
+
+    READ_VARIABLE                      hash_075F0F63    =&gt; R8
+
+    MULTIPLY_BUFFER_SCALAR             B2, 0.3465       =&gt; B2
+
+    MULTIPLY_SCALAR_SCALAR             R0, 250          =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R6, 3300.0002    =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R8, R2           =&gt; R4
+
+    LERP_SCALAR                        R7, 0.07, 10     =&gt; R9
+
+    SUBTRACT_BUFFER_BUFFER             B4, B2           =&gt; B4
+
+    MULTIPLY_BUFFER_SCALAR             B1, R5           =&gt; B1
+
+    READ_VARIABLE                      hash_7C74F9A9    =&gt; R10
+
+    MULTIPLY_SCALAR_SCALAR             R4, 4902.001     =&gt; R0
+
+    LERP_SCALAR                        R10, 0.07, 10    =&gt; R2
+
+    OSC_RAMP_BUFFER_SCALAR             R1               =&gt; B0 [5]
+
+    BiquadCoefficients_HighPass_2      R3, R9           =&gt; R5, R6, R7, R8, R11
+
+    SUM_BUFFER_BUFFER                  B1, B4           =&gt; B1
+
+    SQUARE_BUFFER                      B0               =&gt; B0
+
+    BiquadCoefficients_LowPass_1       R0, R2           =&gt; R1, R3, R4, R9, R10
+
+    BiquadProcess_4Pole                B1, R5, R6, R7, R8, R11 =&gt; B1 [6]
+
+    BiquadProcess_2Pole                B0, 0.01641643, 0, -0.01641643, -1.9661964, 0.96716714 =&gt; B0 [7]
+
+    BiquadProcess_2Pole                B1, R1, R3, R4, R9, R10 =&gt; B1 [8]
+
+    MULTIPLY_BUFFER_SCALAR             B0, 0.0201       =&gt; B0
+
+    MULTIPLY_BUFFER_SCALAR             B1, 0.739        =&gt; B1
+
+    SUM_BUFFER_BUFFER                  B1, B0           =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B1, 3            =&gt; B1
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>1</OutputBuffers>
+   <RuntimeCost value="40" />
+  </Item>
+  <Item type="Synth" ntOffset="642">
+   <Name>tstmed_baller8_29E9CC4A</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_395BF008</Name>
+     <Value value="0.2575" />
+    </Item>
+    <Item>
+     <Name>amount</Name>
+     <Value value="8" />
+    </Item>
+    <Item>
+     <Name>hash_5B924509</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_EA0151DC</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_1C158A61</Name>
+     <Value value="0" />
+    </Item>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value value="150" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value value="0.03" />
+    </Item>
+    <Item>
+     <Name>hash_97F587B4</Name>
+     <Value value="0.35" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value value="700" />
+    </Item>
+    <Item>
+     <Name>hash_893FF500</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value value="0.35" />
+    </Item>
+    <Item>
+     <Name>hash_282E311C</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_FDC17069</Name>
+     <Value value="700" />
+    </Item>
+    <Item>
+     <Name>hash_EBD5E4C3</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_EE38E8E0</Name>
+     <Value value="0" />
+    </Item>
+    <Item>
+     <Name>hash_352DE0F9</Name>
+     <Value value="0.2035" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      hash_5B924509    =&gt; R0
+
+    POW_SCALAR                         R0, 0.7          =&gt; R1
+
+    LERP_SCALAR                        R1, 50, 300      =&gt; R2
+
+    READ_INPUT_BUFFER0                                  =&gt; B0
+
+    BiquadCoefficients_BandPass        R2, 93.99535     =&gt; R1, R3, R4, R5, R6
+
+    COPY_BUFFER                        B0               =&gt; B1, B2
+
+    BiquadProcess_4Pole                B0, R1, R3, R4, R5, R6 =&gt; B0 [0]
+
+    COPY_BUFFER                        B0               =&gt; B3
+
+    CONVERT_BUFFER_TO_NORMALIZED       B0               =&gt; B0
+
+    READ_VARIABLE                      hash_EA0151DC    =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R0, R1           =&gt; R3
+
+    ABS_BUFFER                         B3               =&gt; B3
+
+    LERP_BUFFER                        B0, -1, 1        =&gt; B0
+
+    ENVELOPE_FOLLOWER_BUFFER           B3, 0.006, 0     =&gt; B3 [1]
+
+    ENVELOPE_FOLLOWER_SCALAR           R3, 1, 0.8085    =&gt; R4 [2]
+
+    ENVELOPE_FOLLOWER_SCALAR           R0, 0.06, 0      =&gt; R5 [3]
+
+    ABS_BUFFER                         B0               =&gt; B0
+
+    LERP_SCALAR                        R1, 1, 1.5       =&gt; R3
+
+    RESCALE_SCALAR_SCALAR              R4, 0.5, 1, 0, 1 =&gt; R6
+
+    ENVELOPE_FOLLOWER_SCALAR           R0, 0.5, 0       =&gt; R7 [4]
+
+    MULTIPLY_SCALAR_SCALAR             R5, 0.98         =&gt; R8
+
+    SUBTRACT_BUFFER_BUFFER             B0, B3           =&gt; B0
+
+    RESCALE_SCALAR_SCALAR              R0, 0.01, 0.2, 5, 1 =&gt; R9
+
+    READ_VARIABLE                      amount           =&gt; R10
+
+    MULTIPLY_BUFFER_SCALAR             B0, R10          =&gt; B0
+
+    POW_SCALAR                         R1, 3            =&gt; R0
+
+    ENVELOPE_FOLLOWER_SCALAR           R6, 0.2, 0.15    =&gt; R4 [5]
+
+    MULTIPLY_SCALAR_SCALAR             R3, R9           =&gt; R5
+
+    GATE_SCALAR_SCALAR                 R7, R8           =&gt; R11
+
+    ENVELOPE_FOLLOWER_SCALAR           R0, 1, 0.1       =&gt; R3 [6]
+
+    RESCALE_SCALAR_SCALAR              R4, 0, 0.6, 0, 1 =&gt; R7
+
+    ENVELOPE_FOLLOWER_SCALAR           R11, 0.1, 0.1    =&gt; R8 [7]
+
+    READ_VARIABLE                      hash_352DE0F9    =&gt; R9
+
+    MULTIPLY_BUFFER_SCALAR             B0, R5           =&gt; B0
+
+    MULTIPLY_SCALAR_SCALAR             R9, R8           =&gt; R0
+
+    SWITCH_INDEX_SCALAR                R7, 0, R6        =&gt; R5
+
+    POW_SCALAR                         R3, 3            =&gt; R10
+
+    READ_VARIABLE                      hash_EE38E8E0    =&gt; R11
+
+    ENVELOPE_FOLLOWER_BUFFER           B0, 0.0015, 0.0015 =&gt; B0 [8]
+
+    READ_VARIABLE                      hash_EBD5E4C3    =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R10, R0          =&gt; R6
+
+    POW_BUFFER                         B0, 2            =&gt; B0
+
+    READ_VARIABLE                      hash_395BF008    =&gt; R7
+
+    LERP_SCALAR                        R11, 1, 1        =&gt; R8
+
+    READ_VARIABLE                      hash_282E311C    =&gt; R9
+
+    ENVELOPE_FOLLOWER_SCALAR           R5, 10, 0.123    =&gt; R12 [9]
+
+    READ_VARIABLE                      hash_893FF500    =&gt; R5
+
+    MULTIPLY_SCALAR_SCALAR             R3, R8           =&gt; R11
+
+    RESCALE_SCALAR_SCALAR              R12, 0.5, 1, R9, R7 =&gt; R13
+
+    LERP_BUFFER                        B0, 1, 2.3       =&gt; B0
+
+    SUBTRACT_SCALAR_SCALAR             R10, R6          =&gt; R14
+
+    TRIGGER_LATCH                      R1, 0.502        =&gt; R3 [10]
+
+    SUM_SCALAR_SCALAR                  R0, R14          =&gt; R6
+
+    LERP_SCALAR                        R5, R7, R13      =&gt; R9
+
+    MULTIPLY_SCALAR_SCALAR             R11, R8          =&gt; R10
+
+    MULTIPLY_BUFFER_BUFFER             B1, B0           =&gt; B1
+
+    MULTIPLY_SCALAR_SCALAR             R2, 4            =&gt; R15
+
+    SUBTRACT_SCALAR_SCALAR             R11, R10         =&gt; R0
+
+    ENVELOPE_GEN__R_EXP_T_INTERRUPTIBLE 0, 0.05, 0.862, 0.6175, 0, 1, R3 =&gt; B4 [11]
+
+    BiquadCoefficients_HighPass_1      R15, 0.680695    =&gt; R2, R7, R13, R14, R16
+
+    MULTIPLY_BUFFER_SCALAR             B1, 0.7675       =&gt; B1
+
+    MULTIPLY_SCALAR_SCALAR             R9, R6           =&gt; R17
+
+    READ_VARIABLE                      hash_920D2B46    =&gt; R18
+
+    BiquadProcess_2Pole                B1, R2, R7, R13, R14, R16 =&gt; B1 [12]
+
+    SUM_SCALAR_SCALAR                  R8, R0           =&gt; R1
+
+    LERP_BUFFER                        B4, 0.09, R18    =&gt; B4
+
+    MULTIPLY_SCALAR_SCALAR             R12, 0.59099996  =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R17, 0.814001    =&gt; R6
+
+    READ_VARIABLE                      hash_97F587B4    =&gt; R9
+
+    READ_VARIABLE                      hash_0CA0CD3F    =&gt; R10
+
+    LERP_SCALAR                        R5, R10, R9      =&gt; R0
+
+    FIRST_OF_BUFFER                    B4               =&gt; R2
+
+    ENVELOPE_FOLLOWER_SCALAR           R1, 0.0995, 0.106 =&gt; R7 [13]
+
+    MULTIPLY_BUFFER_SCALAR             B1, R6           =&gt; B1
+
+    SUBTRACT_SCALAR_SCALAR             R4, R3           =&gt; R8
+
+    READ_VARIABLE                      hash_1C158A61    =&gt; R1
+
+    READ_VARIABLE                      hash_C54BCCF9    =&gt; R3
+
+    RESCALE_SCALAR_SCALAR              R8, 0.75, 1, 0.0645, R0 =&gt; R4
+
+    READ_VARIABLE                      hash_70D4C292    =&gt; R6
+
+    LERP_SCALAR                        R2, 0.07, 10     =&gt; R9
+
+    MULTIPLY_BUFFER_SCALAR             B1, R7           =&gt; B1
+
+    READ_VARIABLE                      hash_FDC17069    =&gt; R10
+
+    BiquadCoefficients_HighShelf_1     R3, 2000.9, R9   =&gt; R0, R2, R7, R8, R11
+
+    RESCALE_SCALAR_SCALAR              R1, 0.9, 1, 0.065, 0.08 =&gt; R12
+
+    SUM_BUFFER_BUFFER                  B2, B1           =&gt; B2
+
+    LERP_SCALAR                        R5, R6, R10      =&gt; R13
+
+    LERP_SCALAR                        R4, 0.07, 10     =&gt; R14
+
+    BiquadProcess_2Pole                B2, R0, R2, R7, R8, R11 =&gt; B2 [14]
+
+    BiquadCoefficients_LowShelf_1      R13, 8000.6, R14 =&gt; R1, R3, R4, R5, R6
+
+    LERP_SCALAR                        R12, 0.07, 10    =&gt; R9
+
+    BiquadCoefficients_PeakingEQ       80, 1000.95, R9  =&gt; R0, R2, R7, R8, R10
+
+    BiquadProcess_2Pole                B2, R1, R3, R4, R5, R6 =&gt; B2 [15]
+
+    BiquadProcess_4Pole                B2, R0, R2, R7, R8, R10 =&gt; B2 [16]
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>2</OutputBuffers>
+   <RuntimeCost value="55" />
+  </Item>
+  <Item type="Synth" ntOffset="749">
+   <Name>tstmed_castigator_608DEE50</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>frequency</Name>
+     <Value value="2.030499" />
+    </Item>
+    <Item>
+     <Name>hash_EC6C65CA</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_FCAF866C</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_2AEF62EB</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_890274C4</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_F6AA8249</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_075F0F63</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_1C0E4D1C</Name>
+     <Value value="0.248" />
+    </Item>
+    <Item>
+     <Name>hash_7C74F9A9</Name>
+     <Value value="0.094" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      frequency        =&gt; R0
+
+    READ_VARIABLE                      hash_EC6C65CA    =&gt; R1
+
+    ENVELOPE_FOLLOWER_SCALAR           R0, 0.1785, 0.37 =&gt; R2 [0]
+
+    READ_VARIABLE                      hash_FCAF866C    =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R3, R2           =&gt; R4
+
+    READ_VARIABLE                      hash_2AEF62EB    =&gt; R5
+
+    MULTIPLY_SCALAR_SCALAR             R1, R2           =&gt; R6
+
+    MULTIPLY_SCALAR_SCALAR             R4, 5150         =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R5, R2           =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R6, 5180         =&gt; R7
+
+    OSC_RAMP_BUFFER_SCALAR             R1               =&gt; B0 [1]
+
+    OSC_RAMP_BUFFER_SCALAR             R7               =&gt; B1 [2]
+
+    NOISE                                               =&gt; B2
+
+    MULTIPLY_SCALAR_SCALAR             R3, 3900.002     =&gt; R4
+
+    OSC_RAMP_BUFFER_SCALAR             R4               =&gt; B3 [3]
+
+    MULTIPLY_BUFFER_SCALAR             B2, 0.2445       =&gt; B2
+
+    RESCALE_SCALAR_SCALAR              R0, 0, 1.25, 0, 1 =&gt; R1
+
+    SINE_BUFFER                        B1               =&gt; B1
+
+    SINE_BUFFER                        B0               =&gt; B0
+
+    MULTIPLY_BUFFER_SCALAR             B1, 0.196        =&gt; B1
+
+    COPY_BUFFER                        B2               =&gt; B4
+
+    MULTIPLY_BUFFER_SCALAR             B0, 0.1135       =&gt; B0
+
+    SINE_BUFFER                        B3               =&gt; B3
+
+    POW_SCALAR                         R1, 4            =&gt; R0
+
+    SUM_BUFFER_BUFFER                  B1, B0           =&gt; B1
+
+    READ_VARIABLE                      hash_F6AA8249    =&gt; R1
+
+    MULTIPLY_BUFFER_SCALAR             B3, 0.082        =&gt; B3
+
+    READ_VARIABLE                      hash_890274C4    =&gt; R3
+
+    SMALL_DELAY_FRAC_FEEDBACK          B2, 3.027997, 0.958 =&gt; B2 [4]
+
+    SUBTRACT_SCALAR_SCALAR             1, R0            =&gt; R4
+
+    SUM_BUFFER_BUFFER                  B1, B3           =&gt; B1
+
+    MULTIPLY_SCALAR_SCALAR             R3, R2           =&gt; R0
+
+    LERP_SCALAR                        R4, 0.1095, 1    =&gt; R5
+
+    MULTIPLY_SCALAR_SCALAR             R1, R2           =&gt; R6
+
+    READ_VARIABLE                      hash_1C0E4D1C    =&gt; R7
+
+    READ_VARIABLE                      hash_075F0F63    =&gt; R8
+
+    MULTIPLY_BUFFER_SCALAR             B2, 0.3465       =&gt; B2
+
+    MULTIPLY_SCALAR_SCALAR             R0, 250          =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R6, 3300.0002    =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R8, R2           =&gt; R4
+
+    LERP_SCALAR                        R7, 0.07, 10     =&gt; R9
+
+    SUBTRACT_BUFFER_BUFFER             B4, B2           =&gt; B4
+
+    MULTIPLY_BUFFER_SCALAR             B1, R5           =&gt; B1
+
+    READ_VARIABLE                      hash_7C74F9A9    =&gt; R10
+
+    MULTIPLY_SCALAR_SCALAR             R4, 4902.001     =&gt; R0
+
+    LERP_SCALAR                        R10, 0.07, 10    =&gt; R2
+
+    OSC_RAMP_BUFFER_SCALAR             R1               =&gt; B0 [5]
+
+    BiquadCoefficients_HighPass_2      R3, R9           =&gt; R5, R6, R7, R8, R11
+
+    SUM_BUFFER_BUFFER                  B1, B4           =&gt; B1
+
+    SQUARE_BUFFER                      B0               =&gt; B0
+
+    BiquadCoefficients_LowPass_1       R0, R2           =&gt; R1, R3, R4, R9, R10
+
+    BiquadProcess_4Pole                B1, R5, R6, R7, R8, R11 =&gt; B1 [6]
+
+    BiquadProcess_2Pole                B0, 0.01641643, 0, -0.01641643, -1.9661964, 0.96716714 =&gt; B0 [7]
+
+    BiquadProcess_2Pole                B1, R1, R3, R4, R9, R10 =&gt; B1 [8]
+
+    MULTIPLY_BUFFER_SCALAR             B0, 0.045        =&gt; B0
+
+    MULTIPLY_BUFFER_SCALAR             B1, 0.739        =&gt; B1
+
+    SUM_BUFFER_BUFFER                  B1, B0           =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B1, 1.741502     =&gt; B1
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>1</OutputBuffers>
+   <RuntimeCost value="40" />
+  </Item>
+  <Item type="SynthPreset" ntOffset="838">
+   <Name>tstmed_dominator9_839DBC10</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value1 value="1500" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_2F7AF343</Name>
+     <Value1 value="0.1" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value1 value="0.04" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value1 value="400" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_F6DA7E60</Name>
+     <Value1 value="0.7" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value1 value="0.15" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_AD206324</Name>
+     <Value1 value="0.6" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_967B96A1</Name>
+     <Value1 value="0.15" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_BDCF0129</Name>
+     <Value1 value="0.4" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_B3DFDDE9</Name>
+     <Value1 value="0.5" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_38E7B095</Name>
+     <Value1 value="0.65" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_D0863EBE</Name>
+     <Value1 value="0.5" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_6522CF16</Name>
+     <Value1 value="15" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_51ED6232</Name>
+     <Value1 value="0.25" />
+     <Value2 value="0" />
+    </Item>
+   </Variables>
+  </Item>
+  <Item type="Synth" ntOffset="934">
+   <Name>tstmed_dominator9_DABD9F7B</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_395BF008</Name>
+     <Value value="0.2575" />
+    </Item>
+    <Item>
+     <Name>amount</Name>
+     <Value value="8" />
+    </Item>
+    <Item>
+     <Name>hash_5B924509</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_EA0151DC</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_1C158A61</Name>
+     <Value value="0" />
+    </Item>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value value="150" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value value="0.03" />
+    </Item>
+    <Item>
+     <Name>hash_97F587B4</Name>
+     <Value value="0.35" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value value="700" />
+    </Item>
+    <Item>
+     <Name>hash_893FF500</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value value="0.35" />
+    </Item>
+    <Item>
+     <Name>hash_282E311C</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_FDC17069</Name>
+     <Value value="700" />
+    </Item>
+    <Item>
+     <Name>hash_EBD5E4C3</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_EE38E8E0</Name>
+     <Value value="0" />
+    </Item>
+    <Item>
+     <Name>hash_352DE0F9</Name>
+     <Value value="0.2035" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      hash_5B924509    =&gt; R0
+
+    POW_SCALAR                         R0, 0.7          =&gt; R1
+
+    LERP_SCALAR                        R1, 50, 300      =&gt; R2
+
+    READ_INPUT_BUFFER0                                  =&gt; B0
+
+    BiquadCoefficients_BandPass        R2, 93.99535     =&gt; R1, R3, R4, R5, R6
+
+    COPY_BUFFER                        B0               =&gt; B1, B2
+
+    BiquadProcess_4Pole                B0, R1, R3, R4, R5, R6 =&gt; B0 [0]
+
+    COPY_BUFFER                        B0               =&gt; B3
+
+    CONVERT_BUFFER_TO_NORMALIZED       B0               =&gt; B0
+
+    READ_VARIABLE                      hash_EA0151DC    =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R0, R1           =&gt; R3
+
+    ABS_BUFFER                         B3               =&gt; B3
+
+    LERP_BUFFER                        B0, -1, 1        =&gt; B0
+
+    ENVELOPE_FOLLOWER_BUFFER           B3, 0.006, 0     =&gt; B3 [1]
+
+    ENVELOPE_FOLLOWER_SCALAR           R3, 1, 0.8085    =&gt; R4 [2]
+
+    ENVELOPE_FOLLOWER_SCALAR           R0, 0.06, 0      =&gt; R5 [3]
+
+    ABS_BUFFER                         B0               =&gt; B0
+
+    LERP_SCALAR                        R1, 1, 1.5       =&gt; R3
+
+    RESCALE_SCALAR_SCALAR              R4, 0.5, 1, 0, 1 =&gt; R6
+
+    ENVELOPE_FOLLOWER_SCALAR           R0, 0.5, 0       =&gt; R7 [4]
+
+    MULTIPLY_SCALAR_SCALAR             R5, 0.98         =&gt; R8
+
+    SUBTRACT_BUFFER_BUFFER             B0, B3           =&gt; B0
+
+    RESCALE_SCALAR_SCALAR              R0, 0.01, 0.2, 5, 1 =&gt; R9
+
+    READ_VARIABLE                      amount           =&gt; R10
+
+    MULTIPLY_BUFFER_SCALAR             B0, R10          =&gt; B0
+
+    POW_SCALAR                         R1, 3            =&gt; R0
+
+    ENVELOPE_FOLLOWER_SCALAR           R6, 0.2, 0.15    =&gt; R4 [5]
+
+    MULTIPLY_SCALAR_SCALAR             R3, R9           =&gt; R5
+
+    GATE_SCALAR_SCALAR                 R7, R8           =&gt; R11
+
+    ENVELOPE_FOLLOWER_SCALAR           R0, 1, 0.1       =&gt; R3 [6]
+
+    RESCALE_SCALAR_SCALAR              R4, 0, 0.6, 0, 1 =&gt; R7
+
+    ENVELOPE_FOLLOWER_SCALAR           R11, 0.1, 0.1    =&gt; R8 [7]
+
+    READ_VARIABLE                      hash_352DE0F9    =&gt; R9
+
+    MULTIPLY_BUFFER_SCALAR             B0, R5           =&gt; B0
+
+    MULTIPLY_SCALAR_SCALAR             R9, R8           =&gt; R0
+
+    SWITCH_INDEX_SCALAR                R7, 0, R6        =&gt; R5
+
+    POW_SCALAR                         R3, 3            =&gt; R10
+
+    READ_VARIABLE                      hash_EE38E8E0    =&gt; R11
+
+    ENVELOPE_FOLLOWER_BUFFER           B0, 0.0015, 0.0015 =&gt; B0 [8]
+
+    READ_VARIABLE                      hash_EBD5E4C3    =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R10, R0          =&gt; R6
+
+    POW_BUFFER                         B0, 2            =&gt; B0
+
+    READ_VARIABLE                      hash_395BF008    =&gt; R7
+
+    LERP_SCALAR                        R11, 1, 1        =&gt; R8
+
+    READ_VARIABLE                      hash_282E311C    =&gt; R9
+
+    ENVELOPE_FOLLOWER_SCALAR           R5, 10, 0.123    =&gt; R12 [9]
+
+    READ_VARIABLE                      hash_893FF500    =&gt; R5
+
+    MULTIPLY_SCALAR_SCALAR             R3, R8           =&gt; R11
+
+    RESCALE_SCALAR_SCALAR              R12, 0.5, 1, R9, R7 =&gt; R13
+
+    LERP_BUFFER                        B0, 1, 2.3       =&gt; B0
+
+    SUBTRACT_SCALAR_SCALAR             R10, R6          =&gt; R14
+
+    TRIGGER_LATCH                      R1, 0.502        =&gt; R3 [10]
+
+    SUM_SCALAR_SCALAR                  R0, R14          =&gt; R6
+
+    LERP_SCALAR                        R5, R7, R13      =&gt; R9
+
+    MULTIPLY_SCALAR_SCALAR             R11, R8          =&gt; R10
+
+    MULTIPLY_BUFFER_BUFFER             B1, B0           =&gt; B1
+
+    MULTIPLY_SCALAR_SCALAR             R2, 4            =&gt; R15
+
+    SUBTRACT_SCALAR_SCALAR             R11, R10         =&gt; R0
+
+    ENVELOPE_GEN__R_EXP_T_INTERRUPTIBLE 0, 0.05, 0.862, 0.6175, 0, 1, R3 =&gt; B4 [11]
+
+    BiquadCoefficients_HighPass_1      R15, 0.680695    =&gt; R2, R7, R13, R14, R16
+
+    MULTIPLY_BUFFER_SCALAR             B1, 0.7675       =&gt; B1
+
+    MULTIPLY_SCALAR_SCALAR             R9, R6           =&gt; R17
+
+    READ_VARIABLE                      hash_920D2B46    =&gt; R18
+
+    BiquadProcess_2Pole                B1, R2, R7, R13, R14, R16 =&gt; B1 [12]
+
+    SUM_SCALAR_SCALAR                  R8, R0           =&gt; R1
+
+    LERP_BUFFER                        B4, 0.09, R18    =&gt; B4
+
+    MULTIPLY_SCALAR_SCALAR             R12, 0.59099996  =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R17, 0.814001    =&gt; R6
+
+    READ_VARIABLE                      hash_97F587B4    =&gt; R9
+
+    READ_VARIABLE                      hash_0CA0CD3F    =&gt; R10
+
+    LERP_SCALAR                        R5, R10, R9      =&gt; R0
+
+    FIRST_OF_BUFFER                    B4               =&gt; R2
+
+    ENVELOPE_FOLLOWER_SCALAR           R1, 0.0995, 0.106 =&gt; R7 [13]
+
+    MULTIPLY_BUFFER_SCALAR             B1, R6           =&gt; B1
+
+    SUBTRACT_SCALAR_SCALAR             R4, R3           =&gt; R8
+
+    READ_VARIABLE                      hash_1C158A61    =&gt; R1
+
+    READ_VARIABLE                      hash_C54BCCF9    =&gt; R3
+
+    RESCALE_SCALAR_SCALAR              R8, 0.75, 1, 0.0645, R0 =&gt; R4
+
+    READ_VARIABLE                      hash_70D4C292    =&gt; R6
+
+    LERP_SCALAR                        R2, 0.07, 10     =&gt; R9
+
+    MULTIPLY_BUFFER_SCALAR             B1, R7           =&gt; B1
+
+    READ_VARIABLE                      hash_FDC17069    =&gt; R10
+
+    BiquadCoefficients_HighShelf_1     R3, 2000.9, R9   =&gt; R0, R2, R7, R8, R11
+
+    RESCALE_SCALAR_SCALAR              R1, 0.9, 1, 0.065, 0.08 =&gt; R12
+
+    SUM_BUFFER_BUFFER                  B2, B1           =&gt; B2
+
+    LERP_SCALAR                        R5, R6, R10      =&gt; R13
+
+    LERP_SCALAR                        R4, 0.07, 10     =&gt; R14
+
+    BiquadProcess_2Pole                B2, R0, R2, R7, R8, R11 =&gt; B2 [14]
+
+    BiquadCoefficients_LowShelf_1      R13, 8000.6, R14 =&gt; R1, R3, R4, R5, R6
+
+    LERP_SCALAR                        R12, 0.07, 10    =&gt; R9
+
+    BiquadCoefficients_PeakingEQ       80, 1000.95, R9  =&gt; R0, R2, R7, R8, R10
+
+    BiquadProcess_2Pole                B2, R1, R3, R4, R5, R6 =&gt; B2 [15]
+
+    BiquadProcess_4Pole                B2, R0, R2, R7, R8, R10 =&gt; B2 [16]
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>2</OutputBuffers>
+   <RuntimeCost value="55" />
+  </Item>
+  <Item type="SynthPreset" ntOffset="895">
+   <Name>tstmed_dominator9_FEA023B7</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value1 value="700" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_2F7AF343</Name>
+     <Value1 value="0.1" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value1 value="0.04" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_F6DA7E60</Name>
+     <Value1 value="0.4" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value1 value="200" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value1 value="0.055" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_FDC17069</Name>
+     <Value1 value="200" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_97F587B4</Name>
+     <Value1 value="0.06" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_AD206324</Name>
+     <Value1 value="0.8" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>amount</Name>
+     <Value1 value="3" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_395BF008</Name>
+     <Value1 value="4" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_282E311C</Name>
+     <Value1 value="6" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_352DE0F9</Name>
+     <Value1 value="0.6" />
+     <Value2 value="0" />
+    </Item>
+   </Variables>
+  </Item>
+  <Item type="Synth" ntOffset="870">
+   <Name>tstmed_dominator9_EB7633D2</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_5B924509</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_EA0151DC</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_1C158A61</Name>
+     <Value value="0" />
+    </Item>
+    <Item>
+     <Name>hash_2F7AF343</Name>
+     <Value value="0.05" />
+    </Item>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value value="150" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value value="0.03" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value value="0.0105" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value value="700" />
+    </Item>
+    <Item>
+     <Name>hash_F6DA7E60</Name>
+     <Value value="0.4" />
+    </Item>
+    <Item>
+     <Name>hash_24672FD4</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_AD206324</Name>
+     <Value value="0.102" />
+    </Item>
+    <Item>
+     <Name>hash_967B96A1</Name>
+     <Value value="0.0225" />
+    </Item>
+    <Item>
+     <Name>hash_BDCF0129</Name>
+     <Value value="0.979" />
+    </Item>
+    <Item>
+     <Name>hash_B3DFDDE9</Name>
+     <Value value="0.5" />
+    </Item>
+    <Item>
+     <Name>hash_D0863EBE</Name>
+     <Value value="0.5" />
+    </Item>
+    <Item>
+     <Name>hash_6522CF16</Name>
+     <Value value="15" />
+    </Item>
+    <Item>
+     <Name>hash_38E7B095</Name>
+     <Value value="0.614" />
+    </Item>
+    <Item>
+     <Name>hash_51ED6232</Name>
+     <Value value="0.25" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      hash_EA0151DC    =&gt; R0
+
+    READ_VARIABLE                      hash_5B924509    =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R0, R1           =&gt; R2
+
+    READ_VARIABLE                      hash_AD206324    =&gt; R3
+
+    ENVELOPE_FOLLOWER_SCALAR           R2, 1, R3        =&gt; R1 [0]
+
+    READ_VARIABLE                      hash_B3DFDDE9    =&gt; R4
+
+    READ_VARIABLE                      hash_D0863EBE    =&gt; R2
+
+    RESCALE_SCALAR_SCALAR              R1, R4, 1, 0, 1  =&gt; R3
+
+    ENVELOPE_FOLLOWER_SCALAR           R3, R2, 0.102    =&gt; R1 [1]
+
+    READ_VARIABLE                      hash_38E7B095    =&gt; R4
+
+    READ_VARIABLE                      hash_BDCF0129    =&gt; R2
+
+    RESCALE_SCALAR_SCALAR              R1, 0, R4, 0, 1  =&gt; R5
+
+    READ_VARIABLE                      hash_967B96A1    =&gt; R4
+
+    TRIGGER_LATCH                      R0, R2           =&gt; R6 [2]
+
+    READ_VARIABLE                      hash_51ED6232    =&gt; R7
+
+    SWITCH_INDEX_SCALAR                R5, 0, R3        =&gt; R8
+
+    READ_VARIABLE                      hash_6522CF16    =&gt; R9
+
+    ENVELOPE_GEN__R_EXP_T_INTERRUPTIBLE 0, R4, 0.862, 0.6175, 0, 1, R6 =&gt; B0 [3]
+
+    READ_VARIABLE                      hash_920D2B46    =&gt; R2
+
+    ENVELOPE_FOLLOWER_SCALAR           R8, R9, 0.102    =&gt; R3 [4]
+
+    SUBTRACT_SCALAR_SCALAR             1, R7            =&gt; R5
+
+    LERP_BUFFER                        B0, 0.09, R2     =&gt; B0
+
+    MULTIPLY_SCALAR_SCALAR             R3, R5           =&gt; R0
+
+    FIRST_OF_BUFFER                    B0               =&gt; R2
+
+    READ_VARIABLE                      hash_0CA0CD3F    =&gt; R3
+
+    READ_VARIABLE                      hash_2F7AF343    =&gt; R4
+
+    SUBTRACT_SCALAR_SCALAR             R1, R0           =&gt; R5
+
+    LERP_SCALAR                        R2, 0.07, 10     =&gt; R0
+
+    READ_VARIABLE                      hash_C54BCCF9    =&gt; R1
+
+    LERP_SCALAR                        R4, 1, 20000     =&gt; R6
+
+    LERP_SCALAR                        R5, 0.0645, R3   =&gt; R7
+
+    READ_VARIABLE                      hash_1C158A61    =&gt; R8
+
+    READ_VARIABLE                      hash_F6DA7E60    =&gt; R9
+
+    BiquadCoefficients_HighShelf_1     R1, R6, R0       =&gt; R2, R3, R4, R5, R10
+
+    LERP_SCALAR                        R7, 0.07, 10     =&gt; R11
+
+    LERP_SCALAR                        R9, 1, 20000     =&gt; R12
+
+    RESCALE_SCALAR_SCALAR              R8, 0.9, 1, 0.065, 0.08 =&gt; R13
+
+    READ_INPUT_BUFFER0                                  =&gt; B1
+
+    READ_VARIABLE                      hash_70D4C292    =&gt; R14
+
+    BiquadCoefficients_PeakingEQ       R14, R12, R11    =&gt; R0, R1, R6, R7, R8
+
+    LERP_SCALAR                        R13, 0.07, 10    =&gt; R9
+
+    BiquadProcess_2Pole                B1, R2, R3, R4, R5, R10 =&gt; B1 [5]
+
+    BiquadCoefficients_PeakingEQ       80, 1000.95, R9  =&gt; R2, R3, R4, R5, R10
+
+    BiquadProcess_4Pole                B1, R0, R1, R6, R7, R8 =&gt; B1 [6]
+
+    READ_VARIABLE                      hash_24672FD4    =&gt; R0
+
+    BiquadProcess_4Pole                B1, R2, R3, R4, R5, R10 =&gt; B1 [7]
+
+    MULTIPLY_BUFFER_SCALAR             B1, R0           =&gt; B1
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>1</OutputBuffers>
+   <RuntimeCost value="22" />
+  </Item>
+  <Item type="Synth" ntOffset="966">
+   <Name>tstmed_dominator9_959DE2DC</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_3DD2C9E3</Name>
+     <Value value="20" />
+    </Item>
+    <Item>
+     <Name>hash_A5417B0C</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_ABD2A3D6</Name>
+     <Value value="10" />
+    </Item>
+    <Item>
+     <Name>hash_AAED9868</Name>
+     <Value value="55" />
+    </Item>
+    <Item>
+     <Name>hash_4E132C3B</Name>
+     <Value value="0.05" />
+    </Item>
+    <Item>
+     <Name>frequency</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_2ACC025D</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_5B924509</Name>
+     <Value value="0.7135" />
+    </Item>
+    <Item>
+     <Name>hash_24E7B0B4</Name>
+     <Value value="10" />
+    </Item>
+    <Item>
+     <Name>hash_7E8B1429</Name>
+     <Value value="0.4" />
+    </Item>
+    <Item>
+     <Name>hash_EA0151DC</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_667DE3B3</Name>
+     <Value value="0.2035" />
+    </Item>
+    <Item>
+     <Name>hash_764797A1</Name>
+     <Value value="16" />
+    </Item>
+    <Item>
+     <Name>hash_C32CC134</Name>
+     <Value value="0.6" />
+    </Item>
+    <Item>
+     <Name>hash_1DC582D6</Name>
+     <Value value="0.196" />
+    </Item>
+    <Item>
+     <Name>hash_56D36C02</Name>
+     <Value value="1.1" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      hash_5B924509    =&gt; R0
+
+    READ_VARIABLE                      hash_2ACC025D    =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R1, R0           =&gt; R2
+
+    ENVELOPE_FOLLOWER_SCALAR           R1, 5, 0.1       =&gt; R3 [0]
+
+    SUBTRACT_SCALAR_SCALAR             1, R3            =&gt; R1
+
+    ENVELOPE_FOLLOWER_SCALAR           R2, 0.509, 0.1   =&gt; R4 [1]
+
+    READ_VARIABLE                      hash_A5417B0C    =&gt; R5
+
+    MULTIPLY_SCALAR_SCALAR             R1, R4           =&gt; R2
+
+    SWITCH_LERP_SCALAR                 R5, 3, 3         =&gt; R3
+
+    READ_VARIABLE                      frequency        =&gt; R6
+
+    READ_VARIABLE                      hash_3DD2C9E3    =&gt; R7
+
+    READ_VARIABLE                      hash_4E132C3B    =&gt; R8
+
+    MULTIPLY_SCALAR_SCALAR             R7, R6           =&gt; R1
+
+    READ_VARIABLE                      hash_AAED9868    =&gt; R4
+
+    READ_VARIABLE                      hash_ABD2A3D6    =&gt; R9
+
+    SWITCH_LERP_SCALAR                 R2, R8, R3       =&gt; R10
+
+    READ_VARIABLE                      hash_24E7B0B4    =&gt; R2
+
+    RESCALE_SCALAR_SCALAR              R1, R9, R4, 1, R10 =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R7, R2           =&gt; R6
+
+    POW_SCALAR                         R3, 0.5          =&gt; R8
+
+    READ_VARIABLE                      hash_764797A1    =&gt; R10
+
+    MULTIPLY_SCALAR_SCALAR             R7, R10          =&gt; R2
+
+    OSC_RAMP_BUFFER_SCALAR             R6               =&gt; B0 [2]
+
+    LERP_SCALAR                        R8, 0.3015, 0.1435 =&gt; R11
+
+    HARD_KNEE_BUFFER                   B0, R11          =&gt; B0
+
+    ENVELOPE_FOLLOWER_SCALAR           R2, 0.01, 0.01   =&gt; R7 [3]
+
+    OSC_RAMP_BUFFER_SCALAR             R7               =&gt; B1 [4]
+
+    COPY_BUFFER                        B0               =&gt; B2
+
+    MULTIPLY_SCALAR_SCALAR             R7, 5            =&gt; R2
+
+    MULTIPLY_SCALAR_SCALAR             R7, 2.00035      =&gt; R8
+
+    MULTIPLY_BUFFER_SCALAR             B0, 2            =&gt; B0
+
+    BiquadCoefficients_BandPass        R2, 1370.9314    =&gt; R7, R10, R11, R12, R13
+
+    POW_SCALAR                         R0, 3            =&gt; R14
+
+    CONVERT_BUFFER_TO_DENORMALIZED     B1               =&gt; B1
+
+    OSC_RAMP_BUFFER_SCALAR             R8               =&gt; B3 [5]
+
+    MODULO_BUFFER                      B0, 1            =&gt; B0
+
+    BiquadProcess_2Pole                B1, R7, R10, R11, R12, R13 =&gt; B1 [6]
+
+    CONVERT_BUFFER_TO_DENORMALIZED     B3               =&gt; B3
+
+    ENVELOPE_FOLLOWER_SCALAR           R14, 10, 0.1     =&gt; R2 [7]
+
+    MULTIPLY_BUFFER_SCALAR             B3, 0.8215       =&gt; B3
+
+    MULTIPLY_BUFFER_SCALAR             B1, 3.121001     =&gt; B1
+
+    SUBTRACT_SCALAR_SCALAR             1, R2            =&gt; R7
+
+    NOISE                                               =&gt; B4
+
+    COSINE_BUFFER                      B0               =&gt; B0
+
+    MULTIPLY_BUFFER_SCALAR             B0, R7           =&gt; B0
+
+    SUM_BUFFER_BUFFER                  B1, B3           =&gt; B1
+
+    OSC_RAMP_BUFFER_SCALAR             R1               =&gt; B5 [8]
+
+    READ_VARIABLE                      hash_C32CC134    =&gt; R2
+
+    BiquadProcess_2Pole                B4, 0.089711264, 0, -0.089711264, -0.19906917, 0.8205775 =&gt; B4 [9]
+
+    READ_VARIABLE                      hash_1DC582D6    =&gt; R8
+
+    COSINE_BUFFER                      B2               =&gt; B2
+
+    MULTIPLY_BUFFER_SCALAR             B4, R2           =&gt; B4
+
+    MULTIPLY_BUFFER_SCALAR             B2, 0.493        =&gt; B2
+
+    MULTIPLY_BUFFER_SCALAR             B1, R8           =&gt; B1
+
+    MULTIPLY_SCALAR_SCALAR             R6, 5            =&gt; R7
+
+    SINE_BUFFER                        B5               =&gt; B5
+
+    SOFT_CLIP_BUFFER_SCALAR            B0, 1            =&gt; B0
+
+    MULTIPLY_SCALAR_SCALAR             R1, 2            =&gt; R2
+
+    BiquadCoefficients_BandPass        R7, 6200.69      =&gt; R6, R8, R10, R11, R12
+
+    RESCALE_SCALAR_SCALAR              R1, R9, R4, 0, 1 =&gt; R13
+
+    SUM_BUFFER_BUFFER                  B2, B0           =&gt; B2
+
+    SUM_BUFFER_BUFFER                  B4, B1           =&gt; B4
+
+    CONVERT_BUFFER_TO_NORMALIZED       B5               =&gt; B5
+
+    POW_SCALAR                         R13, 3           =&gt; R1
+
+    BiquadProcess_2Pole                B2, R6, R8, R10, R11, R12 =&gt; B2 [10]
+
+    COPY_BUFFER                        B4               =&gt; B6
+
+    ENVELOPE_FOLLOWER_SCALAR           R14, 0.05, 0.1   =&gt; R4 [11]
+
+    COPY_BUFFER                        B5               =&gt; B0
+
+    NOISE                                               =&gt; B7
+
+    OSC_RAMP_BUFFER_SCALAR             R2               =&gt; B1 [12]
+
+    SINE_BUFFER                        B1               =&gt; B1
+
+    MULTIPLY_BUFFER_BUFFER             B7, B5           =&gt; B7
+
+    MULTIPLY_BUFFER_SCALAR             B2, R4           =&gt; B2
+
+    ABS_BUFFER                         B6               =&gt; B6
+
+    LERP_SCALAR                        R1, 0, 0.2205    =&gt; R6
+
+    POW_BUFFER                         B6, 0.511        =&gt; B6
+
+    LERP_SCALAR                        R6, 0.07, 10     =&gt; R1
+
+    COPY_BUFFER                        B2               =&gt; B8
+
+    MULTIPLY_BUFFER_BUFFER             B1, B0           =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B7, 0.151        =&gt; B7
+
+    SUM_SCALAR_SCALAR                  R2, 50           =&gt; R4
+
+    SIGN_BUFFER                        B4               =&gt; B4
+
+    BiquadCoefficients_PeakingEQ       1341.9307, 860.95703, R1 =&gt; R2, R6, R7, R8, R9
+
+    MULTIPLY_BUFFER_BUFFER             B6, B4           =&gt; B6
+
+    SUM_BUFFER_BUFFER                  B1, B7           =&gt; B1
+
+    BiquadCoefficients_BandPass        R4, 1284.9358    =&gt; R10, R11, R12, R13, R14
+
+    READ_VARIABLE                      hash_56D36C02    =&gt; R15
+
+    SMALL_DELAY_FRAC_FEEDBACK          B2, 3.830502, 0.9355 =&gt; B2 [13]
+
+    READ_VARIABLE                      hash_667DE3B3    =&gt; R16
+
+    RESCALE_SCALAR_SCALAR              R15, 0, 0.1375, 0.303, 1 =&gt; R1
+
+    BiquadProcess_4Pole                B1, R10, R11, R12, R13, R14 =&gt; B1 [14]
+
+    BiquadProcess_4Pole                B6, R2, R6, R7, R8, R9 =&gt; B6 [15]
+
+    MULTIPLY_BUFFER_SCALAR             B2, 0.742        =&gt; B2
+
+    LERP_SCALAR                        R16, 1, 20000    =&gt; R4
+
+    BiquadCoefficients_BandPass        5161.2017, R4    =&gt; R2, R6, R7, R8, R9
+
+    MULTIPLY_BUFFER_SCALAR             B6, R1           =&gt; B6
+
+    SWITCH_LERP_SCALAR                 R5, 1.5, 2.5     =&gt; R10
+
+    READ_VARIABLE                      hash_7E8B1429    =&gt; R11
+
+    MULTIPLY_BUFFER_SCALAR             B1, R3           =&gt; B1
+
+    READ_VARIABLE                      hash_EA0151DC    =&gt; R12
+
+    SUBTRACT_BUFFER_BUFFER             B8, B2           =&gt; B8
+
+    RESCALE_SCALAR_SCALAR              R0, 0, 0.1, 0, 1 =&gt; R1
+
+    BiquadProcess_4Pole                B6, R2, R6, R7, R8, R9 =&gt; B6 [16]
+
+    MULTIPLY_BUFFER_SCALAR             B1, R10          =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B8, R11          =&gt; B8
+
+    LERP_SCALAR                        R5, 0.4905, 1    =&gt; R3
+
+    ENVELOPE_FOLLOWER_SCALAR           R12, 0.03, 0.024 =&gt; R4 [17]
+
+    FILL_BUFFER                        R1               =&gt; B0
+
+    MULTIPLY_BUFFER_SCALAR             B1, 0.982859     =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B6, R3           =&gt; B6
+
+    MULTIPLY_BUFFER_SCALAR             B8, R4           =&gt; B8
+
+    ENVELOPE_FOLLOWER_BUFFER           B0, 0.1, 0.1     =&gt; B0 [18]
+
+    MULTIPLY_BUFFER_SCALAR             B6, R4           =&gt; B6
+
+    SUM_BUFFER_BUFFER                  B8, B1           =&gt; B8
+
+    MULTIPLY_BUFFER_SCALAR             B8, 0.2575       =&gt; B8
+
+    MULTIPLY_BUFFER_BUFFER             B6, B0           =&gt; B6
+
+    MULTIPLY_BUFFER_SCALAR             B6, 0.1735       =&gt; B6
+
+    SOFT_CLIP_BUFFER_SCALAR            B8, 1            =&gt; B8
+
+    SUM_BUFFER_BUFFER                  B8, B6           =&gt; B8
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>8</OutputBuffers>
+   <RuntimeCost value="92" />
+  </Item>
+  <Item type="Synth" ntOffset="999">
+   <Name>tstmed_dominator9_E1B4337B</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>frequency</Name>
+     <Value value="2.030499" />
+    </Item>
+    <Item>
+     <Name>hash_EC6C65CA</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_FCAF866C</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_2AEF62EB</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_890274C4</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_F6AA8249</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_075F0F63</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_1C0E4D1C</Name>
+     <Value value="0.248" />
+    </Item>
+    <Item>
+     <Name>hash_7C74F9A9</Name>
+     <Value value="0.094" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      frequency        =&gt; R0
+
+    READ_VARIABLE                      hash_EC6C65CA    =&gt; R1
+
+    ENVELOPE_FOLLOWER_SCALAR           R0, 0.1785, 0.37 =&gt; R2 [0]
+
+    READ_VARIABLE                      hash_FCAF866C    =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R3, R2           =&gt; R4
+
+    READ_VARIABLE                      hash_2AEF62EB    =&gt; R5
+
+    MULTIPLY_SCALAR_SCALAR             R1, R2           =&gt; R6
+
+    MULTIPLY_SCALAR_SCALAR             R4, 5150         =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R5, R2           =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R6, 5270.002     =&gt; R7
+
+    OSC_RAMP_BUFFER_SCALAR             R1               =&gt; B0 [1]
+
+    OSC_RAMP_BUFFER_SCALAR             R7               =&gt; B1 [2]
+
+    NOISE                                               =&gt; B2
+
+    MULTIPLY_SCALAR_SCALAR             R3, 5159.9985    =&gt; R4
+
+    OSC_RAMP_BUFFER_SCALAR             R4               =&gt; B3 [3]
+
+    MULTIPLY_BUFFER_SCALAR             B2, 0.2295       =&gt; B2
+
+    RESCALE_SCALAR_SCALAR              R0, 0, 1.25, 0, 1 =&gt; R1
+
+    SINE_BUFFER                        B1               =&gt; B1
+
+    SINE_BUFFER                        B0               =&gt; B0
+
+    MULTIPLY_BUFFER_SCALAR             B1, 0.196        =&gt; B1
+
+    COPY_BUFFER                        B2               =&gt; B4
+
+    MULTIPLY_BUFFER_SCALAR             B0, 0.1135       =&gt; B0
+
+    SINE_BUFFER                        B3               =&gt; B3
+
+    POW_SCALAR                         R1, 4            =&gt; R0
+
+    SUM_BUFFER_BUFFER                  B1, B0           =&gt; B1
+
+    READ_VARIABLE                      hash_F6AA8249    =&gt; R1
+
+    MULTIPLY_BUFFER_SCALAR             B3, 0.082        =&gt; B3
+
+    READ_VARIABLE                      hash_890274C4    =&gt; R3
+
+    SMALL_DELAY_FRAC_FEEDBACK          B2, 3.027997, 0.946 =&gt; B2 [4]
+
+    SUBTRACT_SCALAR_SCALAR             1, R0            =&gt; R4
+
+    SUM_BUFFER_BUFFER                  B1, B3           =&gt; B1
+
+    MULTIPLY_SCALAR_SCALAR             R3, R2           =&gt; R0
+
+    LERP_SCALAR                        R4, 0.1095, 1    =&gt; R5
+
+    MULTIPLY_SCALAR_SCALAR             R1, R2           =&gt; R6
+
+    READ_VARIABLE                      hash_1C0E4D1C    =&gt; R7
+
+    READ_VARIABLE                      hash_075F0F63    =&gt; R8
+
+    MULTIPLY_BUFFER_SCALAR             B2, 0.3465       =&gt; B2
+
+    MULTIPLY_SCALAR_SCALAR             R0, 250          =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R6, 3300.0002    =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R8, R2           =&gt; R4
+
+    LERP_SCALAR                        R7, 0.07, 10     =&gt; R9
+
+    SUBTRACT_BUFFER_BUFFER             B4, B2           =&gt; B4
+
+    MULTIPLY_BUFFER_SCALAR             B1, R5           =&gt; B1
+
+    READ_VARIABLE                      hash_7C74F9A9    =&gt; R10
+
+    MULTIPLY_SCALAR_SCALAR             R4, 4902.001     =&gt; R0
+
+    LERP_SCALAR                        R10, 0.07, 10    =&gt; R2
+
+    OSC_RAMP_BUFFER_SCALAR             R1               =&gt; B0 [5]
+
+    BiquadCoefficients_HighPass_2      R3, R9           =&gt; R5, R6, R7, R8, R11
+
+    SUM_BUFFER_BUFFER                  B1, B4           =&gt; B1
+
+    SQUARE_BUFFER                      B0               =&gt; B0
+
+    BiquadCoefficients_LowPass_1       R0, R2           =&gt; R1, R3, R4, R9, R10
+
+    BiquadProcess_4Pole                B1, R5, R6, R7, R8, R11 =&gt; B1 [6]
+
+    BiquadProcess_2Pole                B0, 0.01641643, 0, -0.01641643, -1.9661964, 0.96716714 =&gt; B0 [7]
+
+    BiquadProcess_2Pole                B1, R1, R3, R4, R9, R10 =&gt; B1 [8]
+
+    MULTIPLY_BUFFER_SCALAR             B0, 0.0201       =&gt; B0
+
+    MULTIPLY_BUFFER_SCALAR             B1, 0.739        =&gt; B1
+
+    SUM_BUFFER_BUFFER                  B1, B0           =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B1, 3            =&gt; B1
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>1</OutputBuffers>
+   <RuntimeCost value="40" />
+  </Item>
+  <Item type="Synth" ntOffset="1369">
+   <Name>tstmed_niobe_6F3AFB4E</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_5B924509</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_EA0151DC</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_1C158A61</Name>
+     <Value value="0" />
+    </Item>
+    <Item>
+     <Name>hash_2F7AF343</Name>
+     <Value value="0.05" />
+    </Item>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value value="150" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value value="0.03" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value value="0.0105" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value value="700" />
+    </Item>
+    <Item>
+     <Name>hash_F6DA7E60</Name>
+     <Value value="0.4" />
+    </Item>
+    <Item>
+     <Name>hash_24672FD4</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_AD206324</Name>
+     <Value value="0.102" />
+    </Item>
+    <Item>
+     <Name>hash_967B96A1</Name>
+     <Value value="0.0225" />
+    </Item>
+    <Item>
+     <Name>hash_BDCF0129</Name>
+     <Value value="0.979" />
+    </Item>
+    <Item>
+     <Name>hash_B3DFDDE9</Name>
+     <Value value="0.5" />
+    </Item>
+    <Item>
+     <Name>hash_D0863EBE</Name>
+     <Value value="0.5" />
+    </Item>
+    <Item>
+     <Name>hash_6522CF16</Name>
+     <Value value="15" />
+    </Item>
+    <Item>
+     <Name>hash_38E7B095</Name>
+     <Value value="0.614" />
+    </Item>
+    <Item>
+     <Name>hash_51ED6232</Name>
+     <Value value="0.25" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      hash_EA0151DC    =&gt; R0
+
+    READ_VARIABLE                      hash_5B924509    =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R0, R1           =&gt; R2
+
+    READ_VARIABLE                      hash_AD206324    =&gt; R3
+
+    ENVELOPE_FOLLOWER_SCALAR           R2, 1, R3        =&gt; R1 [0]
+
+    READ_VARIABLE                      hash_B3DFDDE9    =&gt; R4
+
+    READ_VARIABLE                      hash_D0863EBE    =&gt; R2
+
+    RESCALE_SCALAR_SCALAR              R1, R4, 1, 0, 1  =&gt; R3
+
+    ENVELOPE_FOLLOWER_SCALAR           R3, R2, 0.102    =&gt; R1 [1]
+
+    READ_VARIABLE                      hash_38E7B095    =&gt; R4
+
+    READ_VARIABLE                      hash_BDCF0129    =&gt; R2
+
+    RESCALE_SCALAR_SCALAR              R1, 0, R4, 0, 1  =&gt; R5
+
+    READ_VARIABLE                      hash_967B96A1    =&gt; R4
+
+    TRIGGER_LATCH                      R0, R2           =&gt; R6 [2]
+
+    READ_VARIABLE                      hash_51ED6232    =&gt; R7
+
+    SWITCH_INDEX_SCALAR                R5, 0, R3        =&gt; R8
+
+    READ_VARIABLE                      hash_6522CF16    =&gt; R9
+
+    ENVELOPE_GEN__R_EXP_T_INTERRUPTIBLE 0, R4, 0.862, 0.6175, 0, 1, R6 =&gt; B0 [3]
+
+    READ_VARIABLE                      hash_920D2B46    =&gt; R2
+
+    ENVELOPE_FOLLOWER_SCALAR           R8, R9, 0.102    =&gt; R3 [4]
+
+    SUBTRACT_SCALAR_SCALAR             1, R7            =&gt; R5
+
+    LERP_BUFFER                        B0, 0.09, R2     =&gt; B0
+
+    MULTIPLY_SCALAR_SCALAR             R3, R5           =&gt; R0
+
+    FIRST_OF_BUFFER                    B0               =&gt; R2
+
+    READ_VARIABLE                      hash_0CA0CD3F    =&gt; R3
+
+    READ_VARIABLE                      hash_2F7AF343    =&gt; R4
+
+    SUBTRACT_SCALAR_SCALAR             R1, R0           =&gt; R5
+
+    LERP_SCALAR                        R2, 0.07, 10     =&gt; R0
+
+    READ_VARIABLE                      hash_C54BCCF9    =&gt; R1
+
+    LERP_SCALAR                        R4, 1, 20000     =&gt; R6
+
+    LERP_SCALAR                        R5, 0.0645, R3   =&gt; R7
+
+    READ_VARIABLE                      hash_1C158A61    =&gt; R8
+
+    READ_VARIABLE                      hash_F6DA7E60    =&gt; R9
+
+    BiquadCoefficients_HighShelf_1     R1, R6, R0       =&gt; R2, R3, R4, R5, R10
+
+    LERP_SCALAR                        R7, 0.07, 10     =&gt; R11
+
+    LERP_SCALAR                        R9, 1, 20000     =&gt; R12
+
+    RESCALE_SCALAR_SCALAR              R8, 0.9, 1, 0.065, 0.08 =&gt; R13
+
+    READ_INPUT_BUFFER0                                  =&gt; B1
+
+    READ_VARIABLE                      hash_70D4C292    =&gt; R14
+
+    BiquadCoefficients_LowShelf_1      R14, R12, R11    =&gt; R0, R1, R6, R7, R8
+
+    LERP_SCALAR                        R13, 0.07, 10    =&gt; R9
+
+    BiquadProcess_2Pole                B1, R2, R3, R4, R5, R10 =&gt; B1 [5]
+
+    BiquadCoefficients_PeakingEQ       80, 1000.95, R9  =&gt; R2, R3, R4, R5, R10
+
+    BiquadProcess_2Pole                B1, R0, R1, R6, R7, R8 =&gt; B1 [6]
+
+    READ_VARIABLE                      hash_24672FD4    =&gt; R0
+
+    BiquadProcess_4Pole                B1, R2, R3, R4, R5, R10 =&gt; B1 [7]
+
+    MULTIPLY_BUFFER_SCALAR             B1, R0           =&gt; B1
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>1</OutputBuffers>
+   <RuntimeCost value="22" />
+  </Item>
+  <Item type="SynthPreset" ntOffset="1389">
+   <Name>tstmed_niobe_2202C3E7</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value1 value="700" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_2F7AF343</Name>
+     <Value1 value="0.1" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value1 value="0.05" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value1 value="700" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_F6DA7E60</Name>
+     <Value1 value="0.4" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value1 value="0.035" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_AD206324</Name>
+     <Value1 value="0.7" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_967B96A1</Name>
+     <Value1 value="0.01" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_BDCF0129</Name>
+     <Value1 value="0.4" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_B3DFDDE9</Name>
+     <Value1 value="0.5" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_38E7B095</Name>
+     <Value1 value="0.65" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_D0863EBE</Name>
+     <Value1 value="0.25" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_6522CF16</Name>
+     <Value1 value="15" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_51ED6232</Name>
+     <Value1 value="0.5" />
+     <Value2 value="0" />
+    </Item>
+   </Variables>
+  </Item>
+  <Item type="Synth" ntOffset="1452">
+   <Name>tstmed_niobe_67352A61</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_5B924509</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_EA0151DC</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_1C158A61</Name>
+     <Value value="0" />
+    </Item>
+    <Item>
+     <Name>hash_2F7AF343</Name>
+     <Value value="0.05" />
+    </Item>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value value="150" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value value="0.03" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value value="0.0105" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value value="700" />
+    </Item>
+    <Item>
+     <Name>hash_F6DA7E60</Name>
+     <Value value="0.4" />
+    </Item>
+    <Item>
+     <Name>hash_24672FD4</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_AD206324</Name>
+     <Value value="0.102" />
+    </Item>
+    <Item>
+     <Name>hash_967B96A1</Name>
+     <Value value="0.0225" />
+    </Item>
+    <Item>
+     <Name>hash_BDCF0129</Name>
+     <Value value="0.979" />
+    </Item>
+    <Item>
+     <Name>hash_B3DFDDE9</Name>
+     <Value value="0.5" />
+    </Item>
+    <Item>
+     <Name>hash_D0863EBE</Name>
+     <Value value="0.5" />
+    </Item>
+    <Item>
+     <Name>hash_6522CF16</Name>
+     <Value value="15" />
+    </Item>
+    <Item>
+     <Name>hash_38E7B095</Name>
+     <Value value="0.614" />
+    </Item>
+    <Item>
+     <Name>hash_51ED6232</Name>
+     <Value value="0.25" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      hash_EA0151DC    =&gt; R0
+
+    READ_VARIABLE                      hash_5B924509    =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R0, R1           =&gt; R2
+
+    READ_VARIABLE                      hash_AD206324    =&gt; R3
+
+    ENVELOPE_FOLLOWER_SCALAR           R2, 1, R3        =&gt; R1 [0]
+
+    READ_VARIABLE                      hash_B3DFDDE9    =&gt; R4
+
+    READ_VARIABLE                      hash_D0863EBE    =&gt; R2
+
+    RESCALE_SCALAR_SCALAR              R1, R4, 1, 0, 1  =&gt; R3
+
+    ENVELOPE_FOLLOWER_SCALAR           R3, R2, 0.102    =&gt; R1 [1]
+
+    READ_VARIABLE                      hash_38E7B095    =&gt; R4
+
+    READ_VARIABLE                      hash_BDCF0129    =&gt; R2
+
+    RESCALE_SCALAR_SCALAR              R1, 0, R4, 0, 1  =&gt; R5
+
+    READ_VARIABLE                      hash_967B96A1    =&gt; R4
+
+    TRIGGER_LATCH                      R0, R2           =&gt; R6 [2]
+
+    READ_VARIABLE                      hash_51ED6232    =&gt; R7
+
+    SWITCH_INDEX_SCALAR                R5, 0, R3        =&gt; R8
+
+    READ_VARIABLE                      hash_6522CF16    =&gt; R9
+
+    ENVELOPE_GEN__R_EXP_T_INTERRUPTIBLE 0, R4, 0.862, 0.6175, 0, 1, R6 =&gt; B0 [3]
+
+    READ_VARIABLE                      hash_920D2B46    =&gt; R2
+
+    ENVELOPE_FOLLOWER_SCALAR           R8, R9, 0.102    =&gt; R3 [4]
+
+    SUBTRACT_SCALAR_SCALAR             1, R7            =&gt; R5
+
+    LERP_BUFFER                        B0, 0.09, R2     =&gt; B0
+
+    MULTIPLY_SCALAR_SCALAR             R3, R5           =&gt; R0
+
+    FIRST_OF_BUFFER                    B0               =&gt; R2
+
+    READ_VARIABLE                      hash_0CA0CD3F    =&gt; R3
+
+    READ_VARIABLE                      hash_2F7AF343    =&gt; R4
+
+    SUBTRACT_SCALAR_SCALAR             R1, R0           =&gt; R5
+
+    LERP_SCALAR                        R2, 0.07, 10     =&gt; R0
+
+    READ_VARIABLE                      hash_C54BCCF9    =&gt; R1
+
+    LERP_SCALAR                        R4, 1, 20000     =&gt; R6
+
+    LERP_SCALAR                        R5, 0.0645, R3   =&gt; R7
+
+    READ_VARIABLE                      hash_1C158A61    =&gt; R8
+
+    READ_VARIABLE                      hash_F6DA7E60    =&gt; R9
+
+    BiquadCoefficients_HighShelf_1     R1, R6, R0       =&gt; R2, R3, R4, R5, R10
+
+    LERP_SCALAR                        R7, 0.07, 10     =&gt; R11
+
+    LERP_SCALAR                        R9, 1, 20000     =&gt; R12
+
+    RESCALE_SCALAR_SCALAR              R8, 0.9, 1, 0.065, 0.08 =&gt; R13
+
+    READ_INPUT_BUFFER0                                  =&gt; B1
+
+    READ_VARIABLE                      hash_70D4C292    =&gt; R14
+
+    BiquadCoefficients_LowShelf_1      R14, R12, R11    =&gt; R0, R1, R6, R7, R8
+
+    LERP_SCALAR                        R13, 0.07, 10    =&gt; R9
+
+    BiquadProcess_2Pole                B1, R2, R3, R4, R5, R10 =&gt; B1 [5]
+
+    BiquadCoefficients_PeakingEQ       80, 1000.95, R9  =&gt; R2, R3, R4, R5, R10
+
+    BiquadProcess_2Pole                B1, R0, R1, R6, R7, R8 =&gt; B1 [6]
+
+    READ_VARIABLE                      hash_24672FD4    =&gt; R0
+
+    BiquadProcess_4Pole                B1, R2, R3, R4, R5, R10 =&gt; B1 [7]
+
+    MULTIPLY_BUFFER_SCALAR             B1, R0           =&gt; B1
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>1</OutputBuffers>
+   <RuntimeCost value="22" />
+  </Item>
+  <Item type="SynthPreset" ntOffset="1473">
+   <Name>tstmed_niobe_1F673828</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value1 value="800" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_2F7AF343</Name>
+     <Value1 value="0.1" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value1 value="0.05" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value1 value="250" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_F6DA7E60</Name>
+     <Value1 value="0.4" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value1 value="0.05" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_AD206324</Name>
+     <Value1 value="0.7" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_967B96A1</Name>
+     <Value1 value="0.01" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_BDCF0129</Name>
+     <Value1 value="0.4" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_B3DFDDE9</Name>
+     <Value1 value="0.5" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_38E7B095</Name>
+     <Value1 value="0.65" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_D0863EBE</Name>
+     <Value1 value="0.15" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_6522CF16</Name>
+     <Value1 value="15" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_51ED6232</Name>
+     <Value1 value="0.3" />
+     <Value2 value="0" />
+    </Item>
+   </Variables>
+  </Item>
+  <Item type="Synth" ntOffset="1431">
+   <Name>tstmed_niobe_E8813E96</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>frequency</Name>
+     <Value value="2.030499" />
+    </Item>
+    <Item>
+     <Name>hash_EC6C65CA</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_FCAF866C</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_2AEF62EB</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_890274C4</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_F6AA8249</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_075F0F63</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_1C0E4D1C</Name>
+     <Value value="0.248" />
+    </Item>
+    <Item>
+     <Name>hash_7C74F9A9</Name>
+     <Value value="0.094" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      frequency        =&gt; R0
+
+    READ_VARIABLE                      hash_EC6C65CA    =&gt; R1
+
+    ENVELOPE_FOLLOWER_SCALAR           R0, 0.1785, 0.37 =&gt; R2 [0]
+
+    READ_VARIABLE                      hash_FCAF866C    =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R3, R2           =&gt; R4
+
+    READ_VARIABLE                      hash_2AEF62EB    =&gt; R5
+
+    MULTIPLY_SCALAR_SCALAR             R1, R2           =&gt; R6
+
+    MULTIPLY_SCALAR_SCALAR             R4, 5150         =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R5, R2           =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R6, 5270.002     =&gt; R7
+
+    OSC_RAMP_BUFFER_SCALAR             R1               =&gt; B0 [1]
+
+    OSC_RAMP_BUFFER_SCALAR             R7               =&gt; B1 [2]
+
+    NOISE                                               =&gt; B2
+
+    MULTIPLY_SCALAR_SCALAR             R3, 5159.9985    =&gt; R4
+
+    OSC_RAMP_BUFFER_SCALAR             R4               =&gt; B3 [3]
+
+    MULTIPLY_BUFFER_SCALAR             B2, 0.2295       =&gt; B2
+
+    RESCALE_SCALAR_SCALAR              R0, 0, 1.25, 0, 1 =&gt; R1
+
+    SINE_BUFFER                        B1               =&gt; B1
+
+    SINE_BUFFER                        B0               =&gt; B0
+
+    MULTIPLY_BUFFER_SCALAR             B1, 0.196        =&gt; B1
+
+    COPY_BUFFER                        B2               =&gt; B4
+
+    MULTIPLY_BUFFER_SCALAR             B0, 0.1135       =&gt; B0
+
+    SINE_BUFFER                        B3               =&gt; B3
+
+    POW_SCALAR                         R1, 4            =&gt; R0
+
+    SUM_BUFFER_BUFFER                  B1, B0           =&gt; B1
+
+    READ_VARIABLE                      hash_F6AA8249    =&gt; R1
+
+    MULTIPLY_BUFFER_SCALAR             B3, 0.082        =&gt; B3
+
+    READ_VARIABLE                      hash_890274C4    =&gt; R3
+
+    SMALL_DELAY_FRAC_FEEDBACK          B2, 3.027997, 0.946 =&gt; B2 [4]
+
+    SUBTRACT_SCALAR_SCALAR             1, R0            =&gt; R4
+
+    SUM_BUFFER_BUFFER                  B1, B3           =&gt; B1
+
+    MULTIPLY_SCALAR_SCALAR             R3, R2           =&gt; R0
+
+    LERP_SCALAR                        R4, 0.1095, 1    =&gt; R5
+
+    MULTIPLY_SCALAR_SCALAR             R1, R2           =&gt; R6
+
+    READ_VARIABLE                      hash_1C0E4D1C    =&gt; R7
+
+    READ_VARIABLE                      hash_075F0F63    =&gt; R8
+
+    MULTIPLY_BUFFER_SCALAR             B2, 0.3465       =&gt; B2
+
+    MULTIPLY_SCALAR_SCALAR             R0, 250          =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R6, 3300.0002    =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R8, R2           =&gt; R4
+
+    LERP_SCALAR                        R7, 0.07, 10     =&gt; R9
+
+    SUBTRACT_BUFFER_BUFFER             B4, B2           =&gt; B4
+
+    MULTIPLY_BUFFER_SCALAR             B1, R5           =&gt; B1
+
+    READ_VARIABLE                      hash_7C74F9A9    =&gt; R10
+
+    MULTIPLY_SCALAR_SCALAR             R4, 4902.001     =&gt; R0
+
+    LERP_SCALAR                        R10, 0.07, 10    =&gt; R2
+
+    OSC_RAMP_BUFFER_SCALAR             R1               =&gt; B0 [5]
+
+    BiquadCoefficients_HighPass_2      R3, R9           =&gt; R5, R6, R7, R8, R11
+
+    SUM_BUFFER_BUFFER                  B1, B4           =&gt; B1
+
+    SQUARE_BUFFER                      B0               =&gt; B0
+
+    BiquadCoefficients_LowPass_1       R0, R2           =&gt; R1, R3, R4, R9, R10
+
+    BiquadProcess_4Pole                B1, R5, R6, R7, R8, R11 =&gt; B1 [6]
+
+    BiquadProcess_2Pole                B0, 0.01641643, 0, -0.01641643, -1.9661964, 0.96716714 =&gt; B0 [7]
+
+    BiquadProcess_2Pole                B1, R1, R3, R4, R9, R10 =&gt; B1 [8]
+
+    MULTIPLY_BUFFER_SCALAR             B0, 0.0201       =&gt; B0
+
+    MULTIPLY_BUFFER_SCALAR             B1, 0.739        =&gt; B1
+
+    SUM_BUFFER_BUFFER                  B1, B0           =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B1, 3            =&gt; B1
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>1</OutputBuffers>
+   <RuntimeCost value="40" />
+  </Item>
+  <Item type="Synth" ntOffset="1416">
+   <Name>tstmed_niobe_C2D73539</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_3DD2C9E3</Name>
+     <Value value="20" />
+    </Item>
+    <Item>
+     <Name>hash_893FF500</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_ABD2A3D6</Name>
+     <Value value="10" />
+    </Item>
+    <Item>
+     <Name>hash_AAED9868</Name>
+     <Value value="55" />
+    </Item>
+    <Item>
+     <Name>hash_4E132C3B</Name>
+     <Value value="0.05" />
+    </Item>
+    <Item>
+     <Name>hash_52E84522</Name>
+     <Value value="1.5" />
+    </Item>
+    <Item>
+     <Name>hash_8115C581</Name>
+     <Value value="2.5" />
+    </Item>
+    <Item>
+     <Name>frequency</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_2ACC025D</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_18B20B91</Name>
+     <Value value="0.4395" />
+    </Item>
+    <Item>
+     <Name>hash_5B924509</Name>
+     <Value value="0.3325" />
+    </Item>
+    <Item>
+     <Name>hash_E07986E5</Name>
+     <Value value="0.4395" />
+    </Item>
+    <Item>
+     <Name>hash_24E7B0B4</Name>
+     <Value value="10" />
+    </Item>
+    <Item>
+     <Name>hash_39B29F61</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_EA0151DC</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_D250E3B7</Name>
+     <Value value="50" />
+    </Item>
+    <Item>
+     <Name>hash_15857327</Name>
+     <Value value="50" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      hash_24E7B0B4    =&gt; R0
+
+    READ_VARIABLE                      hash_3DD2C9E3    =&gt; R1
+
+    READ_VARIABLE                      hash_5B924509    =&gt; R2
+
+    MULTIPLY_SCALAR_SCALAR             R1, R0           =&gt; R3
+
+    POW_SCALAR                         R2, 3            =&gt; R4
+
+    OSC_RAMP_BUFFER_SCALAR             R3               =&gt; B0 [0]
+
+    READ_VARIABLE                      hash_D250E3B7    =&gt; R0
+
+    ENVELOPE_FOLLOWER_SCALAR           R4, 0.05, 0.1    =&gt; R5 [1]
+
+    READ_VARIABLE                      hash_15857327    =&gt; R6
+
+    LERP_SCALAR                        R5, R0, R6       =&gt; R7
+
+    HARD_KNEE_BUFFER                   B0, 0.3065       =&gt; B0
+
+    COPY_BUFFER                        B0               =&gt; B1, B2
+
+    OSC_RAMP_BUFFER_SCALAR             R7               =&gt; B3 [2]
+
+    SINE_BUFFER                        B3               =&gt; B3
+
+    MULTIPLY_BUFFER_SCALAR             B1, 2            =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B0, 12           =&gt; B0
+
+    MODULO_BUFFER                      B0, 1            =&gt; B0
+
+    MODULO_BUFFER                      B1, 1            =&gt; B1
+
+    CONVERT_BUFFER_TO_NORMALIZED       B3               =&gt; B3
+
+    ENVELOPE_FOLLOWER_SCALAR           R4, 10, 0.1      =&gt; R0 [3]
+
+    COSINE_BUFFER                      B0               =&gt; B0
+
+    COPY_BUFFER                        B3               =&gt; B4
+
+    READ_VARIABLE                      frequency        =&gt; R6
+
+    COSINE_BUFFER                      B1               =&gt; B1
+
+    COSINE_BUFFER                      B2               =&gt; B2
+
+    LERP_SCALAR                        R5, 0, 0.4915    =&gt; R4
+
+    SUBTRACT_SCALAR_SCALAR             1, R0            =&gt; R7
+
+    MULTIPLY_SCALAR_SCALAR             R1, R6           =&gt; R8
+
+    MULTIPLY_BUFFER_BUFFER             B0, B3           =&gt; B0
+
+    MULTIPLY_BUFFER_BUFFER             B1, B4           =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B1, R7           =&gt; B1
+
+    OSC_RAMP_BUFFER_SCALAR             R8               =&gt; B3 [4]
+
+    MULTIPLY_BUFFER_SCALAR             B0, R4           =&gt; B0
+
+    MULTIPLY_BUFFER_SCALAR             B2, 0.493        =&gt; B2
+
+    MULTIPLY_BUFFER_SCALAR             B0, 0.2005       =&gt; B0
+
+    SINE_BUFFER                        B3               =&gt; B3
+
+    SUM_BUFFER_BUFFER                  B2, B1           =&gt; B2
+
+    MULTIPLY_SCALAR_SCALAR             R3, 5            =&gt; R0
+
+    READ_VARIABLE                      hash_2ACC025D    =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R8, 2            =&gt; R3
+
+    BiquadCoefficients_BandPass        R0, 6200.69      =&gt; R4, R6, R7, R9, R10
+
+    CONVERT_BUFFER_TO_NORMALIZED       B3               =&gt; B3
+
+    SUM_BUFFER_BUFFER                  B2, B0           =&gt; B2
+
+    COPY_BUFFER                        B3               =&gt; B0
+
+    OSC_RAMP_BUFFER_SCALAR             R3               =&gt; B1 [5]
+
+    MULTIPLY_SCALAR_SCALAR             R1, R2           =&gt; R0
+
+    BiquadProcess_2Pole                B2, R4, R6, R7, R9, R10 =&gt; B2 [6]
+
+    ENVELOPE_FOLLOWER_SCALAR           R1, 5, 0.1       =&gt; R11 [7]
+
+    NOISE                                               =&gt; B5
+
+    SUBTRACT_SCALAR_SCALAR             1, R11           =&gt; R1
+
+    MULTIPLY_BUFFER_SCALAR             B2, R5           =&gt; B2
+
+    MULTIPLY_BUFFER_BUFFER             B5, B3           =&gt; B5
+
+    SINE_BUFFER                        B1               =&gt; B1
+
+    READ_VARIABLE                      hash_18B20B91    =&gt; R2
+
+    READ_VARIABLE                      hash_E07986E5    =&gt; R4
+
+    READ_VARIABLE                      hash_893FF500    =&gt; R6
+
+    ENVELOPE_FOLLOWER_SCALAR           R0, 0.509, 0.1   =&gt; R7 [8]
+
+    SUM_SCALAR_SCALAR                  R3, 50           =&gt; R0
+
+    MULTIPLY_BUFFER_BUFFER             B1, B0           =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B5, 0.151        =&gt; B5
+
+    COPY_BUFFER                        B2               =&gt; B6
+
+    SWITCH_LERP_SCALAR                 R6, R2, R4       =&gt; R5
+
+    READ_VARIABLE                      hash_4E132C3B    =&gt; R9
+
+    MULTIPLY_SCALAR_SCALAR             R1, R7           =&gt; R10
+
+    READ_VARIABLE                      hash_AAED9868    =&gt; R1
+
+    SWITCH_LERP_SCALAR                 R10, R9, R5      =&gt; R2
+
+    READ_VARIABLE                      hash_ABD2A3D6    =&gt; R3
+
+    BiquadCoefficients_BandPass        R0, 1284.9358    =&gt; R4, R7, R11, R12, R13
+
+    SMALL_DELAY_FRAC_FEEDBACK          B2, 3.830502, 0.9355 =&gt; B2 [9]
+
+    SUM_BUFFER_BUFFER                  B1, B5           =&gt; B1
+
+    BiquadProcess_4Pole                B1, R4, R7, R11, R12, R13 =&gt; B1 [10]
+
+    MULTIPLY_BUFFER_SCALAR             B2, 0.742        =&gt; B2
+
+    READ_VARIABLE                      hash_8115C581    =&gt; R0
+
+    READ_VARIABLE                      hash_52E84522    =&gt; R5
+
+    RESCALE_SCALAR_SCALAR              R8, R3, R1, 1, R2 =&gt; R9
+
+    READ_VARIABLE                      hash_39B29F61    =&gt; R1
+
+    MULTIPLY_BUFFER_SCALAR             B1, R9           =&gt; B1
+
+    SUBTRACT_BUFFER_BUFFER             B6, B2           =&gt; B6
+
+    SWITCH_LERP_SCALAR                 R6, R5, R0       =&gt; R2
+
+    READ_VARIABLE                      hash_EA0151DC    =&gt; R3
+
+    ENVELOPE_FOLLOWER_SCALAR           R3, 0.0405, 0.024 =&gt; R0 [11]
+
+    MULTIPLY_BUFFER_SCALAR             B6, R1           =&gt; B6
+
+    MULTIPLY_BUFFER_SCALAR             B1, R2           =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B1, 0.982859     =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B6, R0           =&gt; B6
+
+    SUM_BUFFER_BUFFER                  B6, B1           =&gt; B6
+
+    SOFT_CLIP_BUFFER_SCALAR            B6, 1            =&gt; B6
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>6</OutputBuffers>
+   <RuntimeCost value="56" />
+  </Item>
+  <Item type="SynthPreset" ntOffset="2513">
+   <Name>tstmed_rhinehart_7199FBEF</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value1 value="500" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_2F7AF343</Name>
+     <Value1 value="0.1" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value1 value="0.05" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value1 value="650" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_F6DA7E60</Name>
+     <Value1 value="0.4" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value1 value="0.05" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_AD206324</Name>
+     <Value1 value="0.7" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_967B96A1</Name>
+     <Value1 value="0.01" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_BDCF0129</Name>
+     <Value1 value="0.4" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_B3DFDDE9</Name>
+     <Value1 value="0.5" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_38E7B095</Name>
+     <Value1 value="0.65" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_D0863EBE</Name>
+     <Value1 value="0.25" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_6522CF16</Name>
+     <Value1 value="15" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_51ED6232</Name>
+     <Value1 value="0.5" />
+     <Value2 value="0" />
+    </Item>
+   </Variables>
+  </Item>
+  <Item type="Synth" ntOffset="2613">
+   <Name>tstmed_rhinehart_F69C88A3</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>frequency</Name>
+     <Value value="2.030499" />
+    </Item>
+    <Item>
+     <Name>hash_EC6C65CA</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_FCAF866C</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_2AEF62EB</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_890274C4</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_F6AA8249</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_075F0F63</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_1C0E4D1C</Name>
+     <Value value="0.248" />
+    </Item>
+    <Item>
+     <Name>hash_7C74F9A9</Name>
+     <Value value="0.094" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      frequency        =&gt; R0
+
+    READ_VARIABLE                      hash_EC6C65CA    =&gt; R1
+
+    ENVELOPE_FOLLOWER_SCALAR           R0, 0.1785, 0.37 =&gt; R2 [0]
+
+    READ_VARIABLE                      hash_FCAF866C    =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R3, R2           =&gt; R4
+
+    READ_VARIABLE                      hash_2AEF62EB    =&gt; R5
+
+    MULTIPLY_SCALAR_SCALAR             R1, R2           =&gt; R6
+
+    MULTIPLY_SCALAR_SCALAR             R4, 5150         =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R5, R2           =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R6, 5180         =&gt; R7
+
+    OSC_RAMP_BUFFER_SCALAR             R1               =&gt; B0 [1]
+
+    OSC_RAMP_BUFFER_SCALAR             R7               =&gt; B1 [2]
+
+    NOISE                                               =&gt; B2
+
+    MULTIPLY_SCALAR_SCALAR             R3, 3900.002     =&gt; R4
+
+    OSC_RAMP_BUFFER_SCALAR             R4               =&gt; B3 [3]
+
+    MULTIPLY_BUFFER_SCALAR             B2, 0.2445       =&gt; B2
+
+    RESCALE_SCALAR_SCALAR              R0, 0, 1.25, 0, 1 =&gt; R1
+
+    SINE_BUFFER                        B1               =&gt; B1
+
+    SINE_BUFFER                        B0               =&gt; B0
+
+    MULTIPLY_BUFFER_SCALAR             B1, 0.196        =&gt; B1
+
+    COPY_BUFFER                        B2               =&gt; B4
+
+    MULTIPLY_BUFFER_SCALAR             B0, 0.1135       =&gt; B0
+
+    SINE_BUFFER                        B3               =&gt; B3
+
+    POW_SCALAR                         R1, 4            =&gt; R0
+
+    SUM_BUFFER_BUFFER                  B1, B0           =&gt; B1
+
+    READ_VARIABLE                      hash_F6AA8249    =&gt; R1
+
+    MULTIPLY_BUFFER_SCALAR             B3, 0.082        =&gt; B3
+
+    READ_VARIABLE                      hash_890274C4    =&gt; R3
+
+    SMALL_DELAY_FRAC_FEEDBACK          B2, 3.027997, 0.958 =&gt; B2 [4]
+
+    SUBTRACT_SCALAR_SCALAR             1, R0            =&gt; R4
+
+    SUM_BUFFER_BUFFER                  B1, B3           =&gt; B1
+
+    MULTIPLY_SCALAR_SCALAR             R3, R2           =&gt; R0
+
+    LERP_SCALAR                        R4, 0.1095, 1    =&gt; R5
+
+    MULTIPLY_SCALAR_SCALAR             R1, R2           =&gt; R6
+
+    READ_VARIABLE                      hash_1C0E4D1C    =&gt; R7
+
+    READ_VARIABLE                      hash_075F0F63    =&gt; R8
+
+    MULTIPLY_BUFFER_SCALAR             B2, 0.3465       =&gt; B2
+
+    MULTIPLY_SCALAR_SCALAR             R0, 250          =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R6, 3300.0002    =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R8, R2           =&gt; R4
+
+    LERP_SCALAR                        R7, 0.07, 10     =&gt; R9
+
+    SUBTRACT_BUFFER_BUFFER             B4, B2           =&gt; B4
+
+    MULTIPLY_BUFFER_SCALAR             B1, R5           =&gt; B1
+
+    READ_VARIABLE                      hash_7C74F9A9    =&gt; R10
+
+    MULTIPLY_SCALAR_SCALAR             R4, 4902.001     =&gt; R0
+
+    LERP_SCALAR                        R10, 0.07, 10    =&gt; R2
+
+    OSC_RAMP_BUFFER_SCALAR             R1               =&gt; B0 [5]
+
+    BiquadCoefficients_HighPass_2      R3, R9           =&gt; R5, R6, R7, R8, R11
+
+    SUM_BUFFER_BUFFER                  B1, B4           =&gt; B1
+
+    SQUARE_BUFFER                      B0               =&gt; B0
+
+    BiquadCoefficients_LowPass_1       R0, R2           =&gt; R1, R3, R4, R9, R10
+
+    BiquadProcess_4Pole                B1, R5, R6, R7, R8, R11 =&gt; B1 [6]
+
+    BiquadProcess_2Pole                B0, 0.01641643, 0, -0.01641643, -1.9661964, 0.96716714 =&gt; B0 [7]
+
+    BiquadProcess_2Pole                B1, R1, R3, R4, R9, R10 =&gt; B1 [8]
+
+    MULTIPLY_BUFFER_SCALAR             B0, 0.045        =&gt; B0
+
+    MULTIPLY_BUFFER_SCALAR             B1, 0.739        =&gt; B1
+
+    SUM_BUFFER_BUFFER                  B1, B0           =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B1, 1.741502     =&gt; B1
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>1</OutputBuffers>
+   <RuntimeCost value="40" />
+  </Item>
+  <Item type="SynthPreset" ntOffset="2544">
+   <Name>tstmed_rhinehart_0EFB7C47</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value1 value="700" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_2F7AF343</Name>
+     <Value1 value="0.1" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value1 value="0.05" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_F6DA7E60</Name>
+     <Value1 value="0.6" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value1 value="500" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value1 value="0.055" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_FDC17069</Name>
+     <Value1 value="600" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_97F587B4</Name>
+     <Value1 value="0.05" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_AD206324</Name>
+     <Value1 value="0.8" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>amount</Name>
+     <Value1 value="3" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_395BF008</Name>
+     <Value1 value="3" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_282E311C</Name>
+     <Value1 value="5" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_352DE0F9</Name>
+     <Value1 value="0.2" />
+     <Value2 value="0" />
+    </Item>
+   </Variables>
+  </Item>
+  <Item type="Synth" ntOffset="2470">
+   <Name>tstmed_rhinehart_69263B42</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_3DD2C9E3</Name>
+     <Value value="20" />
+    </Item>
+    <Item>
+     <Name>hash_893FF500</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_ABD2A3D6</Name>
+     <Value value="10" />
+    </Item>
+    <Item>
+     <Name>hash_AAED9868</Name>
+     <Value value="55" />
+    </Item>
+    <Item>
+     <Name>hash_4E132C3B</Name>
+     <Value value="0.05" />
+    </Item>
+    <Item>
+     <Name>hash_52E84522</Name>
+     <Value value="1.5" />
+    </Item>
+    <Item>
+     <Name>hash_8115C581</Name>
+     <Value value="2.5" />
+    </Item>
+    <Item>
+     <Name>frequency</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_2ACC025D</Name>
+     <Value value="0.601" />
+    </Item>
+    <Item>
+     <Name>hash_18B20B91</Name>
+     <Value value="0.4395" />
+    </Item>
+    <Item>
+     <Name>hash_5B924509</Name>
+     <Value value="0" />
+    </Item>
+    <Item>
+     <Name>hash_E07986E5</Name>
+     <Value value="0.4395" />
+    </Item>
+    <Item>
+     <Name>hash_24E7B0B4</Name>
+     <Value value="10" />
+    </Item>
+    <Item>
+     <Name>hash_39B29F61</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_EA0151DC</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_D250E3B7</Name>
+     <Value value="50" />
+    </Item>
+    <Item>
+     <Name>hash_15857327</Name>
+     <Value value="50" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      hash_24E7B0B4    =&gt; R0
+
+    READ_VARIABLE                      hash_3DD2C9E3    =&gt; R1
+
+    READ_VARIABLE                      hash_5B924509    =&gt; R2
+
+    MULTIPLY_SCALAR_SCALAR             R1, R0           =&gt; R3
+
+    POW_SCALAR                         R2, 3            =&gt; R4
+
+    ENVELOPE_FOLLOWER_SCALAR           R4, 0.05, 0.1    =&gt; R0 [0]
+
+    OSC_RAMP_BUFFER_SCALAR             R3               =&gt; B0 [1]
+
+    READ_VARIABLE                      hash_D250E3B7    =&gt; R5
+
+    READ_VARIABLE                      hash_15857327    =&gt; R6
+
+    LERP_SCALAR                        R0, R5, R6       =&gt; R7
+
+    HARD_KNEE_BUFFER                   B0, 0.3065       =&gt; B0
+
+    OSC_RAMP_BUFFER_SCALAR             R7               =&gt; B1 [2]
+
+    COPY_BUFFER                        B0               =&gt; B2, B3
+
+    SINE_BUFFER                        B1               =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B0, 12           =&gt; B0
+
+    MULTIPLY_BUFFER_SCALAR             B2, 2            =&gt; B2
+
+    MODULO_BUFFER                      B2, 1            =&gt; B2
+
+    MODULO_BUFFER                      B0, 1            =&gt; B0
+
+    CONVERT_BUFFER_TO_NORMALIZED       B1               =&gt; B1
+
+    COSINE_BUFFER                      B0               =&gt; B0
+
+    READ_VARIABLE                      frequency        =&gt; R5
+
+    COSINE_BUFFER                      B2               =&gt; B2
+
+    ENVELOPE_FOLLOWER_SCALAR           R4, 10, 0.1      =&gt; R6 [3]
+
+    COPY_BUFFER                        B1               =&gt; B4
+
+    LERP_SCALAR                        R0, 0, 0.4915    =&gt; R4
+
+    MULTIPLY_SCALAR_SCALAR             R1, R5           =&gt; R7
+
+    COSINE_BUFFER                      B3               =&gt; B3
+
+    SUBTRACT_SCALAR_SCALAR             1, R6            =&gt; R8
+
+    MULTIPLY_BUFFER_BUFFER             B0, B1           =&gt; B0
+
+    MULTIPLY_BUFFER_BUFFER             B2, B4           =&gt; B2
+
+    MULTIPLY_BUFFER_SCALAR             B0, R4           =&gt; B0
+
+    MULTIPLY_BUFFER_SCALAR             B2, R8           =&gt; B2
+
+    MULTIPLY_BUFFER_SCALAR             B3, 0.493        =&gt; B3
+
+    OSC_RAMP_BUFFER_SCALAR             R7               =&gt; B1 [4]
+
+    MULTIPLY_BUFFER_SCALAR             B0, 0.2005       =&gt; B0
+
+    MULTIPLY_SCALAR_SCALAR             R3, 5            =&gt; R1
+
+    SUM_BUFFER_BUFFER                  B3, B2           =&gt; B3
+
+    SINE_BUFFER                        B1               =&gt; B1
+
+    SUM_BUFFER_BUFFER                  B3, B0           =&gt; B3
+
+    READ_VARIABLE                      hash_2ACC025D    =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R7, 2            =&gt; R4
+
+    CONVERT_BUFFER_TO_NORMALIZED       B1               =&gt; B1
+
+    BiquadCoefficients_BandPass        R1, 6200.69      =&gt; R5, R6, R8, R9, R10
+
+    COPY_BUFFER                        B1               =&gt; B0
+
+    OSC_RAMP_BUFFER_SCALAR             R4               =&gt; B2 [5]
+
+    BiquadProcess_2Pole                B3, R5, R6, R8, R9, R10 =&gt; B3 [6]
+
+    MULTIPLY_SCALAR_SCALAR             R3, R2           =&gt; R1
+
+    ENVELOPE_FOLLOWER_SCALAR           R3, 5, 0.1       =&gt; R11 [7]
+
+    NOISE                                               =&gt; B5
+
+    SUBTRACT_SCALAR_SCALAR             1, R11           =&gt; R2
+
+    MULTIPLY_BUFFER_BUFFER             B5, B1           =&gt; B5
+
+    MULTIPLY_BUFFER_SCALAR             B3, R0           =&gt; B3
+
+    SINE_BUFFER                        B2               =&gt; B2
+
+    READ_VARIABLE                      hash_893FF500    =&gt; R3
+
+    READ_VARIABLE                      hash_18B20B91    =&gt; R5
+
+    READ_VARIABLE                      hash_E07986E5    =&gt; R6
+
+    ENVELOPE_FOLLOWER_SCALAR           R1, 0.509, 0.1   =&gt; R8 [8]
+
+    SUM_SCALAR_SCALAR                  R4, 50           =&gt; R0
+
+    MULTIPLY_BUFFER_BUFFER             B2, B0           =&gt; B2
+
+    MULTIPLY_BUFFER_SCALAR             B5, 0.151        =&gt; B5
+
+    COPY_BUFFER                        B3               =&gt; B6
+
+    SWITCH_LERP_SCALAR                 R3, R5, R6       =&gt; R1
+
+    READ_VARIABLE                      hash_4E132C3B    =&gt; R9
+
+    MULTIPLY_SCALAR_SCALAR             R2, R8           =&gt; R10
+
+    READ_VARIABLE                      hash_AAED9868    =&gt; R2
+
+    SUM_BUFFER_BUFFER                  B2, B5           =&gt; B2
+
+    SMALL_DELAY_FRAC_FEEDBACK          B3, 3.830502, 0.9355 =&gt; B3 [9]
+
+    SWITCH_LERP_SCALAR                 R10, R9, R1      =&gt; R4
+
+    READ_VARIABLE                      hash_ABD2A3D6    =&gt; R5
+
+    BiquadCoefficients_BandPass        R0, 1284.9358    =&gt; R6, R8, R11, R12, R13
+
+    BiquadProcess_4Pole                B2, R6, R8, R11, R12, R13 =&gt; B2 [10]
+
+    MULTIPLY_BUFFER_SCALAR             B3, 0.742        =&gt; B3
+
+    READ_VARIABLE                      hash_8115C581    =&gt; R0
+
+    READ_VARIABLE                      hash_52E84522    =&gt; R1
+
+    RESCALE_SCALAR_SCALAR              R7, R5, R2, 1, R4 =&gt; R9
+
+    SWITCH_LERP_SCALAR                 R3, R1, R0       =&gt; R2
+
+    MULTIPLY_BUFFER_SCALAR             B2, R9           =&gt; B2
+
+    SUBTRACT_BUFFER_BUFFER             B6, B3           =&gt; B6
+
+    READ_VARIABLE                      hash_39B29F61    =&gt; R4
+
+    READ_VARIABLE                      hash_EA0151DC    =&gt; R5
+
+    ENVELOPE_FOLLOWER_SCALAR           R5, 0.0405, 0.024 =&gt; R0 [11]
+
+    MULTIPLY_BUFFER_SCALAR             B6, R4           =&gt; B6
+
+    MULTIPLY_BUFFER_SCALAR             B2, R2           =&gt; B2
+
+    MULTIPLY_BUFFER_SCALAR             B2, 0.982859     =&gt; B2
+
+    MULTIPLY_BUFFER_SCALAR             B6, R0           =&gt; B6
+
+    SUM_BUFFER_BUFFER                  B6, B2           =&gt; B6
+
+    SOFT_CLIP_BUFFER_SCALAR            B6, 1            =&gt; B6
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>6</OutputBuffers>
+   <RuntimeCost value="56" />
+  </Item>
+  <Item type="Synth" ntOffset="2489">
+   <Name>tstmed_rhinehart_AA003AB0</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_5B924509</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_EA0151DC</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_1C158A61</Name>
+     <Value value="0" />
+    </Item>
+    <Item>
+     <Name>hash_2F7AF343</Name>
+     <Value value="0.05" />
+    </Item>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value value="150" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value value="0.03" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value value="0.0105" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value value="700" />
+    </Item>
+    <Item>
+     <Name>hash_F6DA7E60</Name>
+     <Value value="0.4" />
+    </Item>
+    <Item>
+     <Name>hash_24672FD4</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_AD206324</Name>
+     <Value value="0.102" />
+    </Item>
+    <Item>
+     <Name>hash_967B96A1</Name>
+     <Value value="0.0225" />
+    </Item>
+    <Item>
+     <Name>hash_BDCF0129</Name>
+     <Value value="0.979" />
+    </Item>
+    <Item>
+     <Name>hash_B3DFDDE9</Name>
+     <Value value="0.5" />
+    </Item>
+    <Item>
+     <Name>hash_D0863EBE</Name>
+     <Value value="0.5" />
+    </Item>
+    <Item>
+     <Name>hash_6522CF16</Name>
+     <Value value="15" />
+    </Item>
+    <Item>
+     <Name>hash_38E7B095</Name>
+     <Value value="0.614" />
+    </Item>
+    <Item>
+     <Name>hash_51ED6232</Name>
+     <Value value="0.25" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      hash_EA0151DC    =&gt; R0
+
+    READ_VARIABLE                      hash_5B924509    =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R0, R1           =&gt; R2
+
+    READ_VARIABLE                      hash_AD206324    =&gt; R3
+
+    ENVELOPE_FOLLOWER_SCALAR           R2, 1, R3        =&gt; R1 [0]
+
+    READ_VARIABLE                      hash_B3DFDDE9    =&gt; R4
+
+    READ_VARIABLE                      hash_D0863EBE    =&gt; R2
+
+    RESCALE_SCALAR_SCALAR              R1, R4, 1, 0, 1  =&gt; R3
+
+    ENVELOPE_FOLLOWER_SCALAR           R3, R2, 0.102    =&gt; R1 [1]
+
+    READ_VARIABLE                      hash_38E7B095    =&gt; R4
+
+    READ_VARIABLE                      hash_BDCF0129    =&gt; R2
+
+    RESCALE_SCALAR_SCALAR              R1, 0, R4, 0, 1  =&gt; R5
+
+    READ_VARIABLE                      hash_967B96A1    =&gt; R4
+
+    TRIGGER_LATCH                      R0, R2           =&gt; R6 [2]
+
+    READ_VARIABLE                      hash_51ED6232    =&gt; R7
+
+    SWITCH_INDEX_SCALAR                R5, 0, R3        =&gt; R8
+
+    READ_VARIABLE                      hash_6522CF16    =&gt; R9
+
+    ENVELOPE_GEN__R_EXP_T_INTERRUPTIBLE 0, R4, 0.862, 0.6175, 0, 1, R6 =&gt; B0 [3]
+
+    READ_VARIABLE                      hash_920D2B46    =&gt; R2
+
+    ENVELOPE_FOLLOWER_SCALAR           R8, R9, 0.102    =&gt; R3 [4]
+
+    SUBTRACT_SCALAR_SCALAR             1, R7            =&gt; R5
+
+    LERP_BUFFER                        B0, 0.09, R2     =&gt; B0
+
+    MULTIPLY_SCALAR_SCALAR             R3, R5           =&gt; R0
+
+    FIRST_OF_BUFFER                    B0               =&gt; R2
+
+    READ_VARIABLE                      hash_0CA0CD3F    =&gt; R3
+
+    READ_VARIABLE                      hash_2F7AF343    =&gt; R4
+
+    SUBTRACT_SCALAR_SCALAR             R1, R0           =&gt; R5
+
+    LERP_SCALAR                        R2, 0.07, 10     =&gt; R0
+
+    READ_VARIABLE                      hash_C54BCCF9    =&gt; R1
+
+    LERP_SCALAR                        R4, 1, 20000     =&gt; R6
+
+    LERP_SCALAR                        R5, 0.0645, R3   =&gt; R7
+
+    READ_VARIABLE                      hash_1C158A61    =&gt; R8
+
+    READ_VARIABLE                      hash_F6DA7E60    =&gt; R9
+
+    BiquadCoefficients_HighShelf_1     R1, R6, R0       =&gt; R2, R3, R4, R5, R10
+
+    LERP_SCALAR                        R7, 0.07, 10     =&gt; R11
+
+    LERP_SCALAR                        R9, 1, 20000     =&gt; R12
+
+    RESCALE_SCALAR_SCALAR              R8, 0.9, 1, 0.065, 0.08 =&gt; R13
+
+    READ_INPUT_BUFFER0                                  =&gt; B1
+
+    READ_VARIABLE                      hash_70D4C292    =&gt; R14
+
+    BiquadCoefficients_LowShelf_1      R14, R12, R11    =&gt; R0, R1, R6, R7, R8
+
+    LERP_SCALAR                        R13, 0.07, 10    =&gt; R9
+
+    BiquadProcess_2Pole                B1, R2, R3, R4, R5, R10 =&gt; B1 [5]
+
+    BiquadCoefficients_PeakingEQ       80, 1000.95, R9  =&gt; R2, R3, R4, R5, R10
+
+    BiquadProcess_2Pole                B1, R0, R1, R6, R7, R8 =&gt; B1 [6]
+
+    READ_VARIABLE                      hash_24672FD4    =&gt; R0
+
+    BiquadProcess_4Pole                B1, R2, R3, R4, R5, R10 =&gt; B1 [7]
+
+    MULTIPLY_BUFFER_SCALAR             B1, R0           =&gt; B1
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>1</OutputBuffers>
+   <RuntimeCost value="22" />
+  </Item>
+  <Item type="Synth" ntOffset="2582">
+   <Name>tstmed_rhinehart_792130E7</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_395BF008</Name>
+     <Value value="0.2575" />
+    </Item>
+    <Item>
+     <Name>amount</Name>
+     <Value value="8" />
+    </Item>
+    <Item>
+     <Name>hash_5B924509</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_EA0151DC</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_1C158A61</Name>
+     <Value value="0" />
+    </Item>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value value="150" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value value="0.03" />
+    </Item>
+    <Item>
+     <Name>hash_97F587B4</Name>
+     <Value value="0.35" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value value="700" />
+    </Item>
+    <Item>
+     <Name>hash_893FF500</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value value="0.35" />
+    </Item>
+    <Item>
+     <Name>hash_282E311C</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_FDC17069</Name>
+     <Value value="700" />
+    </Item>
+    <Item>
+     <Name>hash_EBD5E4C3</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_EE38E8E0</Name>
+     <Value value="0" />
+    </Item>
+    <Item>
+     <Name>hash_352DE0F9</Name>
+     <Value value="0.2035" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      hash_5B924509    =&gt; R0
+
+    POW_SCALAR                         R0, 0.7          =&gt; R1
+
+    LERP_SCALAR                        R1, 50, 300      =&gt; R2
+
+    READ_INPUT_BUFFER0                                  =&gt; B0
+
+    BiquadCoefficients_BandPass        R2, 93.99535     =&gt; R1, R3, R4, R5, R6
+
+    COPY_BUFFER                        B0               =&gt; B1, B2
+
+    BiquadProcess_4Pole                B0, R1, R3, R4, R5, R6 =&gt; B0 [0]
+
+    COPY_BUFFER                        B0               =&gt; B3
+
+    CONVERT_BUFFER_TO_NORMALIZED       B0               =&gt; B0
+
+    READ_VARIABLE                      hash_EA0151DC    =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R0, R1           =&gt; R3
+
+    ABS_BUFFER                         B3               =&gt; B3
+
+    LERP_BUFFER                        B0, -1, 1        =&gt; B0
+
+    ENVELOPE_FOLLOWER_BUFFER           B3, 0.006, 0     =&gt; B3 [1]
+
+    ENVELOPE_FOLLOWER_SCALAR           R3, 1, 0.8085    =&gt; R4 [2]
+
+    ENVELOPE_FOLLOWER_SCALAR           R0, 0.06, 0      =&gt; R5 [3]
+
+    ABS_BUFFER                         B0               =&gt; B0
+
+    LERP_SCALAR                        R1, 1, 1.5       =&gt; R3
+
+    RESCALE_SCALAR_SCALAR              R4, 0.5, 1, 0, 1 =&gt; R6
+
+    ENVELOPE_FOLLOWER_SCALAR           R0, 0.5, 0       =&gt; R7 [4]
+
+    MULTIPLY_SCALAR_SCALAR             R5, 0.98         =&gt; R8
+
+    SUBTRACT_BUFFER_BUFFER             B0, B3           =&gt; B0
+
+    RESCALE_SCALAR_SCALAR              R0, 0.01, 0.2, 5, 1 =&gt; R9
+
+    READ_VARIABLE                      amount           =&gt; R10
+
+    MULTIPLY_BUFFER_SCALAR             B0, R10          =&gt; B0
+
+    POW_SCALAR                         R1, 3            =&gt; R0
+
+    ENVELOPE_FOLLOWER_SCALAR           R6, 0.2, 0.15    =&gt; R4 [5]
+
+    MULTIPLY_SCALAR_SCALAR             R3, R9           =&gt; R5
+
+    GATE_SCALAR_SCALAR                 R7, R8           =&gt; R11
+
+    ENVELOPE_FOLLOWER_SCALAR           R0, 1, 0.1       =&gt; R3 [6]
+
+    RESCALE_SCALAR_SCALAR              R4, 0, 0.6, 0, 1 =&gt; R7
+
+    ENVELOPE_FOLLOWER_SCALAR           R11, 0.1, 0.1    =&gt; R8 [7]
+
+    READ_VARIABLE                      hash_352DE0F9    =&gt; R9
+
+    MULTIPLY_BUFFER_SCALAR             B0, R5           =&gt; B0
+
+    MULTIPLY_SCALAR_SCALAR             R9, R8           =&gt; R0
+
+    SWITCH_INDEX_SCALAR                R7, 0, R6        =&gt; R5
+
+    POW_SCALAR                         R3, 3            =&gt; R10
+
+    READ_VARIABLE                      hash_EE38E8E0    =&gt; R11
+
+    ENVELOPE_FOLLOWER_BUFFER           B0, 0.0015, 0.0015 =&gt; B0 [8]
+
+    READ_VARIABLE                      hash_EBD5E4C3    =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R10, R0          =&gt; R6
+
+    POW_BUFFER                         B0, 2            =&gt; B0
+
+    READ_VARIABLE                      hash_395BF008    =&gt; R7
+
+    LERP_SCALAR                        R11, 1, 1        =&gt; R8
+
+    READ_VARIABLE                      hash_282E311C    =&gt; R9
+
+    ENVELOPE_FOLLOWER_SCALAR           R5, 10, 0.123    =&gt; R12 [9]
+
+    READ_VARIABLE                      hash_893FF500    =&gt; R5
+
+    MULTIPLY_SCALAR_SCALAR             R3, R8           =&gt; R11
+
+    RESCALE_SCALAR_SCALAR              R12, 0.5, 1, R9, R7 =&gt; R13
+
+    LERP_BUFFER                        B0, 1, 2.3       =&gt; B0
+
+    SUBTRACT_SCALAR_SCALAR             R10, R6          =&gt; R14
+
+    TRIGGER_LATCH                      R1, 0.502        =&gt; R3 [10]
+
+    SUM_SCALAR_SCALAR                  R0, R14          =&gt; R6
+
+    LERP_SCALAR                        R5, R7, R13      =&gt; R9
+
+    MULTIPLY_SCALAR_SCALAR             R11, R8          =&gt; R10
+
+    MULTIPLY_BUFFER_BUFFER             B1, B0           =&gt; B1
+
+    MULTIPLY_SCALAR_SCALAR             R2, 4            =&gt; R15
+
+    SUBTRACT_SCALAR_SCALAR             R11, R10         =&gt; R0
+
+    ENVELOPE_GEN__R_EXP_T_INTERRUPTIBLE 0, 0.05, 0.862, 0.6175, 0, 1, R3 =&gt; B4 [11]
+
+    BiquadCoefficients_HighPass_1      R15, 0.680695    =&gt; R2, R7, R13, R14, R16
+
+    MULTIPLY_BUFFER_SCALAR             B1, 0.7675       =&gt; B1
+
+    MULTIPLY_SCALAR_SCALAR             R9, R6           =&gt; R17
+
+    READ_VARIABLE                      hash_920D2B46    =&gt; R18
+
+    BiquadProcess_2Pole                B1, R2, R7, R13, R14, R16 =&gt; B1 [12]
+
+    SUM_SCALAR_SCALAR                  R8, R0           =&gt; R1
+
+    LERP_BUFFER                        B4, 0.09, R18    =&gt; B4
+
+    MULTIPLY_SCALAR_SCALAR             R12, 0.59099996  =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R17, 0.814001    =&gt; R6
+
+    READ_VARIABLE                      hash_97F587B4    =&gt; R9
+
+    READ_VARIABLE                      hash_0CA0CD3F    =&gt; R10
+
+    LERP_SCALAR                        R5, R10, R9      =&gt; R0
+
+    FIRST_OF_BUFFER                    B4               =&gt; R2
+
+    ENVELOPE_FOLLOWER_SCALAR           R1, 0.0995, 0.106 =&gt; R7 [13]
+
+    MULTIPLY_BUFFER_SCALAR             B1, R6           =&gt; B1
+
+    SUBTRACT_SCALAR_SCALAR             R4, R3           =&gt; R8
+
+    READ_VARIABLE                      hash_1C158A61    =&gt; R1
+
+    READ_VARIABLE                      hash_C54BCCF9    =&gt; R3
+
+    RESCALE_SCALAR_SCALAR              R8, 0.75, 1, 0.0645, R0 =&gt; R4
+
+    READ_VARIABLE                      hash_70D4C292    =&gt; R6
+
+    LERP_SCALAR                        R2, 0.07, 10     =&gt; R9
+
+    MULTIPLY_BUFFER_SCALAR             B1, R7           =&gt; B1
+
+    READ_VARIABLE                      hash_FDC17069    =&gt; R10
+
+    BiquadCoefficients_HighShelf_1     R3, 2000.9, R9   =&gt; R0, R2, R7, R8, R11
+
+    RESCALE_SCALAR_SCALAR              R1, 0.9, 1, 0.065, 0.08 =&gt; R12
+
+    SUM_BUFFER_BUFFER                  B2, B1           =&gt; B2
+
+    LERP_SCALAR                        R5, R6, R10      =&gt; R13
+
+    LERP_SCALAR                        R4, 0.07, 10     =&gt; R14
+
+    BiquadProcess_2Pole                B2, R0, R2, R7, R8, R11 =&gt; B2 [14]
+
+    BiquadCoefficients_LowShelf_1      R13, 8000.6, R14 =&gt; R1, R3, R4, R5, R6
+
+    LERP_SCALAR                        R12, 0.07, 10    =&gt; R9
+
+    BiquadCoefficients_PeakingEQ       80, 1000.95, R9  =&gt; R0, R2, R7, R8, R10
+
+    BiquadProcess_2Pole                B2, R1, R3, R4, R5, R6 =&gt; B2 [15]
+
+    BiquadProcess_4Pole                B2, R0, R2, R7, R8, R10 =&gt; B2 [16]
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>2</OutputBuffers>
+   <RuntimeCost value="55" />
+  </Item>
+  <Item type="SynthPreset" ntOffset="3435">
+   <Name>tstmed_vigero2_DF71071D</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value1 value="2000" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_2F7AF343</Name>
+     <Value1 value="0.1" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value1 value="0.06" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value1 value="300" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_F6DA7E60</Name>
+     <Value1 value="0.4" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value1 value="0.02" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_AD206324</Name>
+     <Value1 value="0.5" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_967B96A1</Name>
+     <Value1 value="0.15" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_BDCF0129</Name>
+     <Value1 value="0.3" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_B3DFDDE9</Name>
+     <Value1 value="0.5" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_38E7B095</Name>
+     <Value1 value="0.65" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_D0863EBE</Name>
+     <Value1 value="0.3" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_6522CF16</Name>
+     <Value1 value="15" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_51ED6232</Name>
+     <Value1 value="0.15" />
+     <Value2 value="0" />
+    </Item>
+   </Variables>
+  </Item>
+  <Item type="SynthPreset" ntOffset="3384">
+   <Name>tstmed_vigero2_70071C8E</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value1 value="1500" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_2F7AF343</Name>
+     <Value1 value="0.1" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value1 value="0.04" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value1 value="400" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_F6DA7E60</Name>
+     <Value1 value="0.7" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value1 value="0.15" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_AD206324</Name>
+     <Value1 value="0.6" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_967B96A1</Name>
+     <Value1 value="0.15" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_BDCF0129</Name>
+     <Value1 value="0.4" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_B3DFDDE9</Name>
+     <Value1 value="0.5" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_38E7B095</Name>
+     <Value1 value="0.65" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_D0863EBE</Name>
+     <Value1 value="0.5" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_6522CF16</Name>
+     <Value1 value="15" />
+     <Value2 value="0" />
+    </Item>
+    <Item>
+     <Name>hash_51ED6232</Name>
+     <Value1 value="0.25" />
+     <Value2 value="0" />
+    </Item>
+   </Variables>
+  </Item>
+  <Item type="Synth" ntOffset="3465">
+   <Name>tstmed_vigero2_CA52EE2C</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_5B924509</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_EA0151DC</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_1C158A61</Name>
+     <Value value="0" />
+    </Item>
+    <Item>
+     <Name>hash_2F7AF343</Name>
+     <Value value="0.05" />
+    </Item>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value value="150" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value value="0.03" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value value="0.0105" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value value="700" />
+    </Item>
+    <Item>
+     <Name>hash_F6DA7E60</Name>
+     <Value value="0.4" />
+    </Item>
+    <Item>
+     <Name>hash_24672FD4</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_AD206324</Name>
+     <Value value="0.102" />
+    </Item>
+    <Item>
+     <Name>hash_967B96A1</Name>
+     <Value value="0.0225" />
+    </Item>
+    <Item>
+     <Name>hash_BDCF0129</Name>
+     <Value value="0.979" />
+    </Item>
+    <Item>
+     <Name>hash_B3DFDDE9</Name>
+     <Value value="0.5" />
+    </Item>
+    <Item>
+     <Name>hash_D0863EBE</Name>
+     <Value value="0.5" />
+    </Item>
+    <Item>
+     <Name>hash_6522CF16</Name>
+     <Value value="15" />
+    </Item>
+    <Item>
+     <Name>hash_38E7B095</Name>
+     <Value value="0.614" />
+    </Item>
+    <Item>
+     <Name>hash_51ED6232</Name>
+     <Value value="0.25" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      hash_EA0151DC    =&gt; R0
+
+    READ_VARIABLE                      hash_5B924509    =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R0, R1           =&gt; R2
+
+    READ_VARIABLE                      hash_AD206324    =&gt; R3
+
+    ENVELOPE_FOLLOWER_SCALAR           R2, 1, R3        =&gt; R1 [0]
+
+    READ_VARIABLE                      hash_B3DFDDE9    =&gt; R4
+
+    READ_VARIABLE                      hash_D0863EBE    =&gt; R2
+
+    RESCALE_SCALAR_SCALAR              R1, R4, 1, 0, 1  =&gt; R3
+
+    ENVELOPE_FOLLOWER_SCALAR           R3, R2, 0.102    =&gt; R1 [1]
+
+    READ_VARIABLE                      hash_38E7B095    =&gt; R4
+
+    READ_VARIABLE                      hash_BDCF0129    =&gt; R2
+
+    RESCALE_SCALAR_SCALAR              R1, 0, R4, 0, 1  =&gt; R5
+
+    READ_VARIABLE                      hash_967B96A1    =&gt; R4
+
+    TRIGGER_LATCH                      R0, R2           =&gt; R6 [2]
+
+    READ_VARIABLE                      hash_51ED6232    =&gt; R7
+
+    SWITCH_INDEX_SCALAR                R5, 0, R3        =&gt; R8
+
+    READ_VARIABLE                      hash_6522CF16    =&gt; R9
+
+    ENVELOPE_GEN__R_EXP_T_INTERRUPTIBLE 0, R4, 0.862, 0.6175, 0, 1, R6 =&gt; B0 [3]
+
+    READ_VARIABLE                      hash_920D2B46    =&gt; R2
+
+    ENVELOPE_FOLLOWER_SCALAR           R8, R9, 0.102    =&gt; R3 [4]
+
+    SUBTRACT_SCALAR_SCALAR             1, R7            =&gt; R5
+
+    LERP_BUFFER                        B0, 0.09, R2     =&gt; B0
+
+    MULTIPLY_SCALAR_SCALAR             R3, R5           =&gt; R0
+
+    FIRST_OF_BUFFER                    B0               =&gt; R2
+
+    READ_VARIABLE                      hash_0CA0CD3F    =&gt; R3
+
+    READ_VARIABLE                      hash_2F7AF343    =&gt; R4
+
+    SUBTRACT_SCALAR_SCALAR             R1, R0           =&gt; R5
+
+    LERP_SCALAR                        R2, 0.07, 10     =&gt; R0
+
+    READ_VARIABLE                      hash_C54BCCF9    =&gt; R1
+
+    LERP_SCALAR                        R4, 1, 20000     =&gt; R6
+
+    LERP_SCALAR                        R5, 0.0645, R3   =&gt; R7
+
+    READ_VARIABLE                      hash_1C158A61    =&gt; R8
+
+    READ_VARIABLE                      hash_F6DA7E60    =&gt; R9
+
+    BiquadCoefficients_HighShelf_1     R1, R6, R0       =&gt; R2, R3, R4, R5, R10
+
+    LERP_SCALAR                        R7, 0.07, 10     =&gt; R11
+
+    LERP_SCALAR                        R9, 1, 20000     =&gt; R12
+
+    RESCALE_SCALAR_SCALAR              R8, 0.9, 1, 0.065, 0.08 =&gt; R13
+
+    READ_INPUT_BUFFER0                                  =&gt; B1
+
+    READ_VARIABLE                      hash_70D4C292    =&gt; R14
+
+    BiquadCoefficients_LowShelf_1      R14, R12, R11    =&gt; R0, R1, R6, R7, R8
+
+    LERP_SCALAR                        R13, 0.07, 10    =&gt; R9
+
+    BiquadProcess_2Pole                B1, R2, R3, R4, R5, R10 =&gt; B1 [5]
+
+    BiquadCoefficients_PeakingEQ       80, 1000.95, R9  =&gt; R2, R3, R4, R5, R10
+
+    BiquadProcess_2Pole                B1, R0, R1, R6, R7, R8 =&gt; B1 [6]
+
+    READ_VARIABLE                      hash_24672FD4    =&gt; R0
+
+    BiquadProcess_4Pole                B1, R2, R3, R4, R5, R10 =&gt; B1 [7]
+
+    MULTIPLY_BUFFER_SCALAR             B1, R0           =&gt; B1
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>1</OutputBuffers>
+   <RuntimeCost value="22" />
+  </Item>
+  <Item type="Synth" ntOffset="3488">
+   <Name>tstmed_vigero2_1BE76BBF</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_3DD2C9E3</Name>
+     <Value value="20" />
+    </Item>
+    <Item>
+     <Name>hash_A5417B0C</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_ABD2A3D6</Name>
+     <Value value="10" />
+    </Item>
+    <Item>
+     <Name>hash_AAED9868</Name>
+     <Value value="55" />
+    </Item>
+    <Item>
+     <Name>hash_4E132C3B</Name>
+     <Value value="0.05" />
+    </Item>
+    <Item>
+     <Name>frequency</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_2ACC025D</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_5B924509</Name>
+     <Value value="0.7135" />
+    </Item>
+    <Item>
+     <Name>hash_24E7B0B4</Name>
+     <Value value="10" />
+    </Item>
+    <Item>
+     <Name>hash_7E8B1429</Name>
+     <Value value="0.4" />
+    </Item>
+    <Item>
+     <Name>hash_EA0151DC</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_667DE3B3</Name>
+     <Value value="0.2035" />
+    </Item>
+    <Item>
+     <Name>hash_764797A1</Name>
+     <Value value="16" />
+    </Item>
+    <Item>
+     <Name>hash_C32CC134</Name>
+     <Value value="0.6" />
+    </Item>
+    <Item>
+     <Name>hash_1DC582D6</Name>
+     <Value value="0.196" />
+    </Item>
+    <Item>
+     <Name>hash_56D36C02</Name>
+     <Value value="1.1" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      hash_5B924509    =&gt; R0
+
+    READ_VARIABLE                      hash_2ACC025D    =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R1, R0           =&gt; R2
+
+    ENVELOPE_FOLLOWER_SCALAR           R1, 5, 0.1       =&gt; R3 [0]
+
+    SUBTRACT_SCALAR_SCALAR             1, R3            =&gt; R1
+
+    ENVELOPE_FOLLOWER_SCALAR           R2, 0.509, 0.1   =&gt; R4 [1]
+
+    READ_VARIABLE                      hash_A5417B0C    =&gt; R5
+
+    MULTIPLY_SCALAR_SCALAR             R1, R4           =&gt; R2
+
+    SWITCH_LERP_SCALAR                 R5, 3, 3         =&gt; R3
+
+    READ_VARIABLE                      frequency        =&gt; R6
+
+    READ_VARIABLE                      hash_3DD2C9E3    =&gt; R7
+
+    READ_VARIABLE                      hash_4E132C3B    =&gt; R8
+
+    MULTIPLY_SCALAR_SCALAR             R7, R6           =&gt; R1
+
+    READ_VARIABLE                      hash_AAED9868    =&gt; R4
+
+    READ_VARIABLE                      hash_ABD2A3D6    =&gt; R9
+
+    SWITCH_LERP_SCALAR                 R2, R8, R3       =&gt; R10
+
+    READ_VARIABLE                      hash_24E7B0B4    =&gt; R2
+
+    RESCALE_SCALAR_SCALAR              R1, R9, R4, 1, R10 =&gt; R3
+
+    MULTIPLY_SCALAR_SCALAR             R7, R2           =&gt; R6
+
+    POW_SCALAR                         R3, 0.5          =&gt; R8
+
+    READ_VARIABLE                      hash_764797A1    =&gt; R10
+
+    MULTIPLY_SCALAR_SCALAR             R7, R10          =&gt; R2
+
+    OSC_RAMP_BUFFER_SCALAR             R6               =&gt; B0 [2]
+
+    LERP_SCALAR                        R8, 0.3015, 0.1435 =&gt; R11
+
+    HARD_KNEE_BUFFER                   B0, R11          =&gt; B0
+
+    ENVELOPE_FOLLOWER_SCALAR           R2, 0.01, 0.01   =&gt; R7 [3]
+
+    OSC_RAMP_BUFFER_SCALAR             R7               =&gt; B1 [4]
+
+    COPY_BUFFER                        B0               =&gt; B2
+
+    MULTIPLY_SCALAR_SCALAR             R7, 5            =&gt; R2
+
+    MULTIPLY_SCALAR_SCALAR             R7, 2.00035      =&gt; R8
+
+    MULTIPLY_BUFFER_SCALAR             B0, 2            =&gt; B0
+
+    BiquadCoefficients_BandPass        R2, 1370.9314    =&gt; R7, R10, R11, R12, R13
+
+    POW_SCALAR                         R0, 3            =&gt; R14
+
+    CONVERT_BUFFER_TO_DENORMALIZED     B1               =&gt; B1
+
+    OSC_RAMP_BUFFER_SCALAR             R8               =&gt; B3 [5]
+
+    MODULO_BUFFER                      B0, 1            =&gt; B0
+
+    BiquadProcess_2Pole                B1, R7, R10, R11, R12, R13 =&gt; B1 [6]
+
+    CONVERT_BUFFER_TO_DENORMALIZED     B3               =&gt; B3
+
+    ENVELOPE_FOLLOWER_SCALAR           R14, 10, 0.1     =&gt; R2 [7]
+
+    MULTIPLY_BUFFER_SCALAR             B3, 0.8215       =&gt; B3
+
+    MULTIPLY_BUFFER_SCALAR             B1, 3.121001     =&gt; B1
+
+    SUBTRACT_SCALAR_SCALAR             1, R2            =&gt; R7
+
+    NOISE                                               =&gt; B4
+
+    COSINE_BUFFER                      B0               =&gt; B0
+
+    MULTIPLY_BUFFER_SCALAR             B0, R7           =&gt; B0
+
+    SUM_BUFFER_BUFFER                  B1, B3           =&gt; B1
+
+    OSC_RAMP_BUFFER_SCALAR             R1               =&gt; B5 [8]
+
+    READ_VARIABLE                      hash_C32CC134    =&gt; R2
+
+    BiquadProcess_2Pole                B4, 0.089711264, 0, -0.089711264, -0.19906917, 0.8205775 =&gt; B4 [9]
+
+    READ_VARIABLE                      hash_1DC582D6    =&gt; R8
+
+    COSINE_BUFFER                      B2               =&gt; B2
+
+    MULTIPLY_BUFFER_SCALAR             B4, R2           =&gt; B4
+
+    MULTIPLY_BUFFER_SCALAR             B2, 0.493        =&gt; B2
+
+    MULTIPLY_BUFFER_SCALAR             B1, R8           =&gt; B1
+
+    MULTIPLY_SCALAR_SCALAR             R6, 5            =&gt; R7
+
+    SINE_BUFFER                        B5               =&gt; B5
+
+    SOFT_CLIP_BUFFER_SCALAR            B0, 1            =&gt; B0
+
+    MULTIPLY_SCALAR_SCALAR             R1, 2            =&gt; R2
+
+    BiquadCoefficients_BandPass        R7, 6200.69      =&gt; R6, R8, R10, R11, R12
+
+    RESCALE_SCALAR_SCALAR              R1, R9, R4, 0, 1 =&gt; R13
+
+    SUM_BUFFER_BUFFER                  B2, B0           =&gt; B2
+
+    SUM_BUFFER_BUFFER                  B4, B1           =&gt; B4
+
+    CONVERT_BUFFER_TO_NORMALIZED       B5               =&gt; B5
+
+    POW_SCALAR                         R13, 3           =&gt; R1
+
+    BiquadProcess_2Pole                B2, R6, R8, R10, R11, R12 =&gt; B2 [10]
+
+    COPY_BUFFER                        B4               =&gt; B6
+
+    ENVELOPE_FOLLOWER_SCALAR           R14, 0.05, 0.1   =&gt; R4 [11]
+
+    COPY_BUFFER                        B5               =&gt; B0
+
+    NOISE                                               =&gt; B7
+
+    OSC_RAMP_BUFFER_SCALAR             R2               =&gt; B1 [12]
+
+    SINE_BUFFER                        B1               =&gt; B1
+
+    MULTIPLY_BUFFER_BUFFER             B7, B5           =&gt; B7
+
+    MULTIPLY_BUFFER_SCALAR             B2, R4           =&gt; B2
+
+    ABS_BUFFER                         B6               =&gt; B6
+
+    LERP_SCALAR                        R1, 0, 0.2205    =&gt; R6
+
+    POW_BUFFER                         B6, 0.511        =&gt; B6
+
+    LERP_SCALAR                        R6, 0.07, 10     =&gt; R1
+
+    COPY_BUFFER                        B2               =&gt; B8
+
+    MULTIPLY_BUFFER_BUFFER             B1, B0           =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B7, 0.151        =&gt; B7
+
+    SUM_SCALAR_SCALAR                  R2, 50           =&gt; R4
+
+    SIGN_BUFFER                        B4               =&gt; B4
+
+    BiquadCoefficients_PeakingEQ       1341.9307, 860.95703, R1 =&gt; R2, R6, R7, R8, R9
+
+    MULTIPLY_BUFFER_BUFFER             B6, B4           =&gt; B6
+
+    SUM_BUFFER_BUFFER                  B1, B7           =&gt; B1
+
+    BiquadCoefficients_BandPass        R4, 1284.9358    =&gt; R10, R11, R12, R13, R14
+
+    READ_VARIABLE                      hash_56D36C02    =&gt; R15
+
+    SMALL_DELAY_FRAC_FEEDBACK          B2, 3.830502, 0.9355 =&gt; B2 [13]
+
+    READ_VARIABLE                      hash_667DE3B3    =&gt; R16
+
+    RESCALE_SCALAR_SCALAR              R15, 0, 0.1375, 0.303, 1 =&gt; R1
+
+    BiquadProcess_4Pole                B1, R10, R11, R12, R13, R14 =&gt; B1 [14]
+
+    BiquadProcess_4Pole                B6, R2, R6, R7, R8, R9 =&gt; B6 [15]
+
+    MULTIPLY_BUFFER_SCALAR             B2, 0.742        =&gt; B2
+
+    LERP_SCALAR                        R16, 1, 20000    =&gt; R4
+
+    BiquadCoefficients_BandPass        5161.2017, R4    =&gt; R2, R6, R7, R8, R9
+
+    MULTIPLY_BUFFER_SCALAR             B6, R1           =&gt; B6
+
+    SWITCH_LERP_SCALAR                 R5, 1.5, 2.5     =&gt; R10
+
+    READ_VARIABLE                      hash_7E8B1429    =&gt; R11
+
+    MULTIPLY_BUFFER_SCALAR             B1, R3           =&gt; B1
+
+    READ_VARIABLE                      hash_EA0151DC    =&gt; R12
+
+    SUBTRACT_BUFFER_BUFFER             B8, B2           =&gt; B8
+
+    RESCALE_SCALAR_SCALAR              R0, 0, 0.1, 0, 1 =&gt; R1
+
+    BiquadProcess_4Pole                B6, R2, R6, R7, R8, R9 =&gt; B6 [16]
+
+    MULTIPLY_BUFFER_SCALAR             B1, R10          =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B8, R11          =&gt; B8
+
+    LERP_SCALAR                        R5, 0.4905, 1    =&gt; R3
+
+    ENVELOPE_FOLLOWER_SCALAR           R12, 0.03, 0.024 =&gt; R4 [17]
+
+    FILL_BUFFER                        R1               =&gt; B0
+
+    MULTIPLY_BUFFER_SCALAR             B1, 0.982859     =&gt; B1
+
+    MULTIPLY_BUFFER_SCALAR             B6, R3           =&gt; B6
+
+    MULTIPLY_BUFFER_SCALAR             B8, R4           =&gt; B8
+
+    ENVELOPE_FOLLOWER_BUFFER           B0, 0.1, 0.1     =&gt; B0 [18]
+
+    MULTIPLY_BUFFER_SCALAR             B6, R4           =&gt; B6
+
+    SUM_BUFFER_BUFFER                  B8, B1           =&gt; B8
+
+    MULTIPLY_BUFFER_SCALAR             B8, 0.2575       =&gt; B8
+
+    MULTIPLY_BUFFER_BUFFER             B6, B0           =&gt; B6
+
+    MULTIPLY_BUFFER_SCALAR             B6, 0.1735       =&gt; B6
+
+    SOFT_CLIP_BUFFER_SCALAR            B8, 1            =&gt; B8
+
+    SUM_BUFFER_BUFFER                  B8, B6           =&gt; B8
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>8</OutputBuffers>
+   <RuntimeCost value="92" />
+  </Item>
+  <Item type="Synth" ntOffset="3413">
+   <Name>tstmed_vigero2_58593514</Name>
+   <Flags value="0xAAAAAAAA" />
+   <Variables>
+    <Item>
+     <Name>hash_5B924509</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_EA0151DC</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_1C158A61</Name>
+     <Value value="0" />
+    </Item>
+    <Item>
+     <Name>hash_2F7AF343</Name>
+     <Value value="0.05" />
+    </Item>
+    <Item>
+     <Name>hash_C54BCCF9</Name>
+     <Value value="150" />
+    </Item>
+    <Item>
+     <Name>hash_920D2B46</Name>
+     <Value value="0.03" />
+    </Item>
+    <Item>
+     <Name>hash_0CA0CD3F</Name>
+     <Value value="0.0105" />
+    </Item>
+    <Item>
+     <Name>hash_70D4C292</Name>
+     <Value value="700" />
+    </Item>
+    <Item>
+     <Name>hash_F6DA7E60</Name>
+     <Value value="0.4" />
+    </Item>
+    <Item>
+     <Name>hash_24672FD4</Name>
+     <Value value="1" />
+    </Item>
+    <Item>
+     <Name>hash_AD206324</Name>
+     <Value value="0.102" />
+    </Item>
+    <Item>
+     <Name>hash_967B96A1</Name>
+     <Value value="0.0225" />
+    </Item>
+    <Item>
+     <Name>hash_BDCF0129</Name>
+     <Value value="0.979" />
+    </Item>
+    <Item>
+     <Name>hash_B3DFDDE9</Name>
+     <Value value="0.5" />
+    </Item>
+    <Item>
+     <Name>hash_D0863EBE</Name>
+     <Value value="0.5" />
+    </Item>
+    <Item>
+     <Name>hash_6522CF16</Name>
+     <Value value="15" />
+    </Item>
+    <Item>
+     <Name>hash_38E7B095</Name>
+     <Value value="0.614" />
+    </Item>
+    <Item>
+     <Name>hash_51ED6232</Name>
+     <Value value="0.25" />
+    </Item>
+   </Variables>
+   <Assembly>
+
+    READ_VARIABLE                      hash_EA0151DC    =&gt; R0
+
+    READ_VARIABLE                      hash_5B924509    =&gt; R1
+
+    MULTIPLY_SCALAR_SCALAR             R0, R1           =&gt; R2
+
+    READ_VARIABLE                      hash_AD206324    =&gt; R3
+
+    ENVELOPE_FOLLOWER_SCALAR           R2, 1, R3        =&gt; R1 [0]
+
+    READ_VARIABLE                      hash_B3DFDDE9    =&gt; R4
+
+    READ_VARIABLE                      hash_D0863EBE    =&gt; R2
+
+    RESCALE_SCALAR_SCALAR              R1, R4, 1, 0, 1  =&gt; R3
+
+    ENVELOPE_FOLLOWER_SCALAR           R3, R2, 0.102    =&gt; R1 [1]
+
+    READ_VARIABLE                      hash_38E7B095    =&gt; R4
+
+    READ_VARIABLE                      hash_BDCF0129    =&gt; R2
+
+    RESCALE_SCALAR_SCALAR              R1, 0, R4, 0, 1  =&gt; R5
+
+    READ_VARIABLE                      hash_967B96A1    =&gt; R4
+
+    TRIGGER_LATCH                      R0, R2           =&gt; R6 [2]
+
+    READ_VARIABLE                      hash_51ED6232    =&gt; R7
+
+    SWITCH_INDEX_SCALAR                R5, 0, R3        =&gt; R8
+
+    READ_VARIABLE                      hash_6522CF16    =&gt; R9
+
+    ENVELOPE_GEN__R_EXP_T_INTERRUPTIBLE 0, R4, 0.862, 0.6175, 0, 1, R6 =&gt; B0 [3]
+
+    READ_VARIABLE                      hash_920D2B46    =&gt; R2
+
+    ENVELOPE_FOLLOWER_SCALAR           R8, R9, 0.102    =&gt; R3 [4]
+
+    SUBTRACT_SCALAR_SCALAR             1, R7            =&gt; R5
+
+    LERP_BUFFER                        B0, 0.09, R2     =&gt; B0
+
+    MULTIPLY_SCALAR_SCALAR             R3, R5           =&gt; R0
+
+    FIRST_OF_BUFFER                    B0               =&gt; R2
+
+    READ_VARIABLE                      hash_0CA0CD3F    =&gt; R3
+
+    READ_VARIABLE                      hash_2F7AF343    =&gt; R4
+
+    SUBTRACT_SCALAR_SCALAR             R1, R0           =&gt; R5
+
+    LERP_SCALAR                        R2, 0.07, 10     =&gt; R0
+
+    READ_VARIABLE                      hash_C54BCCF9    =&gt; R1
+
+    LERP_SCALAR                        R4, 1, 20000     =&gt; R6
+
+    LERP_SCALAR                        R5, 0.0645, R3   =&gt; R7
+
+    READ_VARIABLE                      hash_1C158A61    =&gt; R8
+
+    READ_VARIABLE                      hash_F6DA7E60    =&gt; R9
+
+    BiquadCoefficients_HighShelf_1     R1, R6, R0       =&gt; R2, R3, R4, R5, R10
+
+    LERP_SCALAR                        R7, 0.07, 10     =&gt; R11
+
+    LERP_SCALAR                        R9, 1, 20000     =&gt; R12
+
+    RESCALE_SCALAR_SCALAR              R8, 0.9, 1, 0.065, 0.08 =&gt; R13
+
+    READ_INPUT_BUFFER0                                  =&gt; B1
+
+    READ_VARIABLE                      hash_70D4C292    =&gt; R14
+
+    BiquadCoefficients_PeakingEQ       R14, R12, R11    =&gt; R0, R1, R6, R7, R8
+
+    LERP_SCALAR                        R13, 0.07, 10    =&gt; R9
+
+    BiquadProcess_2Pole                B1, R2, R3, R4, R5, R10 =&gt; B1 [5]
+
+    BiquadCoefficients_PeakingEQ       80, 1000.95, R9  =&gt; R2, R3, R4, R5, R10
+
+    BiquadProcess_4Pole                B1, R0, R1, R6, R7, R8 =&gt; B1 [6]
+
+    READ_VARIABLE                      hash_24672FD4    =&gt; R0
+
+    BiquadProcess_4Pole                B1, R2, R3, R4, R5, R10 =&gt; B1 [7]
+
+    MULTIPLY_BUFFER_SCALAR             B1, R0           =&gt; B1
+
+    FINISH                                              =&gt; 
+
+   </Assembly>
+   <OutputBuffers>1</OutputBuffers>
+   <RuntimeCost value="22" />
+  </Item>
+ </Items>
+</Dat10>

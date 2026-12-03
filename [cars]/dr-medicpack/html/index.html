@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Dracula quiet console -->
+<script>// Dracula quiet startup: keep diagnostics, suppress routine script/browser logging.
+(() => {
+    if (globalThis.__drQuietConsole) return;
+    globalThis.__drQuietConsole = true;
+    const diagnostic = /error|fail|exception|invalid|traceback|not found|missing|unable|cannot|could not|timed out|timeout|denied|refused|fatal|corrupt|does not exist|not started/i;
+    for (const method of ['log', 'info', 'debug']) {
+        const original = console[method].bind(console);
+        console[method] = (...args) => {
+            if (args.some(value => value instanceof Error || (typeof value === 'string' && diagnostic.test(value)))) original(...args);
+        };
+    }
+    // console.error, console.warn, uncaught exceptions and promise rejections stay available.
+})();
+</script>
+
+  <meta charset="UTF-8" />
+  <title>Nexus Medic Menu</title>
+  <style>
+    :root {
+      --bg: rgba(8, 12, 16, 0.94);
+      --panel: #10171d;
+      --line: #1f2d36;
+      --red: #e11d2e;
+      --red-dim: #8f1520;
+      --text: #f4f7fa;
+      --muted: #93a4b0;
+      --ok: #2ecc71;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      color: var(--text);
+      background: transparent;
+      overflow: hidden;
+    }
+    #app {
+      display: none;
+      position: absolute;
+      top: 8vh;
+      right: 3vw;
+      width: 420px;
+      max-height: 84vh;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+      overflow: hidden;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 18px 12px;
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(90deg, rgba(225, 29, 46, 0.16), transparent);
+    }
+    header h1 {
+      font-size: 16px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    header p { color: var(--muted); font-size: 12px; margin-top: 2px; }
+    .close {
+      width: 28px; height: 28px; border: 0; border-radius: 8px;
+      background: #1b242c; color: var(--text); cursor: pointer; font-size: 16px;
+    }
+    nav {
+      display: flex; gap: 6px; padding: 10px 12px;
+      border-bottom: 1px solid var(--line);
+    }
+    nav button {
+      flex: 1; border: 0; border-radius: 8px; padding: 8px 6px;
+      background: #182228; color: var(--muted); cursor: pointer; font-weight: 600;
+    }
+    nav button.active { background: var(--red); color: white; }
+    .body { padding: 12px; overflow-y: auto; max-height: 64vh; }
+    .hint { color: var(--muted); font-size: 12px; margin-bottom: 10px; }
+    .row {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 10px; padding: 10px 12px; margin-bottom: 8px;
+      background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+      cursor: pointer;
+    }
+    .row:hover { border-color: var(--red-dim); }
+    .row.selected { border-color: var(--red); box-shadow: inset 0 0 0 1px var(--red); }
+    .row strong { font-size: 13px; }
+    .row span { color: var(--muted); font-size: 11px; }
+    .badge {
+      font-size: 11px; padding: 3px 8px; border-radius: 999px;
+      background: #1b242c; color: var(--muted);
+    }
+    .badge.on { background: rgba(46, 204, 113, 0.15); color: var(--ok); }
+    .actions { display: flex; gap: 8px; margin-bottom: 10px; }
+    .actions button {
+      flex: 1; border: 0; border-radius: 8px; padding: 8px;
+      background: #182228; color: var(--text); cursor: pointer;
+    }
+    .group { margin-bottom: 14px; }
+    .group h3 {
+      font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--muted); margin: 6px 0 8px;
+    }
+    .empty { color: var(--muted); font-size: 13px; padding: 20px 8px; text-align: center; }
+  </style>
+<script src="../adminconfig-bridge.js"></script>
+</head>
+<body>
+  <div id="app">
+    <header>
+      <div>
+        <h1>Nexus Medic</h1>
+        <p id="subtitle">Vehicle customization</p>
+      </div>
+      <button class="close" id="closeBtn">✕</button>
+    </header>
+    <nav>
+      <button class="tab active" data-tab="liveries">Liveries</button>
+      <button class="tab" data-tab="extras">Extras</button>
+      <button class="tab" data-tab="mods">Equipment</button>
+    </nav>
+    <div class="body">
+      <div id="liveries"></div>
+      <div id="extras" style="display:none"></div>
+      <div id="mods" style="display:none"></div>
+    </div>
+  </div>
+  <script>
+    const app = document.getElementById('app');
+    const subtitle = document.getElementById('subtitle');
+    let data = null;
+
+    const post = (name, payload = {}) => {
+      fetch(`https://${GetParentResourceName()}/${name}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json; charset=UTF-8' },
+        body: JSON.stringify(payload),
+      });
+    };
+
+    const setTab = (id) => {
+      document.querySelectorAll('.tab').forEach((b) => b.classList.toggle('active', b.dataset.tab === id));
+      ['liveries', 'extras', 'mods'].forEach((tab) => {
+        document.getElementById(tab).style.display = tab === id ? 'block' : 'none';
+      });
+    };
+
+    const renderLiveries = () => {
+      const root = document.getElementById('liveries');
+      if (!data.liveries.length) {
+        root.innerHTML = '<div class="empty">No liveries on this vehicle.</div>';
+        return;
+      }
+      root.innerHTML = '<p class="hint">Department wraps for this vehicle.</p>' + data.liveries.map((item) => `
+        <div class="row ${item.selected ? 'selected' : ''}" data-kind="${item.kind}" data-index="${item.index}">
+          <div>
+            <strong>${item.label}</strong>
+            <div><span>${item.code || item.kind}</span></div>
+          </div>
+          <div class="badge ${item.selected ? 'on' : ''}">${item.selected ? 'Active' : 'Select'}</div>
+        </div>
+      `).join('');
+      root.querySelectorAll('.row').forEach((row) => {
+        row.addEventListener('click', () => post('setLivery', {
+          kind: row.dataset.kind,
+          index: Number(row.dataset.index),
+        }));
+      });
+    };
+
+    const renderExtras = () => {
+      const root = document.getElementById('extras');
+      if (!data.extras.length) {
+        root.innerHTML = '<div class="empty">No extras on this vehicle.</div>';
+        return;
+      }
+      root.innerHTML = `
+        <div class="actions">
+          <button id="allOn">Enable all</button>
+          <button id="allOff">Disable all</button>
+        </div>
+        <p class="hint">Lightbars, spotlights, and other extras.</p>
+        ${data.extras.map((item) => `
+          <div class="row" data-id="${item.id}">
+            <div><strong>${item.label}</strong></div>
+            <div class="badge ${item.enabled ? 'on' : ''}">${item.enabled ? 'On' : 'Off'}</div>
+          </div>
+        `).join('')}
+      `;
+      root.querySelectorAll('.row').forEach((row) => {
+        row.addEventListener('click', () => post('toggleExtra', { id: Number(row.dataset.id) }));
+      });
+      root.querySelector('#allOn').addEventListener('click', () => post('setAllExtras', { enabled: true }));
+      root.querySelector('#allOff').addEventListener('click', () => post('setAllExtras', { enabled: false }));
+    };
+
+    const renderMods = () => {
+      const root = document.getElementById('mods');
+      if (!data.mods.length) {
+        root.innerHTML = '<div class="empty">No extra equipment on this vehicle.</div>';
+        return;
+      }
+      root.innerHTML = data.mods.map((mod) => `
+        <div class="group">
+          <h3>${mod.label}</h3>
+          ${mod.options.map((opt) => `
+            <div class="row ${opt.selected ? 'selected' : ''}" data-type="${mod.id}" data-index="${opt.index}">
+              <div><strong>${opt.label}</strong></div>
+              <div class="badge ${opt.selected ? 'on' : ''}">${opt.selected ? 'Active' : 'Select'}</div>
+            </div>
+          `).join('')}
+        </div>
+      `).join('');
+      root.querySelectorAll('.row').forEach((row) => {
+        row.addEventListener('click', () => post('setMod', {
+          modType: Number(row.dataset.type),
+          index: Number(row.dataset.index),
+        }));
+      });
+    };
+
+    const render = () => {
+      subtitle.textContent = data.display && data.display !== 'NULL' ? data.display : data.spawn;
+      renderLiveries();
+      renderExtras();
+      renderMods();
+    };
+
+    window.addEventListener('message', (event) => {
+      const msg = event.data;
+      if (msg.action === 'open' || msg.action === 'update') {
+        data = msg.data;
+        app.style.display = 'block';
+        render();
+      }
+      if (msg.action === 'close') {
+        app.style.display = 'none';
+      }
+    });
+
+    document.querySelectorAll('.tab').forEach((btn) => {
+      btn.addEventListener('click', () => setTab(btn.dataset.tab));
+    });
+    document.getElementById('closeBtn').addEventListener('click', () => post('close'));
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') post('close');
+    });
+  </script>
+</body>
+</html>
